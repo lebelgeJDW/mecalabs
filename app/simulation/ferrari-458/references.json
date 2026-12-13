@@ -1,0 +1,77 @@
+{
+  "title": "F136 FB · Le V8 atmosphérique de la 458 Italia",
+  "intro": "Présentée en 2009, la Ferrari 458 Italia reçoit un V8 à 90° en position centrale arrière. Ferrari annonce 4 499 cm³, 540 Nm à 6 000 tr/min et 570 ch à 9 000 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux chambres rouges et trois volets",
+      "description": "L’air traverse les deux papillons motorisés et remplit les plénums rouges. Entre eux, trois volets pneumatiques modifient la circulation des ondes de pression. Le calculateur choisit parmi quatre configurations pour favoriser le remplissage des cylindres selon le régime. Retirez les plénums pour découvrir les huit conduits courts.",
+      "caption": "Les trois actionneurs noirs forment une rangée entre les deux plénums.",
+      "links": [
+        {
+          "kind": "Ferrari",
+          "caption": "Brochure 458 Italia · conception de l’admission",
+          "href": "https://manuals.plus/m/ebb3d97c14d82502caf00d05052a3ed531456f8ded5133ae48288da5f80a8bdf"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Admission · planche 0013 du modèle européen",
+          "href": "https://www.eurospares.co.uk/ferrari/458/458-italia-europe/part-diagrams/0013/intake-manifold"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Un quart de tour entre deux combustions",
+      "description": "Observez les bielles des cylindres 1 et 5. Elles partagent un maneton du vilebrequin plat, mais les cylindres sont inclinés de 90° l’un par rapport à l’autre. Leurs pistons atteignent donc le point mort haut à un quart de tour d’intervalle. Deux chaînes entraînent les quatre arbres à cames à la moitié du régime moteur.",
+      "caption": "La coupe découvre les deux bancs de quatre pistons et les 32 soupapes.",
+      "links": [
+        {
+          "kind": "Manuel",
+          "caption": "Ferrari · cotes et performances du F136 FB, page 27",
+          "href": "https://www.manualslib.com/manual/900232/Ferrari-458-Italia.html?page=27"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Vilebrequin, bielles et pistons · planche 0002",
+          "href": "https://www.eurospares.co.uk/ferrari/458/458-italia-europe/part-diagrams/0002/crankshaft-connecting-rods-and-pistons"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "De l’injecteur aux trois sorties",
+      "description": "Chacun des huit injecteurs pulvérise l’essence dans une chambre de combustion. La pression peut atteindre 200 bar. En fin de détente, les gaz s’échappent par deux soupapes. Les quatre conduits d’un banc débouchent sur un collecteur commun avant le catalyseur. Isolez le silencieux pour distinguer la sortie centrale des deux voies directes.",
+      "caption": "Les deux collecteurs se détachent des culasses et les catalyseurs se séparent des conduits latéraux.",
+      "links": [
+        {
+          "kind": "Dossier",
+          "caption": "458 Italia · injection directe, calage et carter sec",
+          "href": "https://www.pistonheads.com/news/general-pistonheads/ferrari-458-italia/20627"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Échappement · planche 0016 du modèle européen",
+          "href": "https://www.eurospares.co.uk/ferrari/458/458-italia-europe/part-diagrams/0016/exhaust-system"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les cotes publiées de 94 × 81 mm donnent environ 4 497 cm³ par calcul géométrique. Ferrari indique 4 499 cm³ dans son manuel. Le rapport volumétrique retenu est de 12,5 pour 1.",
+    "La maquette montre un calage fixe. Les levées, les pignons et les trajets des chaînes sont simplifiés. Le modèle reprend une longueur de bielle de 144 mm d’après la fiche de la 458 Italia GT3.",
+    "Les trois volets d’admission et les clapets d’échappement restent immobiles. Les panaches illustrent les deux sorties extérieures en configuration ouverte. Les pompes à huile sont regroupées."
+  ],
+  "links": [
+    {
+      "kind": "Ferrari",
+      "caption": "Montage du V8 de la 458 Italia à Maranello",
+      "href": "https://www.youtube.com/watch?v=F4uSn-0Qfjg"
+    },
+    {
+      "kind": "Manuel",
+      "caption": "Ferrari · boîte F1 DCT à sept rapports",
+      "href": "https://www.manualslib.com/manual/1584687/Ferrari-458-Italia.html?page=740"
+    }
+  ]
+}

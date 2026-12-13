@@ -1,0 +1,242 @@
+{
+  "title": "L545 · Lamborghini Revuelto",
+  "intro": "Deux bancs de six cylindres, quatre arbres à cames et une admission atmosphérique. À 9 250 tr/min, le V12 fournit 825 ch. Les 1 015 ch de la Revuelto correspondent à la puissance cumulée du système hybride.",
+  "sections": [
+    {
+      "plate": 1005,
+      "title": "Le V12 de 6,5 litres",
+      "description": "Lamborghini annonce 218 kg pour le L545. Le moteur est implanté longitudinalement derrière les sièges et retourné de 180° par rapport à celui de l’Aventador. Le couple maximal atteint 725 Nm à 6 750 tr/min.",
+      "caption": "Les deux admissions au sommet du V et les quatre papillons.",
+      "links": [
+        {
+          "caption": "Présentation technique du projet LB744",
+          "href": "https://www.lamborghini.com/cn-en/%E6%96%B0%E9%97%BB/lamborghini-lb744-new-benchmark-for-hybrid-super-sports-cars",
+          "kind": "Lamborghini"
+        },
+        {
+          "caption": "Fiche technique de la Revuelto · p. 33",
+          "href": "https://www.lamborghini.com/original/DAM/lamborghini/0_facelift_2025/model_details/revuelto/2026/brochure/03_05/Lamborghini_REVUELTO_DIGITAL_BROCHURE_EN_2026_WCAG.pdf#page=33",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Angle de 60° · PistonHeads",
+          "href": "https://www.pistonheads.com/news/Lamborghini/Revuelto/49360",
+          "kind": "Presse"
+        }
+      ]
+    },
+    {
+      "plate": 1010,
+      "title": "Deux bancs sur un carter commun",
+      "caption": "Les deux rangées de six cylindres du L545 vues de trois quarts",
+      "description": "Les deux plans de joint forment un V à 60°. Sous les cylindres, les flancs s’élargissent pour rejoindre un seul carter. Isolez le carter inférieur et regardez par le dessus pour repérer les sept paliers qui portent le vilebrequin.",
+      "links": [
+        {
+          "caption": "Bloc et carter · 103.01.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/103-01-00/crankcase-housing",
+          "kind": "Éclaté"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Au centre du V",
+      "description": "Deux papillons motorisés par côté règlent le débit d’air. Sous les plénums, un conduit alimente chaque cylindre. Les injecteurs Bosch pulvérisent l’essence en amont des soupapes.",
+      "caption": "Plénums et papillons retirés. Les rampes suivent les deux culasses.",
+      "links": [
+        {
+          "caption": "Vue du dessus · Top Gear España",
+          "href": "https://www.topgear.es/deportivos/sera-motor-v12-hibrido-enchufable-nuevo-lamborghini-revuelto-1211070",
+          "kind": "Photo"
+        },
+        {
+          "caption": "Plénums · 133.02.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/133-02-00/intake-manifold",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Conduits · 133.03.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/133-03-00/intake-manifold",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Rampes · 133.04.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/133-04-00/fuel-rail",
+          "kind": "Éclaté"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Douze pistons pour six manetons",
+      "description": "L’alésage de 95 mm dépasse la course de 76,4 mm. Deux bielles sont montées côte à côte sur chaque maneton. Au point mort haut, le volume résiduel théorique est de 46,68 cm³ par cylindre pour un rapport volumétrique de 12,6 à 1.",
+      "caption": "En coupe, choisissez un cylindre du banc B pour voir la rangée opposée.",
+      "links": [
+        {
+          "caption": "Cotes du V12 · brochure 2024, p. 31",
+          "href": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/2024/brochure/REVUELTO_DIGITAL_BROCHURE_EN_2024.pdf#page=31",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Vilebrequin et paliers · 105.01.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/105-01-00/crankshaft-with-bearings",
+          "kind": "Éclaté"
+        }
+      ]
+    },
+    {
+      "plate": 1003,
+      "title": "Quatre arbres à cames",
+      "description": "Les deux arbres intérieurs commandent l’admission. Les deux arbres extérieurs commandent l’échappement. Chaque arbre tourne à demi-vitesse du vilebrequin et actionne douze soupapes. Les deux boucles de chaîne illustrent cette synchronisation.",
+      "caption": "Vue axiale des deux bancs inclinés de 30° de chaque côté.",
+      "links": [
+        {
+          "caption": "Arbres des deux culasses · 109.03.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/109-03-00/camshaft",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Entraînement inférieur · 109.01.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/109-01-00/timing-chain-low-parts",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Chaînes et guides · 109.02.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/109-02-00/timing-chain-w-tension-rail",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Évolution des poussoirs hydrauliques · p. 16",
+          "href": "https://www.lamborghini.com/original/DAM/lamborghini/0_facelift_2025/model_details/revuelto/2026/brochure/03_05/Lamborghini_REVUELTO_DIGITAL_BROCHURE_EN_2026_WCAG.pdf#page=16",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1004,
+      "title": "Deux circuits d’échappement",
+      "description": "Chaque banc évacue ses gaz par six conduits extérieurs. La fiche de 2024 indique quatre précatalyseurs proches du V12 et quatre sondes lambda. Les deux groupes débouchent ici sur des sorties courtes qui permettent de voir les gaz.",
+      "caption": "Collecteurs, précatalyseurs, sondes et raccords de sortie.",
+      "links": [
+        {
+          "caption": "Tubes avec catalyseurs · 253.02.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/253-02-00/exhaust-pipe-with-catalyst",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Silencieux arrière hors de la scène · 253.01.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/253-01-00/rear-silencer-with-twin-tail-pipe",
+          "kind": "Éclaté"
+        }
+      ]
+    },
+    {
+      "plate": 1006,
+      "title": "Une combustion tous les 60°",
+      "description": "La plaque centrale indique la séquence 1 → 7 → 4 → 10 → 2 → 8 → 6 → 12 → 3 → 9 → 5 → 11. Les combustions alternent entre les bancs. Sur un même banc, deux départs de combustion sont espacés de 120°.",
+      "caption": "Les conduits deviennent translucides en activant Échappement dans la coupe.",
+      "links": [
+        {
+          "caption": "Plaque de la Revuelto · Luca Pacini, p. 65",
+          "href": "https://media.audi.com/is/content/audi/microsites/audi-com/assets/downloads/events-and-presentations/investor-presentations/2024/Bank_of_America_investor_field_trip_27-06-2024.pdf#page=65",
+          "kind": "Audi"
+        },
+        {
+          "caption": "Plaque V12 en place · DubiCars",
+          "href": "https://www.dubicars.com/images/028a81/w_1300x760/seredin-motors/ad8a7154-3671-4227-8dc5-f125ea820f85.jpeg",
+          "kind": "Photo"
+        },
+        {
+          "caption": "Deuxième vue de la plaque · DubiCars",
+          "href": "https://www.dubicars.com/images/73f59c/w_1300x760/f1rst-motors-llc/e4924668-bcfb-4bb0-b26d-5d5ac53845ee.jpeg",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1008,
+      "title": "Le graissage par carter sec",
+      "description": "Un carter peu profond recueille l’huile sous le vilebrequin. La récupération et l’alimentation sous pression sont séparées. La pompe à eau fait circuler le liquide du moteur thermique. Les machines électriques disposent d’un circuit distinct.",
+      "caption": "Face avant avec poulie, carter de distribution et pompe à eau.",
+      "links": [
+        {
+          "caption": "Carter d’huile · 103.02.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/103-02-00/oil-sump",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Pompe à huile · 115.04.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/115-04-00/oil-pump",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Pompe à eau · 121.04.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/121-04-00/coolant-pump-water-system",
+          "kind": "Éclaté"
+        }
+      ]
+    },
+    {
+      "plate": 1009,
+      "title": "Du vilebrequin à la transmission",
+      "description": "Derrière le moteur, la boîte transversale à double embrayage offre huit rapports. Une machine électrique est installée sur cette boîte et deux autres entraînent les roues avant. Activer Transmission pour voir la boîte mécanique à double embrayage.",
+      "caption": "Vue côté boîte, volant dégagé.",
+      "links": [
+        {
+          "caption": "Architecture hybride et performances",
+          "href": "https://www.lamborghini.com/models/revuelto",
+          "kind": "Lamborghini"
+        },
+        {
+          "caption": "Implantation dans le véhicule · p. 1",
+          "href": "https://www.lamborghini.com/original/DAM/lamborghini/legal/emergency/2025/02_18/REVUELTO%20RESCUE%20DATA%20SHEET_V10_HQ.pdf#page=1",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1007,
+      "title": "Démontage du L545",
+      "description": "La vue éclatée sépare les groupes fonctionnels. Pour suivre un seul cylindre, sélectionnez son numéro puis isolez sa bielle ou son piston. Les deux culasses se retirent ensemble dans la maquette.",
+      "caption": "La vue éclatée utilise des distances amplifiées pour rendre les pièces visibles.",
+      "links": [
+        {
+          "caption": "Culasse droite · 103.03.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/103-03-00/cylinder-head-right-side",
+          "kind": "Éclaté"
+        },
+        {
+          "caption": "Culasse gauche · 103.04.00",
+          "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams/103-04-00/cylinder-head-left-side",
+          "kind": "Éclaté"
+        }
+      ]
+    },
+    {
+      "plate": 1020,
+      "title": "Deux embrayages derrière le V12",
+      "description": "La boîte à huit rapports est transversale. Un embrayage humide dessert les rapports impairs et l’autre les pairs. Passez de 3 à 4 pour observer le relais. Les réductions et le renvoi d’angle sont illustratifs. Les machines électriques, qui assurent notamment la marche arrière, restent hors du modèle.",
+      "caption": "Revuelto · E-DCT · mécanismes en coupe",
+      "links": [
+        {
+          "caption": "Lamborghini · conception de la boîte de la Revuelto",
+          "href": "https://www.audi.com/en/media-releases/lamborghini-revuelto-the-first-super-sports-v12-hybrid-hpev-15298/download#page=10",
+          "kind": "Web"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les cotes de base et l’ordre d’allumage proviennent des publications Lamborghini. Les repères A et B et le sens de numérotation sur chaque banc sont des conventions de la maquette.",
+    "Les fonderies, les entraxes, les longueurs de bielle, les trajets de chaîne et les collecteurs sont reconstitués. Le dessin regroupe plusieurs pièces en sous-ensembles démontables.",
+    "Le cycle à 1× dure huit secondes. Les mouvements de soupapes sur 180° sont simplifiés. Le modèle ne calcule ni les pressions ni les températures. Les machines électriques et le silencieux arrière restent hors du cadre.",
+    "Les carters et les engrenages sont schématisés. Seuls le point mort et les rapports avant sont animés. La dépose des pièces conserve le mouvement pour l’étude."
+  ],
+  "links": [
+    {
+      "caption": "Catalogue illustré complet de la Revuelto Coupé",
+      "href": "https://eurospares.co.uk/lamborghini/revuelto/revuelto-coupe-2026/part-diagrams",
+      "kind": "Eurospares"
+    }
+  ]
+}

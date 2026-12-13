@@ -1,0 +1,248 @@
+{
+  "title": "Le 1.3 TCe du Dacia Dokker",
+  "intro": "Sur la face échappement, repérez la durite noire qui arrive au turbo. Suivez ensuite le coude métallique qui descend vers le catalyseur et le filtre à particules. De l’autre côté du moteur, le bouchon et la jauge jaunes indiquent la face admission.",
+  "sections": [
+    {
+      "plate": 1005,
+      "title": "Le Dokker TCe 130 FAP",
+      "caption": "Face admission, côté radiateur",
+      "description": "La brochure française de 2020 annonce 96 kW (130 ch) à 5 000 tr/min et 240 Nm dès 1 600 tr/min. Le TCe 100 FAP de la même brochure délivre 200 Nm à 1 500 tr/min. Les deux versions associent le quatre-cylindres à une boîte manuelle à six rapports.",
+      "links": [
+        {
+          "caption": "Dacia France · motorisations du Dokker",
+          "href": "https://autocatalogarchive.com/wp-content/uploads/2020/03/Dacia-Dokker-2020-FR.pdf#page=15",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Compartiment moteur du Dokker 1.3 TCe",
+          "href": "https://cdn.proxyparts.com/parts/100141/22527429/large/4a039e02-9257-4137-b94c-e733ca81192d.jpg",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1010,
+      "title": "Le bloc à haut ouvert",
+      "caption": "Le creux sombre suit le contour des quatre alésages",
+      "description": "Le liquide de refroidissement circule entre la paroi extérieure en aluminium et les cylindres. Un revêtement métallique projeté recouvre les alésages. La maquette épaissit cette fine couche pour que vous puissiez l’isoler.",
+      "links": [
+        {
+          "caption": "Bloc nu · plan de joint",
+          "href": "https://www.motorteiledirekt.de/media/catalog/product/2/0/2025-10-06-087fe7ba-6261-49d1-8d0c-fda1cc9a11aa.jpeg",
+          "kind": "Photo"
+        },
+        {
+          "caption": "Bloc nu · nervures latérales",
+          "href": "https://www.motorteiledirekt.de/media/catalog/product/2/0/2025-10-06-9cf9e66a-3bbf-4b2e-9b9f-17925a00f95d.jpeg",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "La culasse Delta",
+      "caption": "Vue du dessus après dépose des conduits et du faisceau",
+      "description": "Les flancs inclinés de la culasse se rapprochent vers les puits de bougies. Cette forme libère de la place autour des quatre bobines et des injecteurs centraux. Les deux arbres à cames commandent seize soupapes par des linguets à rouleau.",
+      "links": [
+        {
+          "caption": "Renault · les composants du 1.3 TCe, p. 6",
+          "href": "https://www.am-today.com/www.am-today.com/w/pdf/21204262-1-3-tce-une-nouvelle-g-n-ration-motorisation-essence-inaugur-e-par.pdf#page=6",
+          "kind": "PDF"
+        },
+        {
+          "caption": "H5H 470 · implantation sur le dessus",
+          "href": "https://a.allegroimg.com/s720/11ec04/8bb3893b4d75a28bc87947705541/Silnik-RENAULT-Dacia-1-3-TCE-SILNIK-H5HB470-H5H470-nie-naprawiany-gwarancja",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1012,
+      "title": "Quatre injecteurs au centre des chambres",
+      "caption": "Pompe, tube haute pression, rampe et injecteurs isolés",
+      "description": "La pompe alimente la rampe commune sous une pression pouvant atteindre 250 bar. Les six orifices de chaque injecteur pulvérisent l’essence près de la bougie. Seul l’air traverse les soupapes d’admission.",
+      "links": [
+        {
+          "caption": "Renault · injection et double calage variable",
+          "href": "https://media.renault.com/moteur-13-tce-une-nouvelle-generation-de-motorisation-au-service-de-la-gamme-renault/?lang=fra",
+          "kind": "Renault"
+        },
+        {
+          "caption": "Architecture du 1.3 TCe · Guillaume Darding",
+          "href": "https://www.guillaumedarding.fr/presentation-moteur-renault-1-3l-tce-mercedes-a-200-1381955.html",
+          "kind": "Article"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Deux tours de vilebrequin",
+      "caption": "Les pistons vont par paires, les combustions se succèdent",
+      "description": "Les pistons 1 et 4 montent ensemble, tout comme les 2 et 3. Une combustion débute tous les 180° selon l’ordre 1, 3, 4, 2. La course de 81,4 mm dépasse l’alésage de 72,2 mm. Ces cotes donnent environ 1 333 cm³.",
+      "links": [
+        {
+          "caption": "H5H 470 du Dokker · cotes et compression",
+          "href": "https://www.powerconcept.ma/reprogrammation/dacia/dokker/2017-g/13-tce-130hp",
+          "kind": "Fiche"
+        },
+        {
+          "caption": "Famille H5Ht · ordre d’allumage",
+          "href": "https://www.motorreviewer.com/engine.php?engine_id=198",
+          "kind": "Fiche"
+        }
+      ]
+    },
+    {
+      "plate": 1003,
+      "title": "Deux chaînes, deux fonctions",
+      "caption": "La chaîne courte rejoint la pompe à huile sous le vilebrequin",
+      "description": "Choisissez Distribution en vue en coupe. La grande chaîne relie le vilebrequin aux deux déphaseurs des arbres à cames. La petite entraîne la pompe à huile. Le modèle reprend les 154 et 52 maillons indiqués pour le Dokker KENE. Les pignons et les guides sont reconstitués.",
+      "links": [
+        {
+          "caption": "Bilstein Group · architecture des entraînements, p. 3",
+          "href": "https://cdn.partsfinder.bilsteingroup.com/pf-document/FLTCinstall193083_D.PDF#page=3",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Chaînes pour Dokker 1.3 TCe 130 KENE",
+          "href": "https://www.autodoc.parts/car-parts/timing-chain-10511/dacia/dokker/dokker-2012/135957-1-3-tce-130-kene",
+          "kind": "Pièces"
+        }
+      ]
+    },
+    {
+      "plate": 1009,
+      "title": "La courroie extérieure",
+      "caption": "Poulies et galet devant le carter de distribution",
+      "description": "En vue complète, regardez la courroie qui passe sur les poulies des accessoires. Les chaînes de distribution et de pompe à huile sont derrière le carter métallique. La position des poulies est approchée à partir des vues du H5H.",
+      "links": [
+        {
+          "caption": "H5H 470 · face distribution",
+          "href": "https://a.allegroimg.com/s512/1193aa/3e933b6b41aaaecafd05de96ca69/Silnik-Dacia-DUSTER-1-3-TCE-H5H-470-H5HB470",
+          "kind": "Photo"
+        },
+        {
+          "caption": "Vue du moteur avec les accessoires",
+          "href": "https://mf-topper.jp/images/engines/big202304059562ux080824792906.png",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1011,
+      "title": "Le trajet de l’air",
+      "caption": "Sortie du compresseur, écran et conduit supérieur déposés",
+      "description": "L’air filtré arrive au centre du compresseur. Après compression, il part dans la conduite qui passe au-dessus de la culasse. Un échangeur situé hors de la maquette le refroidit avant son retour au papillon puis au collecteur noir.",
+      "links": [
+        {
+          "caption": "Implantation dans le Dokker, p. 6.3",
+          "href": "https://dacia-guadeloupe.fr/CountriesData/Guadeloupe/images/TutorialVideos/TutorialVideos/guide_utilisation_Dokker_FRA.pdf#page=225",
+          "kind": "PDF"
+        },
+        {
+          "caption": "H5H 470 · vues du groupe moteur",
+          "href": "https://www.proxyparts.com/car-parts-stock/information/engine-code/h5h470/part/engine/partid/22527429/",
+          "kind": "Photos"
+        }
+      ]
+    },
+    {
+      "plate": 1004,
+      "title": "Le turbo et sa commande électrique",
+      "caption": "Le moteur de commande noir actionne la tige qui traverse le premier plan",
+      "description": "Une partie du collecteur d’échappement est intégrée à la culasse. Les gaz rejoignent ensuite la turbine. Un actionneur électrique déplace le clapet de dérivation, appelé wastegate, pour contrôler le débit qui entraîne la turbine.",
+      "links": [
+        {
+          "caption": "Renault · wastegate et collecteur partiellement intégré",
+          "href": "https://www.am-today.com/www.am-today.com/w/pdf/21204262-1-3-tce-une-nouvelle-g-n-ration-motorisation-essence-inaugur-e-par.pdf#page=6",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1008,
+      "title": "Deux roues sur un seul arbre",
+      "caption": "Rotor du turbo hors de ses carters",
+      "description": "Le flux des gaz brûlés fait tourner la roue chaude. L’arbre transmet sa rotation à la roue du compresseur sans mélanger les deux flux. Dans la liste des pièces, cherchez « rotor » et isolez-le pendant la lecture du cycle.",
+      "links": [
+        {
+          "caption": "1.3 TCe · conception du turbo",
+          "href": "https://www.guillaumedarding.fr/presentation-moteur-renault-1-3l-tce-mercedes-a-200-1381955.html",
+          "kind": "Article"
+        }
+      ]
+    },
+    {
+      "plate": 1006,
+      "title": "Du cylindre au filtre à particules",
+      "caption": "Le panache apparaît après la partie de ligne visible",
+      "description": "En coupe, affichez l’échappement pour suivre les impulsions. Le catalyseur favorise la conversion de plusieurs polluants. Le filtre retient les particules. Retirez le filtre pour interrompre le trajet illustré, puis remontez-le pour rétablir le panache.",
+      "links": [
+        {
+          "caption": "Dacia · filtre à particules des versions essence",
+          "href": "https://cdn.group.renault.com/dac/be/dacia-new-cars/documents/vn/fr/DOKKER_FR.pdf#page=15",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1007,
+      "title": "Identifier son moteur",
+      "caption": "Vue éclatée des sous-ensembles du H5H 470",
+      "description": "Le guide du Dokker désigne le 1.3 TCe par le type H5Ht. Le catalogue de pièces associe plusieurs indices au TCe 130 KENE, dont 470 et 490. La maquette représente le 470. La plaque du véhicule permet de vérifier son indice exact.",
+      "links": [
+        {
+          "caption": "Dacia · type moteur, p. 6.7",
+          "href": "https://dacia-guadeloupe.fr/CountriesData/Guadeloupe/images/TutorialVideos/TutorialVideos/guide_utilisation_Dokker_FRA.pdf#page=229",
+          "kind": "PDF"
+        },
+        {
+          "caption": "BBT · correspondance des indices H5H, p. 63",
+          "href": "https://www.bbt-automotive.com/wp-content/uploads/2024/09/Katalog_Zuendspulen.pdf#page=32",
+          "kind": "PDF"
+        },
+        {
+          "caption": "H5H 470 côté volant",
+          "href": "https://a.allegroimg.com/s400/113b6b/a765f4e34cef8ab24572eaff931d/Silnik-Dacia-DOKKER-1-3-TCE-H5H-470-H5HB470-Typ-silnika-benzynowy",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1020,
+      "title": "La boîte transversale du TCe 130",
+      "description": "Le volant entraîne un embrayage à sec. La butée libère le disque quand on débraye. La boîte à six rapports intègre le différentiel. La référence 320107276R a été relevée sur un Dokker TCe 130. Les démultiplications animées sont illustratives, faute de tableau vérifié pour cet indice.",
+      "caption": "Dokker · TL4 366 · mécanismes en coupe",
+      "links": [
+        {
+          "caption": "Dacia · gamme Dokker 2020",
+          "href": "https://autocatalogarchive.com/wp-content/uploads/2020/03/Dacia-Dokker-2020-FR.pdf#page=15",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Dokker TCe 130 · boîte 320107276R",
+          "href": "https://www.kempers.de/en/320107276r-356938/Manual-gearbox-DACIA-Dokker-KE-1.3-TCe-130-96-kW-131-PS-03.2019",
+          "kind": "Web"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "La brochure française annonce 1 333 cm³. Le guide d’utilisation et la documentation belge indiquent 1 332 cm³. Les valeurs de puissance et de couple présentées ici suivent la brochure française de 2020.",
+    "Les dimensions des fonderies, des bielles et des pignons, le passage des durites, le détail des conduits internes et la position du filtre sont estimés. Les images sont des rendus de MécaLab. Le collecteur intégré et le revêtement des cylindres sont isolables pour l’étude.",
+    "Le cycle est ralenti avec un calage fixe. La vitesse du turbo et les flux sont illustratifs. Le modèle ne simule ni la pression de suralimentation ni la combustion réelle. Le radiateur, l’échangeur frontal et la fin de ligne sont hors du cadre.",
+    "Les carters et les engrenages sont schématisés. Seuls le point mort et les rapports avant sont animés. La dépose des pièces conserve le mouvement pour l’étude."
+  ],
+  "links": [
+    {
+      "caption": "Présentation du 1.3 TCe de l’Alliance et de Daimler",
+      "href": "https://www.renaultgroup.com/magazine/energies-et-motorisations/1-3-tce-un-nouveau-moteur-essence-co-developpe-dans-le-cadre-de-la-cooperation-entre-lalliance-et-daimler/",
+      "kind": "Renault"
+    },
+    {
+      "caption": "Moteur H5H 470 côté admission",
+      "href": "https://www.standvirtual.com/pecas/anuncio/motor-dacia-dokker-duster-1-3tce-ref-h5h470-ID8PRk9z.html",
+      "kind": "Photo"
+    }
+  ]
+}

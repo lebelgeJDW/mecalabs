@@ -1,0 +1,62 @@
+{
+  "title": "M80.01 · Porsche Carrera GT",
+  "intro": "Pour la Carrera GT de série, Porsche a porté à 5 733 cm³ la cylindrée de son V10 issu du programme d’endurance. Placé derrière les sièges, le moteur développe 612 ch à 8 000 tr/min et 590 Nm à 5 750 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux admissions pour dix cylindres",
+      "description": "Un papillon motorisé règle le débit d’air de chaque banc. Retirez les plénums pour voir les dix conduits et les rampes d’injection. L’essence arrive dans les conduits avant les soupapes.",
+      "caption": "Les deux plénums au sommet du V10 atmosphérique.",
+      "links": [
+        {
+          "caption": "La genèse de la Carrera GT et ses caractéristiques",
+          "href": "https://newsroom.porsche.com/en_AU/2020/history/porsche-klassik-20-years-carrera-gt-22826.html",
+          "kind": "Porsche"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Pourquoi le rythme alterne entre 68° et 76°",
+      "description": "Sélectionnez les cylindres 1 puis 6 en coupe. Leurs bielles partagent un maneton et leurs axes forment un angle de 68°. Le second piston atteint donc le point mort haut 68° après le premier. Le cylindre 3 suit 76° plus tard. Le même motif se répète cinq fois en deux tours.",
+      "caption": "Les deux bancs de cinq cylindres et le vilebrequin commun.",
+      "links": [
+        {
+          "caption": "Porsche Cars North America · Carrera GT 2004, p. 1.3 et 1.6 à 1.12",
+          "href": "https://www.scribd.com/document/421437179/2004-Carrera-GT",
+          "kind": "Technique"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Deux chaînes courtes et quatre arbres à cames",
+      "description": "Le vilebrequin entraîne un pignon intermédiaire de chaque côté. Une chaîne rejoint la culasse, où un second renvoi commande les deux arbres à cames. Le système VarioCam ajuste le calage à l’admission. La levée maximale atteint 11,8 mm à l’admission et 10,5 mm à l’échappement.",
+      "caption": "La vue éclatée sépare les deux distributions et les culasses.",
+      "links": [
+        {
+          "caption": "Catalogue Porsche PET du type 980 · planches de distribution du M80.01",
+          "href": "https://rennkit.com/wp-content/uploads/2022/03/Carrera-GT-PET-E_gt_KATALOG.pdf#page=25",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Moteur, embrayage céramique et boîte à six rapports",
+          "href": "https://www.ausmotive.com/downloads/Porsche/Carrera-GT-specs.pdf",
+          "kind": "PDF"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage de 98 mm et la course de 76 mm donnent 5 733 cm³. Le volume au point mort haut correspond à un rapport volumétrique de 12 pour 1.",
+    "L’entraxe des cylindres, la longueur des bielles, les dentures et les formes extérieures sont reconstitués. Le calage reste fixe et la levée suit une courbe pédagogique.",
+    "Sur la voiture, le réservoir d’huile est intégré au carter de la boîte G80. La vue Transmission simplifie le renvoi conique et regroupe les deux disques de l’embrayage céramique en un seul élément."
+  ],
+  "links": [
+    {
+      "caption": "Fiche du musée Porsche · Carrera GT de 2003",
+      "href": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/19-datenblatt-porsche-carrera-gt_1196_1197_1198_1199_1200_1201_1202_1304.pdf",
+      "kind": "Porsche"
+    }
+  ]
+}

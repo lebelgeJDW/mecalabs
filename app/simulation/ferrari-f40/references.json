@@ -1,0 +1,77 @@
+{
+  "title": "F120 A · Le V8 biturbo de la Ferrari F40",
+  "intro": "Présentée en 1987, la F40 place son V8 en position centrale arrière, dans la longueur de la voiture. La version européenne de 2 936 cm³ développe 478 ch à 7 000 tr/min et 577 Nm à 4 000 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux chemins pour l’air",
+      "description": "Chaque turbo IHI aspire l’air par le centre de sa roue de compresseur. L’air s’échauffe quand sa pression augmente. Un échangeur air-air par côté le refroidit avant les deux chambres de répartition centrales. En dessous, chaque conduit possède un papillon et deux injecteurs.",
+      "caption": "Les faisceaux des deux échangeurs encadrent les chambres d’admission du V8.",
+      "links": [
+        {
+          "kind": "FIA",
+          "caption": "F40, fiche B-293 · admission et injection Weber",
+          "href": "https://historicdb.fia.com/sites/default/files/car_attachment/1601077201/homologation_form_number_293_group_b.pdf#page=4"
+        },
+        {
+          "kind": "Article",
+          "caption": "Road & Track · présentation de la F40 de 1987",
+          "href": "https://www.roadandtrack.com/new-cars/first-drives/reviews/a25595/first-look-flashback-1987-ferrari-f40/"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Un vilebrequin plat, deux bancs à 90°",
+      "description": "Les bielles des cylindres 1 et 5 tournent sur le même maneton. Sélectionnez tour à tour ces deux cylindres. Leurs pistons atteignent le point mort haut à un quart de tour d’intervalle. Deux arbres à cames par banc ouvrent les 32 soupapes. Les deux courroies crantées restent visibles en coupe.",
+      "caption": "Entre les deux rangées de quatre pistons, les huit bielles s’articulent sur quatre manetons.",
+      "links": [
+        {
+          "kind": "FIA",
+          "caption": "Alésage, course, bielles et paliers du vilebrequin",
+          "href": "https://historicdb.fia.com/sites/default/files/car_attachment/1601077201/homologation_form_number_293_group_b.pdf#page=3"
+        },
+        {
+          "kind": "MoMA",
+          "caption": "Designed for Speed · coupe du moteur de la F40",
+          "href": "https://www.moma.org/documents/moma_catalogue_411_300063104.pdf#page=26"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Des turbines aux trois sorties",
+      "description": "Chaque collecteur réunit quatre conduits en acier avant une turbine. Les gaz qui ont entraîné les deux turbines rejoignent les deux sorties extérieures. Quand la pression de suralimentation monte, une soupape de dérivation commune peut détourner une partie du débit vers le tube central. Isolez un rotor pour voir les deux roues solidaires de son arbre.",
+      "caption": "Les turbos et leurs conduites se détachent du bloc dans la vue éclatée.",
+      "links": [
+        {
+          "kind": "Manuel",
+          "caption": "Ferrari F40 · suralimentation et ordre d’allumage, manuel américain",
+          "href": "https://manualzz.com/doc/55811640/ferrari-1992-f40--f40-technical-manual"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Ferrari F40 · planches des pièces de 1991",
+          "href": "https://www.iw1axr.eu/Manuali_off/Catalogo%20Ricambi%20Ferrari%20F40%201991.pdf"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les cotes de 82 × 69,5 mm, les bielles de 137 mm et les levées de 8,78 et 7,81 mm viennent de la fiche FIA B-293. L’entraxe des cylindres, le décalage des bancs, les carters et les tuyauteries sont reconstitués.",
+    "La simulation regroupe les injecteurs par paire et les pompes à huile en un ensemble. Les courroies suivent un trajet raccourci. Les vitesses des turbos sont illustratives. La soupape de dérivation reste fermée et les panaches apparaissent sur les sorties extérieures.",
+    "La boîte reprend les cinq rapports de la fiche d’homologation. Le renvoi constant et le couple conique forment une seule réduction équivalente. Un disque représente l’embrayage bidisque."
+  ],
+  "links": [
+    {
+      "kind": "FIA",
+      "caption": "Rapports de boîte et démultiplication finale",
+      "href": "https://historicdb.fia.com/sites/default/files/car_attachment/1601077201/homologation_form_number_293_group_b.pdf#page=6"
+    },
+    {
+      "kind": "Fiche",
+      "caption": "Ultimatecarpage · caractéristiques de la F40 européenne",
+      "href": "https://www.ultimatecarpage.com/spec/172/Ferrari-F40.html"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "DAZA · Le cinq-cylindres de la TT RS",
+  "intro": "Pour la TT RS de 2016, Audi allège le 2,5 litres de 26 kg. Ce moteur transversal de 2 480 cm³ développe 400 ch de 5 850 à 7 000 tr/min. Ses 480 Nm sont disponibles de 1 700 à 5 850 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux injecteurs par cylindre",
+      "description": "Sous le cache RS, retirez la rampe MPI pour repérer les cinq buses qui pulvérisent l’essence dans les conduits d’admission. Puis isolez un injecteur FSI dans la culasse. Sa buse débouche directement dans la chambre. Le calculateur adapte l’apport des deux circuits à la charge et au régime. La pression peut atteindre 7 bar côté MPI et 250 bar côté FSI.",
+      "caption": "Les cinq branches rouges du cache surplombent le collecteur d’admission.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "TT RS Coupé et Roadster · dossier de lancement",
+          "href": "https://uploads.audi-mediacenter.com/system/production/uploaded_files/873/file/07b84e9ae43aafe66c235dacc447a2b7194ef0eb/enBasisinfo_Audi_TT_RS.pdf?disposition=attachment"
+        },
+        {
+          "kind": "Audi Academy",
+          "caption": "Les deux rampes et la pompe haute pression · page 46",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10127901-9999.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Cinq combustions en deux tours",
+      "description": "Sur les 720° du cycle, les combustions commencent à 144° d’intervalle. Suivez les cylindres dans l’ordre 1, 2, 4, 5, 3. En vue Distribution, la chaîne primaire entraîne la pompe à huile et l’arbre intermédiaire. Celui-ci transmet le mouvement aux deux arbres à cames par une seconde chaîne.",
+      "caption": "À gauche de la rangée de pistons, les deux chaînes se trouvent côté boîte de vitesses.",
+      "links": [
+        {
+          "kind": "Audi Academy",
+          "caption": "Dimensions, entraxe et ordre d’allumage · page 3",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10127901-9999.pdf#page=7"
+        },
+        {
+          "kind": "Audi Academy",
+          "caption": "Chaînes, roues dentées et arbre intermédiaire · page 17",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10127901-9999.pdf#page=21"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Deux roues sur un même arbre",
+      "description": "Les gaz des cinq cylindres se rejoignent dans le collecteur d’échappement et entraînent la turbine. Isolez l’arbre du turbo pour voir l’autre roue, celle du compresseur. Elle aspire l’air frais et le refoule vers l’échangeur frontal. L’air refroidi revient par le papillon avant d’entrer dans le collecteur d’admission.",
+      "caption": "L’éclaté sépare les volutes du turbo, l’arbre commun, le catalyseur et les conduites.",
+      "links": [
+        {
+          "kind": "Audi Academy",
+          "caption": "Commande du turbo et échappement · pages 43 à 45",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10127901-9999.pdf#page=47"
+        },
+        {
+          "kind": "Audi",
+          "caption": "Fiche technique du coupé · juillet 2016",
+          "href": "https://sport-auto.ch/essais/wp-content/uploads/2016/09/etd-TT-RS-Coup%C3%A9-2.5-TFSI-294-kW_0716.pdf#page=1"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage de 82,5 mm et la course de 92,8 mm donnent environ 496 cm³ par cylindre. Le rapport volumétrique est de 10 pour 1. La longueur de bielle de 144 mm vient d’une pièce de remplacement compatible.",
+    "Le calage des deux arbres à cames reste fixe. La maquette ne reproduit ni la commutation des profils Audi valvelift, ni les stratégies d’injection. Les cinq injecteurs MPI forment un ensemble démontable avec leur rampe.",
+    "La vitesse du turbo est illustrative. Les conduites s’arrêtent aux raccordements de l’échangeur frontal et la descente d’échappement est raccourcie."
+  ],
+  "links": [
+    {
+      "kind": "BoostLine",
+      "caption": "Bielle compatible DAZA · entraxe et diamètre d’axe",
+      "href": "https://boost-parts.de/en/1924-4084-audi-2-5-tfsi-evo-daza-dnwa-boostline-i-beam-connecting-rod-144-mm-pin-23-mm.html"
+    },
+    {
+      "kind": "Audi Academy",
+      "caption": "Programme de formation 920273 · EA855 evo",
+      "href": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10127901-9999.pdf"
+    }
+  ]
+}

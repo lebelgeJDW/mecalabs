@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1440 1010" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#d7e2f1" stroke-width="2.4" fill="none" stroke-opacity=".85">
+<path d="M52 244H281L383 317"/>
+<path d="M52 397H309L547 513"/>
+<path d="M52 700H245L325 769"/>
+<path d="M1386 111H1135L913 224"/>
+<path d="M1386 271H1178L1069 335"/>
+<path d="M1386 736H1227L1037 611"/>
+<path d="M1386 916H897L689 759"/>
+</g>
+<g fill="#ff8546" stroke="#262321" stroke-width="2">
+<circle cx="383" cy="317" r="8"/>
+<circle cx="547" cy="513" r="8"/>
+<circle cx="325" cy="769" r="8"/>
+<circle cx="913" cy="224" r="8"/>
+<circle cx="1069" cy="335" r="8"/>
+<circle cx="1037" cy="611" r="8"/>
+<circle cx="689" cy="759" r="8"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="600" font-size="30" fill="#fff">
+<text x="52" y="229" text-anchor="start">Plaque V12</text>
+<text x="52" y="382" text-anchor="start">Bobines</text>
+<text x="52" y="685" text-anchor="start">Volant moteur</text>
+<text x="1386" y="96" text-anchor="end">Admission</text>
+<text x="1386" y="256" text-anchor="end">Papillon</text>
+<text x="1386" y="721" text-anchor="end">Collecteur</text>
+<text x="1386" y="901" text-anchor="end">Précatalyseurs</text>
+</g></svg>

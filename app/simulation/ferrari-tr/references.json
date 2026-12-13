@@ -1,0 +1,73 @@
+{
+  "title": "F113 A · Ferrari Testarossa",
+  "intro": "Présentée à Paris en 1984, la Testarossa européenne développe 390 ch à 6 300 tr/min. Son douze cylindres à plat occupe la partie centrale arrière de la voiture. Les couvercles rouges des arbres à cames lui donnent son nom.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux systèmes d’injection",
+      "caption": "Les deux chambres d’admission nervurées dominent les couvre-arbres rouges.",
+      "description": "L’air filtré se sépare entre deux systèmes Bosch K-Jetronic. Chacun mesure le débit d’air de six cylindres et répartit l’essence entre six injecteurs mécaniques. Retirez les plénums pour suivre le trajet des douze conduits jusqu’aux culasses.",
+      "links": [
+        {
+          "caption": "Ferrari · notice 1985, alimentation du moteur",
+          "href": "https://www.iw1axr.eu/manuali_uso/1985%20Owners%20Manual%20Testarossa.pdf#page=64",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Red Headed · identifier la version européenne F113 A",
+          "href": "https://www.red-headed.com/testarossa_versions.html",
+          "kind": "Répertoire"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Six manetons pour douze bielles",
+      "caption": "Le vilebrequin sépare les deux bancs de six cylindres.",
+      "description": "Amenez le cylindre 1 à 360° puis sélectionnez le 7. Le premier piston est au plus près de sa culasse et le second au plus loin de la sienne. Les deux bielles partagent un maneton et se décalent légèrement dans la longueur du vilebrequin pour tenir côte à côte.",
+      "links": [
+        {
+          "caption": "Ferrari · caractéristiques du moteur et de la distribution, p. 10",
+          "href": "https://www.iw1axr.eu/manuali_uso/1985%20Owners%20Manual%20Testarossa.pdf#page=11",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Ferrari · ordre d’allumage et implantation des distributeurs",
+          "href": "https://www.iw1axr.eu/manuali_uso/1985%20Owners%20Manual%20Testarossa.pdf#page=72",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Deux courroies, quatre arbres à cames",
+      "caption": "Les couvercles, les arbres et les deux courroies se séparent dans la vue éclatée.",
+      "description": "Chaque banc possède un arbre d’admission et un arbre d’échappement. Chaque arbre actionne douze soupapes. Revenez en coupe et choisissez Distribution pour comparer la rotation des quatre poulies à celle du vilebrequin.",
+      "links": [
+        {
+          "caption": "Ferrari · entraînement des arbres à cames, figure 40",
+          "href": "https://www.iw1axr.eu/manuali_uso/1985%20Owners%20Manual%20Testarossa.pdf#page=61",
+          "kind": "PDF"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "La notice 1985 indique 4 942 cm³. Les cotes nominales de 82 × 78 mm donnent environ 4 943 cm³ par calcul.",
+    "La longueur des bielles, les entraxes, les dentures et les tracés de courroie sont estimés. Les soupapes suivent un cycle pédagogique sans croisement.",
+    "Les quatre sorties d’échappement sont séparées pour suivre les impulsions. Les circuits de refroidissement et d’huile s’arrêtent au moteur.",
+    "La maquette montre la boîte derrière le volant pour dégager les pignons. La boîte réelle se trouve sous le moteur. Les deux disques d’embrayage sont réunis en un seul élément."
+  ],
+  "links": [
+    {
+      "caption": "Ferrari · embrayage, rapports de boîte et couple final, p. 13",
+      "href": "https://www.iw1axr.eu/manuali_uso/1985%20Owners%20Manual%20Testarossa.pdf#page=14",
+      "kind": "PDF"
+    },
+    {
+      "caption": "Mitorosso · historique et caractéristiques de la Testarossa",
+      "href": "https://mitorosso.com/testarossa/",
+      "kind": "Dossier"
+    }
+  ]
+}

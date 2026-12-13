@@ -1,0 +1,62 @@
+{
+  "title": "Mercedes 190 E Evo II · La course courte du M 102.992",
+  "intro": "Présentée à Genève en mars 1990, la 190 E 2.5-16 Evolution II a servi à homologuer la berline engagée en DTM. Mercedes en a construit 502 exemplaires. La maquette représente le moteur de route de 235 ch à 7 200 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Quatre conduites d’essence en pleine vue",
+      "description": "Suivez les tubes dorés. Le doseur-distributeur Bosch KE-Jetronic répartit l’essence entre quatre injecteurs mécaniques. Chaque injecteur pulvérise en continu dans un conduit d’admission, avant les soupapes. Retirez la boîte à air pour découvrir le plateau-sonde qui mesure le débit d’air.",
+      "caption": "Le faisceau noir relie l’allumeur aux bougies centrales. Les tubes métalliques alimentent les injecteurs sur le côté de la culasse.",
+      "links": [
+        {
+          "caption": "Mercedes 190E-16V-Club · Moteur et injection de l’Evo II",
+          "kind": "Fiche technique",
+          "href": "https://190e-16v-club.de/index.php/16er-modelle/2-public/13-190e-2-5-16-evo-ii"
+        },
+        {
+          "caption": "Motor1 · Le compartiment moteur de l’Evolution II",
+          "kind": "Photographies",
+          "href": "https://fr.motor1.com/news/404625/histoire-mercedes-190e-evo2/"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux pistons au même niveau, deux temps différents",
+      "description": "Figez la combustion du premier cylindre. Le piston 4 descend lui aussi, mais ses soupapes d’admission sont ouvertes. Ces deux pistons occupent la même position à chaque instant. Leurs cycles sont décalés d’un tour de vilebrequin.",
+      "caption": "Les quatre pistons ont un diamètre nominal de 97,3 mm pour une course de 82,8 mm. Chacun balaie environ 616 cm³.",
+      "links": [
+        {
+          "caption": "Mercedes-Benz · Le développement du quatre-cylindres et ses 7 700 tr/min",
+          "kind": "Constructeur",
+          "href": "https://media.mercedes-benz.com/en/article/4e61dcd8-fd75-47ca-830c-056734a165c2"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Quatre contrepoids et une chaîne simple",
+      "description": "Isolez le vilebrequin. Les quatre grandes masses à l’opposé des manetons équilibrent une partie des efforts d’inertie. Mercedes en a réduit le nombre de huit à quatre et a allégé les bielles. Sur la face avant, une chaîne à une seule rangée de rouleaux entraîne les deux arbres à cames.",
+      "caption": "Les quatre tubes d’échappement quittent la culasse à l’opposé de l’admission. L’Evolution II de route possède deux catalyseurs métalliques.",
+      "links": [
+        {
+          "caption": "Mercedes-Benz W201 16V Club · Comparaison des versions seize soupapes",
+          "kind": "Données techniques",
+          "href": "https://w201-16v-club.de/clubinfo/typenatlas"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Moteur M 102.992 de 2 463 cm³, rapport volumétrique de 10,5 pour 1 et couple maximal de 245 Nm. Le cylindre 1 est côté distribution.",
+    "Le bloc est incliné de 15° vers la droite. Les profils de cames, les levées, la géométrie des conduits et le routage des courroies sont simplifiés. Le plateau-sonde, le papillon et les réglages de l’allumeur restent fixes.",
+    "Les deux catalyseurs sont rapprochés du collecteur. Le trajet lumineux illustre une branche. La boîte manuelle a cinq rapports avec prise directe en cinquième."
+  ],
+  "links": [
+    {
+      "caption": "MB190e16v · Identification du moteur et rapports de boîte",
+      "kind": "Tableaux",
+      "href": "https://mb190e16v.com/technics/"
+    }
+  ]
+}

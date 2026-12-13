@@ -1,0 +1,15 @@
+node_modules
+.nuxt
+.output
+.vercel
+.data
+dist
+coverage
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Copies de travail des publications des constructeurs
+/docs/*/originaux/

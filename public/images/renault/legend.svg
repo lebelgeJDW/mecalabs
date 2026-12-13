@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1440 1010" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#d7e2f1" stroke-width="2" fill="none" stroke-opacity=".85">
+<path d="M56 272H309L462 429 M56 551H328L563 480 M56 816H410L644 906 M1384 193H1125L954 352 M1384 503H1132L778 466 M1384 757H1040L761 666"/>
+</g>
+<g fill="#ff8546" stroke="#262321" stroke-width="2">
+<circle cx="462" cy="429" r="8"/><circle cx="563" cy="480" r="8"/><circle cx="644" cy="906" r="8"/>
+<circle cx="954" cy="352" r="8"/><circle cx="778" cy="466" r="8"/><circle cx="761" cy="666" r="8"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="600" font-size="30" fill="#fff">
+<text x="56" y="252">Air filtré</text><text x="56" y="531">Compresseur</text><text x="56" y="796">Vers la ligne</text>
+<g text-anchor="end">
+<text x="1384" y="173">Distribution</text><text x="1384" y="483">Écran thermique</text><text x="1384" y="737">Catalyseur</text>
+</g></g></svg>

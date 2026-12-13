@@ -1,0 +1,72 @@
+{
+  "title": "Audi quattro · Le cinq-cylindres WR de 1980",
+  "intro": "Au Salon de Genève de 1980, Audi dévoile son coupé à transmission intégrale permanente. Son cinq-cylindres de 2 144 cm³ reprend le moteur turbo de l’Audi 200 5T et reçoit un échangeur air-air. La puissance passe de 170 à 200 ch.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Le trajet de l’air, du filtre au plénum",
+      "description": "En vue complète, choisissez « Voir l’échappement » et repérez le K26. Les gaz brûlés entraînent la turbine et, sur le même arbre, le compresseur. Celui-ci réchauffe l’air en le comprimant. Suivez la durite basse jusqu’à l’échangeur placé à l’avant. L’air refroidi remonte par la durite haute vers le papillon et le plénum qui alimente les cinq cylindres.",
+      "caption": "À gauche, le faisceau de l’échangeur. Les câbles rouges relient le distributeur aux cinq bougies latérales.",
+      "links": [
+        {
+          "caption": "Audi · Du moteur 5T au WR de la quattro, p. 5",
+          "kind": "Constructeur",
+          "href": "https://www.audi-mediacenter.com/en/press-releases/40-years-of-audi-five-cylinder-engines-6616/download#page=5"
+        },
+        {
+          "caption": "Coupé WR de mars 1981 · Compartiment moteur",
+          "kind": "Photos",
+          "href": "https://rmsothebys.com/auctions/sm23/lots/p0016-1981-audi-quattro/"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Cinq combustions en deux tours",
+      "description": "En coupe, choisissez le cylindre 1 et placez le curseur à 360°. Avancez de 144° puis sélectionnez le cylindre 2. Il atteint à son tour le début de la combustion. Les cylindres 4, 5 puis 3 suivent au même intervalle. Dans la vue Distribution, la grande poulie entraîne un arbre à cames unique pour les dix soupapes.",
+      "caption": "Des poussoirs mécaniques transmettent la levée de chaque came à sa soupape. Les cinq manetons se répartissent sur le tour du vilebrequin.",
+      "links": [
+        {
+          "caption": "WR, GV et MB · Alésage, course et allumage",
+          "kind": "Données moteur",
+          "href": "https://www.sealtd.net/quattro/ishamresearch/quattro/ur_quattro/10v_engine/00-1.html"
+        },
+        {
+          "caption": "UK quattro Network · Soupapes, turbo et boîte 016",
+          "kind": "Fiche technique",
+          "href": "https://www.audifans.com/mirror/www.isham-research.co.uk/quattro/specifications.html"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Le dosage mécanique de l’essence",
+      "description": "En vue éclatée, isolez le doseur-distributeur Bosch puis les cinq conduites. Le débit d’air déplace un plateau relié au piston de dosage. Chaque injecteur pulvérise en continu dans son conduit. Si la soupape est fermée, le mélange attend son ouverture pour rejoindre la chambre. Dans la maquette, les injecteurs restent visibles avec leur siège en coupe.",
+      "caption": "Les conduites dorées de la K-Jetronic desservent chacune un injecteur. Le faisceau rouge transporte la haute tension.",
+      "links": [
+        {
+          "caption": "Bosch Classic · Plateau-sonde et piston doseur",
+          "kind": "Schéma",
+          "href": "https://www.bosch-classic.com/de/media/pdfs/downloads/lehrtafeln/en/k-jetronic_lehrtafel_bosch_en.pdf"
+        },
+        {
+          "caption": "Audi quattro WR · Moteur et transmission",
+          "kind": "Fiche technique",
+          "href": "https://urquattro.at/modellgesch/mod_td.htm"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Version routière européenne WR de 200 ch à 5 500 tr/min, avec un couple de 285 Nm à 3 500 tr/min. L’alésage mesure 79,5 mm et la course 86,4 mm. Le rapport volumétrique est de 7 pour 1.",
+    "La maquette montre le bloc à la verticale. La longueur des bielles, les levées, les profils de cames, les dentures et les conduites sont reconstitués. Le cycle simplifié sépare les quatre temps sans croisement des soupapes. La vitesse du turbo est illustrative.",
+    "Les rapports de boîte correspondent à la première version de la 016. Le différentiel central, le renvoi aux essieux et les blocages de la transmission intégrale restent hors champ."
+  ],
+  "links": [
+    {
+      "caption": "FIA · Audi quattro, homologation 671 du 2 janvier 1981",
+      "kind": "Archive sportive",
+      "href": "https://historicdb.fia.com/node/94059"
+    }
+  ]
+}

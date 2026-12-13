@@ -1,0 +1,72 @@
+{
+  "title": "250 GTO · Le V12 Colombo de 1962",
+  "intro": "Sous le capot de la 250 GTO, les douze cornets se dressent entre deux couvre-arbres noirs. Ce V12 à 60° de 2 953 cm³ développe 300 ch à 7 400 tr/min dans la configuration retenue.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Douze conduits pour six carburateurs",
+      "description": "Retirez les cornets, puis isolez les Weber 38 DCN. Chaque carburateur possède deux corps. En passant dans le rétrécissement d’un corps, l’air accélère et la pression baisse. L’essence entre alors dans le courant d’air. Le mélange rejoint le cylindre par sa propre pipe d’admission.",
+      "caption": "Les deux rangées de six cornets encadrent la commande des papillons.",
+      "links": [
+        {
+          "caption": "Ferrari · 250 GTO",
+          "kind": "Constructeur",
+          "href": "https://www.ferrari.com/en-EN/auto/250-gto"
+        },
+        {
+          "caption": "Type 168 Comp/62 · Carburateurs et caractéristiques",
+          "kind": "Archive",
+          "href": "https://a1.myautoworld.com/3087"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux bielles sur chaque maneton",
+      "description": "Choisissez le cylindre 1 et placez le curseur à 360°. Passez au cylindre 7 sans déplacer le vilebrequin. Sa bielle s’articule sur le même maneton, mais son piston atteint le point mort haut 60° plus tard. Sur chaque banc, un arbre à cames actionne les douze soupapes par des culbuteurs.",
+      "caption": "La coupe montre les six manetons, les deux arbres à cames et la chaîne commune.",
+      "links": [
+        {
+          "caption": "Manuel Ferrari 250 GT de 1962 · Distribution, p. 37 et 41",
+          "kind": "Manuel",
+          "href": "https://www.manualslib.com/manual/4045042/Ferrari-250-Gt-1962.html"
+        },
+        {
+          "caption": "V12 Colombo 250 · Repérage et ordre d’allumage",
+          "kind": "Photos",
+          "href": "https://silodrome.com/ferrari-colombo-v12/"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Les bougies à l’extérieur du V",
+      "description": "Chaque banc possède sa bobine et son allumeur. Les fils rouges quittent les allumeurs à l’arrière et rejoignent les bougies latérales. Ce montage laisse le centre du V disponible pour l’admission. Le fond de carter recueille l’huile avant son retour au réservoir séparé.",
+      "caption": "La vue éclatée sépare l’allumage, les culasses, les cylindres et le carter sec.",
+      "links": [
+        {
+          "caption": "Ferrari · V12 Tipo 168 Comp et boîte, modèle à l’échelle 1/4",
+          "kind": "Repère visuel",
+          "href": "https://store.ferrari.com/en-us/cavallino/collectibles/replica-and-scale-models/engines/ferrari-250-gto-engine-and-gearbox-model-in-14-scale-LA0I2f11.html"
+        },
+        {
+          "caption": "The Car · Ferrari 250, planche technique p. 1230",
+          "kind": "PDF",
+          "href": "https://static1.squarespace.com/static/55b17431e4b07de0642552ee/t/577f278a2994caa7930e609d/1467950997436/1985-00_The_Car.pdf#page=3"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage de 73 mm et la course de 58,8 mm déterminent la cylindrée. Le rapport volumétrique retenu est de 9,8 pour 1. L’entraxe des cylindres, la longueur de bielle et le décalage des bancs sont estimés.",
+    "L’ordre d’allumage provient d’un autre V12 Colombo de la famille 250. Les levées de soupapes, les culbuteurs, le trajet de la chaîne et le cheminement des conduites sont schématiques. Les papillons restent fixes et le modèle regroupe les sorties d’échappement par banc.",
+    "Les cinq rapports proviennent du règlement américain de compétition de 1967. Le choix du couple de pont variait selon le circuit. L’arbre de transmission et le pont arrière sont hors champ."
+  ],
+  "links": [
+    {
+      "caption": "SCCA · Ferrari 250 GTO, catégorie B, p. 259",
+      "kind": "PDF",
+      "href": "https://www.svocop.com/Articles/2013UpdatedVintageGCRRuleBook.pdf#page=259"
+    }
+  ]
+}

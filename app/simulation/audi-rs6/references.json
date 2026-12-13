@@ -1,0 +1,77 @@
+{
+  "title": "DJPB · Le V8 biturbo de la RS 6 Avant",
+  "intro": "La RS 6 Avant C8 de 600 ch associe un V8 de 3 996 cm³ à une boîte tiptronic à huit rapports. Son couple maximal de 800 Nm est disponible entre 2 050 et 4 500 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux turbos entre les culasses",
+      "description": "Retirez le cache RS puis les prises d’air. Vous découvrez les deux compresseurs face aux accessoires. Chaque turbo reçoit les gaz brûlés d’un seul banc, côté intérieur du V. L’air comprimé rejoint les échangeurs puis les collecteurs d’admission, sur les flancs du moteur.",
+      "caption": "Les prises d’air jumelles et les deux échangeurs encadrent le V8 ouvert à 90°.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "RS 6 Avant C8 · présentation de 2019, moteur et hybridation",
+          "href": "https://uploads.audi-mediacenter.com/system/production/uploaded_files/15950/file/00f52e48ecf386a2df7f60327d91f2e96ce93a50/de_BasisInfo_RS_6_Avant.pdf?1573802095=&disposition=attachment#page=7"
+        },
+        {
+          "kind": "Audi",
+          "caption": "EA825 · collecteurs et deux turbos à double entrée, pages 73 et 74",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172005-0001.pdf#page=73"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Quatre manetons pour huit cylindres",
+      "description": "Les bielles des cylindres 1 et 5 pivotent autour du même maneton. Faites avancer le cycle pour observer le décalage d’un quart de tour entre les points morts hauts des deux pistons. Sur ce vilebrequin en croix, les manetons occupent deux plans perpendiculaires.",
+      "caption": "En coupe, les soupapes d’échappement se trouvent du côté intérieur de chaque banc.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Famille EA825 · ordre d’allumage et conception du vilebrequin",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172005-0001.pdf#page=7"
+        },
+        {
+          "kind": "Audi",
+          "caption": "Désactivation des cylindres 2, 3, 5 et 8 à charge partielle",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172005-0001.pdf#page=26"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "La distribution côté boîte",
+      "description": "Repérez les deux chaînes derrière les culasses. Une roue intermédiaire prend le mouvement sur le vilebrequin et en inverse le sens. Les chaînes entraînent les quatre arbres à cames. Revenez en coupe et choisissez Distribution pour suivre chaque trajet.",
+      "caption": "L’éclaté sépare les carters, les chaînes et les deux paires d’arbres à cames.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Entraînement des arbres à cames par renvoi et chaînes",
+          "href": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172005-0001.pdf#page=31"
+        },
+        {
+          "kind": "Audi",
+          "caption": "RS 6 Avant · cotes, performances et boîte tiptronic",
+          "href": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1184/file_en/6124caef9007249169df603b05d8cb70b2982f3f/eTD-Audi-RS6-Avant-TFSI-441kW_240613.pdf?1718380177=&disposition=attachment#page=1"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "La maquette suit la fiche Audi de juin 2024 pour le rapport volumétrique de 9,7 pour 1. Le dossier de lancement en indiquait 10,1 pour 1.",
+    "Les huit cylindres restent actifs. Les levées, la géométrie des bielles, les pignons et la commande de la pompe à eau sont simplifiés. Le modèle garde un calage fixe.",
+    "Les deux rotors tournent à une vitesse illustrative. Les échangeurs ont été écartés pour rendre le circuit lisible. Le réseau 48 V et le différentiel quattro ne sont pas simulés."
+  ],
+  "links": [
+    {
+      "kind": "Bosch",
+      "caption": "Catalogue de filtres · code DJPB de la version 441 kW",
+      "href": "https://www.boschaftermarket.com/xrm/media/images/country_specific/no/services_10/download_cen/filter_online_version.pdf#page=73"
+    },
+    {
+      "kind": "Audi",
+      "caption": "Programme d’autoformation 920493 · famille EA825",
+      "href": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172005-0001.pdf"
+    }
+  ]
+}

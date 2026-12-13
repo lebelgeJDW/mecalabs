@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1440 1010" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#d7e2f1" stroke-width="2" fill="none" stroke-opacity=".85">
+    <path d="M56 254H323L452 316 M56 537H323L578 420 M56 811H382L616 892 M1384 198H1114L1028 323 M1384 468H1060L804 596 M1384 762H1015L809 726"/>
+  </g>
+  <g fill="#ff8546" stroke="#262321" stroke-width="2">
+    <circle cx="452" cy="316" r="8"/><circle cx="578" cy="420" r="8"/><circle cx="616" cy="892" r="8"/>
+    <circle cx="1028" cy="323" r="8"/><circle cx="804" cy="596" r="8"/><circle cx="809" cy="726" r="8"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-weight="600" font-size="30" fill="#fff">
+    <text x="56" y="234">Air filtré</text><text x="56" y="517">Compresseur</text><text x="56" y="791">Vers la ligne</text>
+    <g text-anchor="end">
+      <text x="1384" y="178">Distribution</text><text x="1384" y="448">Catalyseur</text><text x="1384" y="742">Filtre à particules</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,302 @@
+{
+  "title": "F4R 874 · Mégane III R.S. 250",
+  "intro": "En 2009, Renault Sport annonce 250 ch à 5 500 tr/min et 340 Nm à 3 000 tr/min. Le bloc en fonte porte une culasse en aluminium à 16 soupapes. Vu du tablier, le turbo se trouve entre les conduits d’échappement et le catalyseur. Le volant moteur est à gauche.",
+  "sections": [
+    {
+      "plate": 1005,
+      "title": "La version de lancement",
+      "description": "La maquette suit la fiche belge de la R.S. 250, type DZ1N06. Le quatre-cylindres de 1 998 cm³ est monté en travers et incliné de 8° vers l’arrière. Les ouvertures du cache donnent accès au bouchon d’huile et à la jauge.",
+      "caption": "Vue côté radiateur, avec le cache argenté.",
+      "links": [
+        {
+          "kind": "Renault",
+          "caption": "Présentation de la R.S. 250 · mars 2009",
+          "href": "https://media.alpinecars.com/nouvelle-megane-renault-sport-250-ch-de-pur-plaisir/?lang=fra"
+        },
+        {
+          "kind": "Renault",
+          "caption": "Lancement commercial · octobre 2009",
+          "href": "https://media.renault.ch/fr/article/19012"
+        },
+        {
+          "kind": "PDF",
+          "caption": "Brochure belge · moteur, p. 26",
+          "href": "https://autocatalogarchive.com/wp-content/uploads/2019/04/Renault-Megane-Coupe-RS-2009-BE.pdf#page=26"
+        },
+        {
+          "kind": "PDF",
+          "caption": "R.S. 250 australienne · fiche, p. 6",
+          "href": "https://xr793.org/wp-content/uploads/2023/04/2010-Renault-Megane-RS-250-AUS.pdf#page=6"
+        },
+        {
+          "kind": "Photo",
+          "caption": "Cache en place · Esprit Moteur",
+          "href": "https://www.espritmoteur.fr/wp-content/uploads/IMG_20200819_141313-1-1024x472.jpg"
+        }
+      ]
+    },
+    {
+      "plate": 1010,
+      "title": "Les pastilles de fonderie",
+      "caption": "Trois pastilles sous le plan de joint du bloc en fonte",
+      "description": "Les disques sur le flanc obturent des ouvertures laissées par la fabrication du bloc. Le catalogue confirme la référence 110103894R du F4R 874. La position des trois pastilles et le profil des renforts sont estimés à partir d’un bloc de Mégane II R.S.",
+      "links": [
+        {
+          "caption": "Mégane III · F4R 874, repère 1",
+          "href": "https://partsouq.com/fr/catalog/genuine/unit?c=Renault&cid=75564&q=&ssd=%24%2AKwHN-ejNjZuMspCNjbbJy5WBoaa4ycbLytj3xIyKua2xtbe08ebKoI6Kjr-psKHn-vDNxLQ7VpmYlcOI_ba3h5uNvsiFz8XTv87IyM7Nz8KS1tmakIybkJqcu-uZhM7OvIaSm5eOxcfQmqyWl4u-tMqW1tqQjou4zs3IytjY1Y2bl4y_s8jL2N3XkJqcuLHPyc-WmYyBi5Ccv82HjM-a9M7PzMrPxs_IkZ4AAAAA8WfVfg%3D%3D%24&uid=44254&vid=0",
+          "kind": "Catalogue"
+        },
+        {
+          "caption": "Mégane II R.S. · bloc apparenté",
+          "href": "https://k-tecracing.com/products/genuine-renault-megane-2rs-block-used",
+          "kind": "Photos"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Injection et allumage",
+      "description": "L’air sort du compresseur, traverse l’échangeur frontal puis rejoint le papillon côté boîte. La rampe alimente quatre injecteurs dans les conduits d’admission. Une bobine crayon surmonte chaque bougie, au milieu des deux rangées de soupapes.",
+      "caption": "Cache retiré, collecteur devant la rampe et les bobines.",
+      "links": [
+        {
+          "kind": "Photo",
+          "caption": "Culasse et bobines · Renomotive",
+          "href": "https://i.ebayimg.com/images/g/FCoAAeSw1blpLvZy/s-l1200.jpg"
+        },
+        {
+          "kind": "Photo",
+          "caption": "Admission et filtre à huile · Renomotive",
+          "href": "https://i.ebayimg.com/images/g/cqMAAeSwBjtpLvZy/s-l1200.jpg"
+        },
+        {
+          "kind": "PDF",
+          "caption": "Emplacement de l’échangeur d’origine · Forge Motorsport, p. 7–10",
+          "href": "https://www.mtk-tuning.com/media/documentspdf/montage_echangeur_megane_3_rs_.pdf#page=7"
+        },
+        {
+          "kind": "Pièce",
+          "caption": "Conduit entre turbo et échangeur · Optimiz Access",
+          "href": "https://www.optimiz-access.fr/fr/optimiz-access/10530-durite-conduit-air-echangeur-turbo-megane-3-rs.html"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Du piston au volant bimasse",
+      "description": "L’alésage mesure 82,7 mm et la course 93 mm. Avec un rayon de manivelle de 46,5 mm et un entraxe de bielle de 144 mm, le piston ne se déplace pas à vitesse constante. Les cylindres 1 et 4 montent ensemble, mais leurs combustions sont décalées d’un tour. Le n° 1 est côté volant.",
+      "caption": "Coupe au début de la détente du cylindre 1. Ordre 1 → 3 → 4 → 2.",
+      "links": [
+        {
+          "kind": "Pièce",
+          "caption": "Bielles Renault · entraxe et axe, D-TechRacing",
+          "href": "https://www.d-techracing.com/kit-4-bielles-origine-renault-pour-megane-3rs-c2x40051229"
+        },
+        {
+          "kind": "Adaptable",
+          "caption": "Pistons Wössner · hauteur d’axe, Lorrtec",
+          "href": "https://lorrtec-racing-parts.com/produit/kit-piston-wossner-renault-megane-3-rs-265cv/"
+        },
+        {
+          "kind": "Famille F4R",
+          "caption": "Numérotation côté volant · exemple Duster",
+          "href": "https://aubito.ru/fr/duster/reglage-du-point-mort-haut-du-premier-cylindre-du-renault-duster"
+        },
+        {
+          "kind": "Famille F4R",
+          "caption": "Ordre d’allumage · notice Renault Avantime, p. 168",
+          "href": "https://fr.e-guide.renault.com/sites/default/files/olds_pdfs/647_2_D66_Avantime/Avantime_-_647-2_FRA.pdf#page=168"
+        }
+      ]
+    },
+    {
+      "plate": 1003,
+      "title": "Distribution et 16 soupapes",
+      "description": "La courroie crantée synchronise les deux arbres à cames. Le déphaseur déplace le moment d’ouverture des huit soupapes d’admission sans changer leur levée maximale. Il reste à phase fixe dans l’animation. Les diamètres de tête retenus sont de 32,3 mm à l’admission et 29 mm à l’échappement.",
+      "caption": "Distribution découverte. Le déphaseur est à droite sur cette vue.",
+      "links": [
+        {
+          "kind": "PDF",
+          "caption": "Renault Collection 2012 · distribution du F4R 874, p. 1",
+          "href": "https://www.planeterenault.com/UserFiles/files/doc/caracMegRS2012.pdf#page=1"
+        },
+        {
+          "kind": "Pièce",
+          "caption": "Déphaseur d’admission · 38 dents, F4R 874",
+          "href": "https://www.auto-doc.fr/pieces-detachees/poulie-darbre-a-came-15053/renault/megane/megane-iii-coupe-dz0-1/57297-2-0-r-s"
+        },
+        {
+          "kind": "Pièce",
+          "caption": "Soupape d’admission · D-TechRacing",
+          "href": "https://www.d-techracing.com/8-soupapes-admission-origine-renault-pour-megane-3rs-c2x40524615"
+        },
+        {
+          "kind": "Pièce",
+          "caption": "Soupape d’échappement · D-TechRacing",
+          "href": "https://www.d-techracing.com/8-soupapes-echappement-origine-renault-pour-megane-3rs-c2x40030142"
+        },
+        {
+          "href": "https://fliphtml5.com/wbqu/svir/Courroie_de_distribution%3A_d%C3%A9poseinstallation%26%2339%3B/",
+          "kind": "Schémas",
+          "caption": "Mégane III X95 2.0 RS 250, F4R 874 · Vivid Automotive Data, 26 p."
+        }
+      ]
+    },
+    {
+      "plate": 1009,
+      "title": "Deux courroies distinctes",
+      "description": "La courroie extérieure entraîne l’alternateur et le compresseur de climatisation. Derrière le carter se trouve la distribution. Pour cette seconde courroie, le modèle retient 126 dents au pas de 9,525 mm et une largeur de 27 mm.",
+      "caption": "Côté distribution, alternateur au-dessus du compresseur de climatisation.",
+      "links": [
+        {
+          "kind": "Photo",
+          "caption": "Poulies et support moteur · Renomotive",
+          "href": "https://i.ebayimg.com/images/g/CekAAeSwrX9pLvZy/s-l1200.jpg"
+        },
+        {
+          "kind": "PDF",
+          "caption": "Renault Maurice · kit 130C13130R, p. 2",
+          "href": "https://www.renault.mu/CountriesData/Mauritius/images/PDF/2025/MEGANE-III-RS.pdf#page=2"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Équivalences 130C13130R · Piècesauto",
+          "href": "https://www.piecesauto.fr/oenumber/130c13130r.html"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Pas de la courroie · R.S. 250, Piècesauto24",
+          "href": "https://www.piecesauto24.be/renault-pieces/megane-iii-coupe-dz0-1/3/10504/courroie-de-distribution"
+        },
+        {
+          "kind": "Catalogue",
+          "caption": "Kits avec pompe à eau · R.S. 250, Autodoc",
+          "href": "https://www.auto-doc.fr/pieces-detachees/pompe-a-eau-kit-de-distribution-10553/renault/megane/megane-iii-coupe-dz0-1/3-2-0-tce-dz1n"
+        }
+      ]
+    },
+    {
+      "plate": 1004,
+      "title": "Une turbine à deux entrées",
+      "description": "Le collecteur conserve deux voies jusqu’à la turbine. Avec l’ordre 1 → 3 → 4 → 2, le regroupement 1 + 4 et 2 + 3 espace les impulsions de 360° dans chaque voie. Cette disposition, déduite du principe twin-scroll, limite les interactions entre cylindres.",
+      "caption": "Collecteur, carter chaud brun, compresseur et manchon d’aspiration.",
+      "links": [
+        {
+          "kind": "Photo",
+          "caption": "Turbo monté côté tablier · Renomotive",
+          "href": "https://i.ebayimg.com/images/g/FvQAAeSwDphpLvZy/s-l1200.jpg"
+        },
+        {
+          "kind": "Renault",
+          "caption": "Document de référence 2009 · moteur F4Rt RS, p. 13",
+          "href": "https://www.bnains.org/archives/communiques/Renault/20100325_Document_de_reference_2009_Renault.pdf#page=13"
+        },
+        {
+          "kind": "Sélection technique",
+          "caption": "Évolutions du moteur · Planète Renault",
+          "href": "https://www.planeterenault.com/1-gamme/1713-anciennes-renault-sport/5014-megane-3-rs/"
+        },
+        {
+          "kind": "Principe",
+          "caption": "Séparation des impulsions · BorgWarner",
+          "href": "https://www.borgwarner.com/aftermarket/news/2021/04/12/tech-tip-twin-scroll-turbo-housing"
+        },
+        {
+          "href": "https://www.nextcar.com.au/n.renault.megane.101108.rs250.html",
+          "kind": "Presse",
+          "caption": "Évolutions mécaniques de la 250 · Next Car, novembre 2010"
+        }
+      ]
+    },
+    {
+      "plate": 1008,
+      "title": "Le rotor et la régulation",
+      "description": "Les gaz chauds entraînent la roue de droite. L’arbre transmet sa rotation à la roue de gauche, qui comprime l’air frais. La wastegate dévie une partie des gaz d’échappement pour réguler la turbine. À la fermeture du papillon, la soupape de recirculation renvoie l’air comprimé vers l’entrée du compresseur.",
+      "caption": "Rotor isolé. Le profil et le nombre d’aubes sont illustratifs.",
+      "links": [
+        {
+          "kind": "Pièce",
+          "caption": "Turbo MHI TD04L d’origine · Racing Shop",
+          "href": "https://racing-shop.fr/accueil/39-renault-td04l-oem-megane-3-rs.html"
+        },
+        {
+          "kind": "Principe",
+          "caption": "Coupes et fonctionnement des turbos EFR · BorgWarner, p. 21",
+          "href": "https://www.borgwarner.com/docs/default-source/iam/boosting-technologies/efr_technical_training_book.pdf#page=21"
+        },
+        {
+          "href": "https://www.mtk-tuning.com/media/documentspdf/Forge/Renault/Notice_montage_dump_megane_3_rs_FMDVRMA.pdf#page=5",
+          "kind": "PDF",
+          "caption": "Soupape d’origine et ses trois vis · Forge Motorsport, p. 5"
+        }
+      ]
+    },
+    {
+      "plate": 1006,
+      "title": "De la chambre au catalyseur",
+      "description": "Les gaz sortent par deux soupapes par cylindre. Après la turbine, le conduit unique traverse le catalyseur primaire. Deux sondes encadrent la zone catalytique. En coupe, activez « Échappement » pour suivre le trajet des gaz jusqu’à la limite de la maquette.",
+      "caption": "Les carters deviennent translucides pour laisser voir les impulsions.",
+      "links": [
+        {
+          "kind": "Catalogue",
+          "caption": "Turbo et raccords de la DZ1N · PartSouq",
+          "href": "https://partsouq.com/en/catalog/genuine/parts?c=Renault&gid=344&q=&ssd=%24%2AKwHD9-bAvJu-uMSxtIzc95uPr6i2j5OFtZnY15SegpWelJKnx8nOsb3EwI-AlofNyM6xvcTAj4eex-iXgsnIx8TAxcfGAAAAAPOe4mM%3D%24&vid=1495"
+        }
+      ]
+    },
+    {
+      "plate": 1007,
+      "title": "250, 265 et 275 ch",
+      "description": "En 2011, la Trophy 265 passe à 360 Nm de 3 000 à 5 000 tr/min, avec une pression de suralimentation revue et une admission adaptée. En 2014, la Trophy 275 conserve ce couple et atteint 275 ch à 5 500 tr/min. La scène représente uniquement la 250 ch de lancement.",
+      "caption": "Éclaté pédagogique de la R.S. 250, boîte et embrayage déposés.",
+      "links": [
+        {
+          "kind": "Renault Sport",
+          "caption": "Trophy 265 · juin 2011",
+          "href": "https://media.alpinecars.com/megane-rs-trophy-benchmark-performance-and-versatility/?lang=eng"
+        },
+        {
+          "kind": "Renault Sport",
+          "caption": "Trophy 275 · mai 2014",
+          "href": "https://media.alpinecars.com/new-megane-rs-275-trophy-powerful-and-exclusive/?lang=eng"
+        },
+        {
+          "kind": "PDF",
+          "caption": "Comparatif australien 265 et 275 · p. 10",
+          "href": "https://imotorrenault.s3.amazonaws.com/brochure-pdf/_megane-rs265.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "plate": 1020,
+      "title": "Six rapports sur le châssis Sport",
+      "description": "Le volant bimasse et le disque relient le F4R à la boîte manuelle. Le modèle suit la PK4 019 du châssis Sport de lancement. La variante Cup utilise une autre référence avec différentiel à glissement limité. En sixième, 46 dents entraînent 31 dents avant la réduction finale.",
+      "caption": "Mégane R.S. 250 · PK4 019 · mécanismes en coupe",
+      "links": [
+        {
+          "caption": "Renault · châssis Sport et Cup, couples de pignons",
+          "href": "https://autocatalogarchive.com/wp-content/uploads/2019/04/Renault-Megane-Coupe-RS-2009-BE.pdf#page=26",
+          "kind": "PDF"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "La brochure belge de 2009 indique un rapport volumétrique de 8,5 à 1. La brochure australienne de la 250 et la fiche française de la 265 donnent 8,6 à 1. La représentation du volume gazeux reprend 8,5 à 1 avec un plafond équivalent plat.",
+    "L’animation décompose un cycle en quatre temps de 180°. Ce découpage simplifie le croisement des soupapes et les lois de levée. La vitesse du rotor est illustrative. Les couleurs indiquent les phases du cycle, sans calcul de température ni de pression.",
+    "La forme des fonderies, les entraxes des cylindres, le chemin des durites, le profil des cames et la position des galets sont reconstitués. Le filtre à air, l’échangeur frontal et la ligne sous caisse restent hors du cadre. Les parois des cylindres sont isolables à des fins pédagogiques.",
+    "Les carters et les engrenages sont schématisés. Seuls le point mort et les rapports avant sont animés. La dépose des pièces conserve le mouvement pour l’étude."
+  ],
+  "links": [
+    {
+      "kind": "Renault Sport",
+      "caption": "Historique des deux premières générations de Mégane R.S.",
+      "href": "https://media.alpinecars.com/la-saga-megane-rs-retour-sur-deux-generations-de-la-compacte-sportive-de-reference/?lang=fra"
+    },
+    {
+      "kind": "PDF",
+      "caption": "Dossier de presse « La saga Mégane R.S. » · mai 2017",
+      "href": "https://forum.lesptitesrenault.fr/Files/News/201705/MeganeRS/Renault_91558_global_fr.pdf"
+    }
+  ]
+}

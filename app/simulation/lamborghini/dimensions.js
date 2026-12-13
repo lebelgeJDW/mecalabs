@@ -1,0 +1,115 @@
+import * as T from 'three'
+import { M, PI, group, disc, ring } from '../core/metal.js'
+import { createMoving } from '../core/moving.js'
+import { beltTrack } from '../core/hardware.js'
+import { cycle, centerX, bankAngle, sign, journalX, bore, stroke, compression, mm } from './catalog.js'
+
+const crown = 30 * mm
+export const top = cycle.length + cycle.radius + crown + stroke / (compression - 1)
+const station = (s) => (s === 1 ? 9.27 : 8.8)
+const gearRadius = 0.46
+function chainPath(z, y, second) {
+  const path = new T.Path()
+  const route = beltTrack(
+    [
+      [0, 0, gearRadius],
+      [z, y, gearRadius * 2],
+      [-z, y, gearRadius * 2],
+    ],
+    [0, 1, 2],
+  )
+  route.forEach(([a, b], i) => (i ? path.lineTo(a, b) : path.moveTo(a, b)))
+  path.closePath()
+  path.arcLengthDivisions = 1200
+  return {
+    path,
+    station: station(second ? -1 : 1),
+    links: 2 * Math.round((path.getLength() * 4) / (PI * gearRadius)),
+  }
+}
+export const dimensions = {
+  bankAngle,
+  rodWidthScale: 0.77,
+  armSpread: 0.192,
+  chainPath,
+  seatY: top + 0.057,
+  valveTilt: 0.29,
+  headOffset: top - 5.24,
+  pinRadius: 0.261,
+  pinBore: 0.145,
+  eyeRadius: 0.366,
+  pinHalfWidth: 1.142,
+  boss: [0.283, 0.32, 0.271, 0.341],
+  graphite: true,
+  flangeX: -8.71,
+  camLength: 17.3,
+  shaft: [9.06, 2.4],
+  dualMass: false,
+  secondaryPulley: false,
+  gearOffset: -0.94,
+  crankGear: [gearRadius - 0.02, 16, 0.22, 6],
+  pistonScale: [1, crown / 0.7, 1],
+  injector: [0, 6.03, -1.98],
+  flyX: -9.24,
+  flyScale: 1.016,
+  pulleyX: 10.21,
+  gasRadius: bore / 2 - 0.012,
+  crown,
+  ceiling: top,
+  portRadius: 0.225,
+  pipeRadius: 0.46,
+  cutParts: ['sump'],
+}
+// Each pair straddles the same throw. Its rest angle includes the first bank's 30° inclination.
+const crankCycle = { ...cycle, count: 6, centerX: journalX, phaseOffset: (n) => cycle.phaseOffset(n) + 30 }
+const base = createMoving(crankCycle, dimensions)
+const cams = []
+for (const first of [1, 7]) {
+  const s = sign(first)
+  const camBank = createMoving(
+    {
+      ...cycle,
+      count: 6,
+      centerX: (n) => centerX(n + first - 1),
+      phaseOffset: (n) => cycle.phaseOffset(n + first - 1),
+    },
+    {
+      ...dimensions,
+      intakeSide: -s,
+      camGears(g, side, gear) {
+        const x = station(s)
+        disc(g, M.deep, (8.54 + x) / 2, 0, 0, 0.298, x - 8.37, 'x')
+        gear(group(g, x), 2 * gearRadius - 0.028, 32, 0.213, 6)
+        disc(g, M.plate, x + 0.16, 0, 0, 0.516, 0.13, 'x')
+        ring(g, M.rim, x + 0.21, 0, 0, 0.472, 0.365, 0.106, 'x')
+        disc(g, M.bright, x + 0.25, 0, 0, 0.22, 0.123, 'x')
+      },
+    },
+  )
+  for (const side of [-s, s])
+    cams.push({
+      id: (side === -s ? 'camL' : 'camR') + (s < 0 ? 'B' : ''),
+      bank: bankAngle(first),
+      side,
+      build: (g) => camBank.cam(g, side),
+    })
+}
+export const moving = {
+  ...base,
+  cams,
+  chain(g, second = false) {
+    const plane = group(g)
+    plane.rotation.x = bankAngle(second ? 7 : 1)
+    return base.chain(plane, second)
+  },
+  pulley(g) {
+    base.pulley(g)
+    const second = group(g, station(-1) - dimensions.pulleyX)
+    ring(second, M.rim, 0, 0, 0, gearRadius - 0.012, 0.284, 0.211, 'x')
+    for (let j = 0; j < 16; j++) {
+      const tooth = group(second)
+      tooth.rotation.x = (j * PI) / 8
+      disc(tooth, M.steel, 0, gearRadius, 0, 0.041, 0.219, 'x', 0.006, 9)
+    }
+  },
+}

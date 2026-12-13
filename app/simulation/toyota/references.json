@@ -1,0 +1,249 @@
+{
+  "title": "Le 1ZZ-FE côté boîte",
+  "intro": "La boîte se fixe dans l’axe du volant. Les durites passent au-dessus et le collecteur descend de l’autre côté du bloc, vers l’arrière de la voiture.",
+  "sections": [
+    {
+      "plate": 1004,
+      "title": "Le volant et l’embrayage",
+      "description": "Sur la version manuelle, huit vis fixent le volant au vilebrequin. La piste circulaire reçoit le disque d’embrayage. Sur la première photo, les grands ajours appartiennent au plateau d’une version automatique. On y voit bien l’espace libre devant la transmission.",
+      "caption": "Maquette 3D · volant et démarreur isolés",
+      "links": [
+        {
+          "href": "https://texasjdmmotors.com/cdn/shop/files/P1080606_1024x1024%402x.jpg?v=1735669503",
+          "kind": "Photo",
+          "caption": "Profil côté boîte automatique · Texas JDM"
+        },
+        {
+          "href": "https://md-jdmmotors.com/images/engine-gallery/large/529-IMG_4848__1280x853_.jpg",
+          "kind": "Photo",
+          "caption": "Face du bloc dégagée · MD JDM"
+        },
+        {
+          "href": "https://i.ebayimg.com/images/g/cPQAAOSw0nFnRPqW/s-l1200.jpg",
+          "kind": "Photo",
+          "caption": "Mécanisme d’embrayage monté · pièce d’occasion"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/750543417/",
+          "kind": "Éclaté",
+          "caption": "Volant manuel et plateau automatique · Corolla"
+        },
+        {
+          "href": "https://ttes.lk/upload/resources/Corolla%202004%20Engine%20Mechanical%26aqwe%2665f17dc282c0c1710325186535.pdf#page=32",
+          "kind": "Manuel",
+          "caption": "Les huit vis du volant · Toyota RM1037U, étape 56"
+        }
+      ]
+    },
+    {
+      "plate": 1010,
+      "title": "Une ouverture autour des chemises",
+      "caption": "Le passage du liquide entoure les quatre cylindres du 1ZZ-FE",
+      "description": "La bande sombre suit le contour des quatre cylindres réunis au centre du bloc. Ce passage de liquide reste ouvert côté culasse. Toyota intègre aussi le logement de la pompe à eau à la fonderie en aluminium.",
+      "links": [
+        {
+          "caption": "Toyota · dessin du bloc, figure 18",
+          "href": "https://locost7.info/files/engine/1zzfe.pdf#page=9",
+          "kind": "PDF"
+        },
+        {
+          "caption": "1ZZ-FE · contrôle du bloc et des paliers",
+          "href": "https://toyotaspace.com/wp-content/uploads/2025/05/1ZZ-FE-cylinder-block.pdf",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1003,
+      "title": "Trois trajets distincts",
+      "description": "Le gros raccord en haut dessert le radiateur avant. Les deux conduites plus fines rejoignent le chauffage de l’habitacle. Le retour inférieur du radiateur va au thermostat, côté admission. Les flexibles sont représentés en tronçons sur ce moteur déposé.",
+      "caption": "Maquette 3D · cache, conduit d’air et écran thermique retirés",
+      "links": [
+        {
+          "href": "https://i.ebayimg.com/00/s/MTE4OFgxNjAw/z/tDAAAOSwQlRjPGrE/%24_32.JPG?set_id=880000500F",
+          "kind": "Photo",
+          "caption": "Boîtier de sortie d’eau · pièce déposée"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/750598864/",
+          "kind": "Éclaté",
+          "caption": "Sortie de culasse et départs de chauffage"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/750573473/",
+          "kind": "Éclaté",
+          "caption": "Conduite de dérivation sous l’admission"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/746839766/",
+          "kind": "Éclaté",
+          "caption": "Radiateur et durites supérieure et inférieure"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/746859742/",
+          "kind": "Éclaté",
+          "caption": "Durites vers le chauffage de l’habitacle"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "L’écran thermique et la sonde",
+      "description": "Les deux ouvertures supérieures, les nervures et le rétrécissement vers le bas permettent d’orienter la tôle. Le câble noir rejoint la sonde lambda vissée dans le collecteur à travers l’ouverture ronde. La sonde renseigne le calculateur sur la teneur en oxygène des gaz.",
+      "caption": "Maquette 3D · face tournée vers le tablier",
+      "links": [
+        {
+          "href": "https://jdmnagano.com/images/engine-gallery/large/143-493-s-l1600_%287%29.jpg",
+          "kind": "Photo",
+          "caption": "Écran thermique de face · JDM Nagano"
+        },
+        {
+          "href": "https://jdmenginedirect.com/cdn/shop/files/IMG_8666_1024x1024.jpg?v=1706908477",
+          "kind": "Photo",
+          "caption": "Collecteur vu de trois quarts · JDM Engine Direct"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/750598864/",
+          "kind": "Éclaté",
+          "caption": "Écran, sonde, collecteur et support · Toyota"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Des quatre cylindres au tube avant",
+      "description": "Les quatre conduits convergent sous la culasse. La sortie est décalée vers le côté boîte, tout en restant sur la face arrière du moteur. Le raccord sphérique à deux vis et ressorts permet un léger mouvement entre le moteur et la ligne.",
+      "caption": "Maquette 3D · écran thermique et sonde retirés",
+      "links": [
+        {
+          "href": "https://i.ebayimg.com/images/g/rk4AAOSw2HFllyT9/s-l1200.jpg",
+          "kind": "Photo",
+          "caption": "Collecteur déposé avec sonde et bride"
+        },
+        {
+          "href": "https://i.ebayimg.com/images/g/orMAAOSwJjZmSc~r/s-l1200.png",
+          "kind": "Photo",
+          "caption": "Quatre orifices côté culasse · variante 17104-22050"
+        },
+        {
+          "href": "https://toyotamanuals.gitlab.io/RM01J1E/htmlweb/rm01j1e/ncf/ncf193e/m_eg_0048.pdf",
+          "kind": "Manuel",
+          "caption": "Collecteur et raccords sphériques · Toyota, p. 48–49"
+        },
+        {
+          "href": "https://charm.li/Toyota/2004/Corolla%20L4-1.8L%20%281ZZ-FE%29/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Exhaust%20System/Exhaust%20Pipe/Service%20and%20Repair/",
+          "kind": "Manuel",
+          "caption": "Tube et fixations · Corolla 2004"
+        }
+      ]
+    },
+    {
+      "plate": 1007,
+      "title": "Où va le tube ensuite ?",
+      "description": "Le tube horizontal de la maquette s’arrête après le premier catalyseur. Sur la Corolla nord-américaine retenue, la ligne continue sous la voiture avec un second catalyseur, un silencieux intermédiaire puis le silencieux arrière. La sortie réelle se trouve à l’arrière de la carrosserie.",
+      "caption": "Maquette 3D · premier catalyseur sur la partie inclinée",
+      "links": [
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian750/656735372/",
+          "kind": "Éclaté",
+          "caption": "Ligne complète, du collecteur à la sortie · Corolla 2004"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian750/656748210/",
+          "kind": "Schéma",
+          "caption": "Cheminement sous la voiture"
+        },
+        {
+          "href": "https://assets.sipb.toyota.com/publications/en/om-s/OM12891U/pdf/OM12891U.pdf#page=187",
+          "kind": "Manuel",
+          "caption": "Les deux catalyseurs · Toyota 2005, figure BN20007"
+        },
+        {
+          "href": "https://jcsparts.com.au/cdn/shop/files/57_d4e66bc9-9591-490a-9da7-c10cfeec240f.jpg?v=1773032795",
+          "kind": "Photo",
+          "caption": "Tube déposé · variante australienne, JCS Parts"
+        }
+      ]
+    },
+    {
+      "plate": 1005,
+      "title": "Repérer l’avant du moteur",
+      "description": "Dans la Corolla, le vilebrequin est transversal. L’admission en plastique noir fait face au radiateur. Le collecteur métallique est tourné vers l’habitacle. À l’extrémité opposée au volant, on retrouve la distribution et les poulies d’accessoires.",
+      "caption": "Maquette 3D · côté distribution et admission",
+      "links": [
+        {
+          "href": "https://redlinejdm.com/images/engine/887-img_1017.jpg",
+          "kind": "Photo",
+          "caption": "Admission et faisceau · Redline JDM"
+        },
+        {
+          "href": "https://jdmenginedirect.com/cdn/shop/files/IMG_8674_1024x1024.jpg?v=1706904586",
+          "kind": "Photo",
+          "caption": "Accessoires vus du dessus · JDM Engine Direct"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/746924330/",
+          "kind": "Éclaté",
+          "caption": "Position du moteur dans le berceau"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/750618454/",
+          "kind": "Éclaté",
+          "caption": "Partie supérieure du moteur"
+        },
+        {
+          "href": "https://charm.li/images/IMP28Q313/asian751/750655294/",
+          "kind": "Éclaté",
+          "caption": "Bloc et bas moteur"
+        }
+      ]
+    },
+    {
+      "plate": 1006,
+      "title": "Lire la coupe",
+      "description": "Chaque cylindre possède deux soupapes d’admission et deux d’échappement. L’ordre d’allumage est 1 → 3 → 4 → 2. En coupe, les gaz gris passent des soupapes au collecteur et au tube avant. Dans l’animation, le panache à la coupe permet de suivre les pulsations.",
+      "caption": "Maquette 3D · soupapes, pistons et trajet des gaz",
+      "links": [
+        {
+          "href": "https://www.mr2.com/files/mr2/techinfo/Random%20FSM%20Data/1zzfe.pdf",
+          "kind": "Manuel",
+          "caption": "Architecture du 1ZZ-FE · Toyota, versions 2WD et 4WD"
+        },
+        {
+          "href": "https://charm.li/Toyota/2005/Corolla%20L4-1.8L%20%281ZZ-FE%29/Repair%20and%20Diagnosis/Diagrams/Exploded%20Views/Engine/",
+          "kind": "Éclatés",
+          "caption": "Ensemble des planches moteur · Corolla 2005"
+        },
+        {
+          "href": "https://charm.li/Toyota/2005/Corolla%20L4-1.8L%20%281ZZ-FE%29/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal%20and%20Installation/",
+          "kind": "Manuel",
+          "caption": "Raccordements du moteur · Corolla 2005"
+        }
+      ]
+    },
+    {
+      "plate": 1020,
+      "title": "Deux arbres et un différentiel",
+      "description": "Le disque sec de la C59 transmet le couple au primaire. La fourchette solidarise le pignon sélectionné avec le secondaire. La réduction finale entraîne les deux sorties du différentiel. Les rapports retenus correspondent au tableau nord-américain ZZE130L-DEMSKK.",
+      "caption": "Corolla · C59 · mécanismes en coupe",
+      "links": [
+        {
+          "caption": "Toyota · spécifications de la ZZE130",
+          "href": "https://jdmfsm.info/Auto/Japan/Toyota/Corolla/E120%20Corolla%20Matrix%20Allex%20Runx%20%282000-2006%29/Corolla%20ZZE130%20Major%20Technical%20Specifications%20USDM%20%5B9pp%5D.pdf#page=3",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Corolla 2005 · démontage de la C59",
+          "href": "https://charm.li/Toyota/2005/Corolla%20L4-1.8L%20%281ZZ-FE%29/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Manual%20Transmission%2FTransaxle/Service%20and%20Repair/Overhaul%20%28Transmission%29/Part%201/",
+          "kind": "Web"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les images sur fond sombre sont des rendus de la maquette. Les liens ouvrent les photographies et documents d’origine en ligne. Les manuels Toyota Corolla 2004 et 2005 servent de référence pour l’implantation. Les photos de pièces d’occasion illustrent les formes et peuvent montrer d’autres marchés ou versions.",
+    "Le modèle représente une Corolla 1,8 L essence à traction avant et boîte manuelle. Les cotes, le détail des fixations et les longueurs de durite sont estimés. Un contrôle géométrique vérifie le dégagement du volant sur 360° dans la maquette. Les dimensions réelles de montage restent à vérifier sur le véhicule concerné.",
+    "Les carters et les engrenages sont schématisés. Seuls le point mort et les rapports avant sont animés. La dépose des pièces conserve le mouvement pour l’étude."
+  ],
+  "links": []
+}

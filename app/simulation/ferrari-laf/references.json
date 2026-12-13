@@ -1,0 +1,77 @@
+{
+  "title": "F140 FE · Ferrari LaFerrari",
+  "intro": "Derrière les sièges de la LaFerrari, le V12 atmosphérique de 6 262 cm³ fournit 800 ch à 9 000 tr/min et atteint 700 Nm à 6 750 tr/min. Le système HY-KERS porte la puissance combinée à 963 ch. La maquette suit la chaîne mécanique du moteur thermique.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Douze trompettes sous le carbone",
+      "description": "L’air entre par les deux boîtiers papillon. Retirez la bande rouge puis le plénum en carbone pour découvrir les trompettes d’admission. Sur la voiture, la longueur du trajet varie avec le régime pour améliorer le remplissage. Les injecteurs pulvérisent l’essence dans les chambres de combustion.",
+      "caption": "Le plénum central entre les deux couvre-culasses rouges.",
+      "links": [
+        {
+          "caption": "LaFerrari Europe · planche 0011 du collecteur d’admission",
+          "href": "https://www.eurospares.co.uk/ferrari/laferrari/laferrari-europe/part-diagrams/0011/intake-manifold",
+          "kind": "Eurospares"
+        },
+        {
+          "caption": "Injection directe, admission variable et pompe à huile",
+          "href": "https://www.topgear.com/car-news/supercars/official-new-ferrari-laferrari",
+          "kind": "Top Gear"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux rangées de six cylindres à 65°",
+      "description": "En coupe, suivez les pistons 1 et 7. Leurs bielles partagent un même maneton dans cette reconstitution. Les axes des deux cylindres forment un angle de 65°. Le cylindre 7 atteint donc son point mort haut 65° après le premier, puis le cylindre 5 suit 55° plus tard.",
+      "caption": "Les quatre arbres à cames tournent à la moitié de la vitesse du vilebrequin.",
+      "links": [
+        {
+          "caption": "Manetons communs et intervalles de 55° et 65° sur la famille F140",
+          "href": "https://www.hagerty.co.uk/articles/epic-engines-how-the-v12-became-ferraris-heart-and-soul/",
+          "kind": "Hagerty"
+        },
+        {
+          "caption": "Fiche de lancement · dimensions du V12 et régime maximal",
+          "href": "https://www.pistonheads.com/news/general-pistonheads/ferrari-laferrari-technical-specifications/27262",
+          "kind": "PistonHeads"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Du V12 aux roues arrière",
+      "description": "Le volant transmet la rotation du V12 à la boîte à double embrayage à sept rapports. Sur la voiture, le moteur électrique de traction de 163 ch est couplé à la boîte. Au freinage, le système récupère une partie de l’énergie et recharge la batterie. Une seconde machine électrique entraîne les auxiliaires.",
+      "caption": "L’éclaté sépare les pièces du V12. Les deux machines électriques et la batterie restent hors du modèle.",
+      "links": [
+        {
+          "caption": "LaFerrari et son système HY-KERS · page 51",
+          "href": "https://cdn.ferrari.com/cms/network/media/pdf/ferrari_prospectus_-_final_version_-_14.3.2016.pdf#page=51",
+          "kind": "Ferrari"
+        },
+        {
+          "caption": "Présentation de Genève 2013 · récupération d’énergie et boîte DCT",
+          "href": "https://www.carbodydesign.com/2013/03/laferrari/",
+          "kind": "Communiqué"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Avec un alésage de 94 mm et une course de 75,2 mm, chaque piston balaie environ 522 cm³. Le rapport volumétrique est de 13,5 pour 1 et le régime maximal atteint 9 250 tr/min.",
+    "L’animation reprend l’alternance de 65° et 55° documentée sur la famille F140. La numérotation et l’ordre exact des cylindres restent des conventions de la maquette.",
+    "Les trompettes et le calage des arbres à cames restent fixes. La fonderie, les circuits, les dentures et le rapport de pont sont illustratifs. La simulation ne calcule ni la puissance ni la récupération d’énergie."
+  ],
+  "links": [
+    {
+      "caption": "Table d’identification des moteurs Ferrari 2014 · page 6",
+      "href": "https://vpic.nhtsa.dot.gov/mid/home/displayfile/5abd685b-f43e-4903-afd6-b4476075f0e1#page=6",
+      "kind": "NHTSA"
+    },
+    {
+      "caption": "LaFerrari · présentation du modèle de route",
+      "href": "https://www.ferrari.com/en-EN/auto/laferrari",
+      "kind": "Ferrari"
+    }
+  ]
+}

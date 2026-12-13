@@ -1,0 +1,72 @@
+{
+  "title": "M 178.980 · Le V8 biturbo de la GT S",
+  "intro": "Le coupé Mercedes-AMG GT S restylé développe 522 ch à 6 250 tr/min. Son couple atteint 670 Nm de 1 800 à 5 000 tr/min. Un arbre en fibre de carbone transmet le mouvement à la boîte à double embrayage installée sur le train arrière.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux turbos dans le V",
+      "description": "Retirez le cache AMG puis les boîtiers de filtre à air. Les deux compresseurs apparaissent à l’avant du V. Suivez les conduits de suralimentation vers les échangeurs air-eau puis les papillons et les répartiteurs latéraux.",
+      "caption": "Les boîtiers des filtres à air encadrent le cache central. Les deux échangeurs se trouvent sur les flancs du V8.",
+      "links": [
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "GT S restylée · puissance et couple de la version 384 kW",
+          "href": "https://media.mercedes-benz.fr/mercedes-amg-agrandit-la-famille-amg-gt/"
+        },
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "Architecture du M178 · turbos intérieurs, injection et carter sec",
+          "href": "https://media.mbusa.com/news/the-new-mercedes-amg-gt-driving-performance-for-sports-car-enthusiasts-1"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Un maneton, deux bielles",
+      "description": "Placez le premier cylindre au point mort haut puis avancez de 90°. Le piston du cylindre 5 atteint à son tour le sommet de sa course. Les deux bielles pivotent sur le même maneton, chacune dans l’axe de son banc.",
+      "caption": "Les pistons parcourent 92 mm dans des alésages de 83 mm. Les soupapes d’échappement s’ouvrent du côté intérieur du V.",
+      "links": [
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "Coupés GT et GT S 2019 · cylindrée, course et rapport volumétrique",
+          "href": "https://media.mbusa.com/news/2019-mercedes-amg-gt-and-gt-s-coupe-specifications"
+        },
+        {
+          "kind": "MBWorld",
+          "caption": "Ordre d’allumage du M178 à vilebrequin en croix · discussion technique",
+          "href": "https://mbworld.org/forums/coupe-roadster/849887-amg-gtr-twin-scroll-turbos.html"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Où passe l’huile du carter sec ?",
+      "description": "Repérez le fond plat sous le vilebrequin. Les pompes récupèrent l’huile et la renvoient dans un réservoir séparé. Ce montage abaisse le moteur et maintient son alimentation en huile dans les virages.",
+      "caption": "Deux flexibles relient le réservoir noir à bouchon cerclé de jaune aux pompes du bas moteur.",
+      "links": [
+        {
+          "kind": "Daimler",
+          "caption": "Présentation technique de la série 190 · moteur, huile et refroidissement, pages 30 à 38",
+          "href": "https://de.scribd.com/document/662493683/Einfuhrung-Neuer-AMG-GT-Und-AMG-GT-S-Typenreihe-190-Mit-Motor-M178-01-01"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les cotes de référence sont celles du M178 de 3 982 cm³. La fiche américaine indique 515 hp pour la même puissance de 384 kW, soit 522 ch métriques.",
+    "Le calage des arbres reste fixe. Les pignons, les levées des soupapes, la vitesse des rotors et les positions des accessoires sont illustratifs.",
+    "Le réservoir est rapproché du moteur et la boîte arrière est accolée au volant pour faciliter la manipulation. Les débits d’huile et de liquide de refroidissement ne sont pas simulés."
+  ],
+  "links": [
+    {
+      "kind": "Mercedes-Benz",
+      "caption": "Fiche 2019 · boîte à double embrayage, rapports et pont",
+      "href": "https://media.mbusa.com/storage/media/api/1/releases/79708d14bcfb8a2790547587d3452269-specs-2019-amg-gt-and-gt-s-coupe.pdf#page=2"
+    },
+    {
+      "kind": "Daimler",
+      "caption": "Distribution du M178 à l’avant du moteur · note technique de 2018",
+      "href": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10151973-9999.pdf#page=1"
+    }
+  ]
+}

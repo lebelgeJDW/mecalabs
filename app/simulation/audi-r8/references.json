@@ -1,0 +1,67 @@
+{
+  "title": "BUJ · Audi R8 V10",
+  "intro": "La R8 Type 42 reçoit en 2009 un V10 atmosphérique de 5 204 cm³ derrière ses deux sièges. Le moteur développe 525 ch à 8 000 tr/min et 530 Nm à 6 500 tr/min. La maquette associe le V10 à la boîte manuelle à six rapports.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Dix cylindres à injection directe",
+      "description": "L’air entre par deux papillons motorisés, un par banc. Retirez les plénums et la plaque centrale pour découvrir les conduits et les rampes haute pression. Chaque injecteur FSI pulvérise l’essence dans une chambre de combustion.",
+      "caption": "Les deux admissions du V10 à 90° et les dix bobines individuelles.",
+      "links": [
+        {
+          "caption": "R8 Coupé V10, fiche technique 2010",
+          "href": "https://www.audiworld.com/model/r8/10/Pages%20from%2010R8_v10tech.pdf#page=1",
+          "kind": "Audi"
+        },
+        {
+          "caption": "R8 5.2 FSI, 386 kW, moteur BUJ",
+          "href": "https://aparotomotiv.com/wp-content/uploads/2021/01/PIERBURG.pdf#page=428",
+          "kind": "Pierburg"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux intervalles pour dix combustions",
+      "description": "En coupe, sélectionnez les cylindres 1 puis 6. Leurs bielles travaillent sur le même maneton. Entre leurs deux combustions, le vilebrequin tourne de 90°. Il parcourt ensuite 54° avant la combustion du cylindre 5. Le motif se répète cinq fois en deux tours.",
+      "caption": "Les deux bancs partagent les cinq manetons du vilebrequin.",
+      "links": [
+        {
+          "caption": "Le vilebrequin de la première R8 V10 et les chaînes arrière",
+          "href": "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_990193_2009-10_Audi_New_Technology.pdf#page=13",
+          "kind": "Audi Academy"
+        },
+        {
+          "caption": "Même alternance de 54° et 90° sur la génération suivante",
+          "href": "https://www.audi.com/en/the-audi-r8-until-2024-updated-dynamics-for-the-high-performance-sports-car-11734/engine-11738",
+          "kind": "Audi"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Pourquoi le carter reste plat",
+      "description": "Les pompes récupèrent l’huile sous le vilebrequin et la renvoient vers un réservoir séparé. Ce carter sec permet d’installer le moteur plus bas. En vue éclatée, repérez la plaque de récupération sous le bloc et le module extérieur qui réunit les pompes à huile et à eau.",
+      "caption": "La plaque, le cadre des paliers et les deux culasses se séparent du bloc.",
+      "links": [
+        {
+          "caption": "Circuit d’huile, récupération et refroidissement du V10",
+          "href": "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_990193_2009-10_Audi_New_Technology.pdf#page=14",
+          "kind": "Audi Academy"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage de 84,5 mm et la course de 92,8 mm donnent environ 520,4 cm³ par cylindre. Le rapport volumétrique vaut 12,5 pour 1.",
+    "La maquette montre trois chaînes de distribution. La commande des auxiliaires, les linguets et la variation du calage sont simplifiés. Le circuit d’huile s’arrête aux raccords du moteur.",
+    "Les deux lignes d’échappement sont raccourcies. La boîte regroupe les deux disques d’embrayage et ne représente pas la répartition du couple entre les essieux."
+  ],
+  "links": [
+    {
+      "caption": "Présentation du modèle 2009, moteur et transmissions",
+      "href": "https://www.australiancar.reviews/_pdfs/Audi_R8_52FSI_Specifications_200908.pdf#page=3",
+      "kind": "Audi"
+    }
+  ]
+}

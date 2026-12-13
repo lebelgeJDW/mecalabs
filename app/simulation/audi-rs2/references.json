@@ -1,0 +1,72 @@
+{
+  "title": "ADU · Le cinq-cylindres de la RS 2 Avant",
+  "intro": "Pour leur premier break RS, Audi et Porsche reprennent en 1994 le 2,2 litres de la S2. La puissance passe de 230 à 315 ch. Le couple atteint 410 Nm à 3 000 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Le trajet de l’air jusqu’aux cinq cylindres",
+      "description": "Retirez la plaque « 20V turbo » pour voir les cinq bobines. Du côté du plénum en aluminium, retirez les cinq conduits courbes puis la rampe d’essence. Chaque injecteur pulvérise le carburant dans son conduit avant la paire de soupapes d’admission.",
+      "caption": "Le plénum porte le marquage de Porsche. La grosse durite noire le relie par le papillon à l’échangeur frontal.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Le premier moteur RS à cinq cylindres · 1994",
+          "href": "https://www.audi.com/en/photos/detail/audi-avant-rs-2-b4-model-year-1994-37228"
+        },
+        {
+          "kind": "Motor1",
+          "caption": "Photographies du moteur et du compartiment de la RS 2",
+          "href": "https://de.motor1.com/news/519606/audi-avant-rs2-porsche-historie/"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Une courroie à l’avant, une chaîne à l’arrière",
+      "description": "La courroie fait tourner l’arbre à cames d’échappement à la moitié du régime moteur. Sélectionnez « Chaîne entre les arbres à cames » dans la liste pour passer côté volant. À cette extrémité de la culasse, deux pignons identiques relient les arbres. Ils tournent dans le même sens, chacun à raison d’un tour pour deux tours de vilebrequin.",
+      "caption": "Les cinq cylindres entrent en combustion à 144° d’intervalle dans l’ordre 1, 2, 4, 5, 3.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Brochure de la RS 2 · dimensions et architecture",
+          "href": "https://autocatalogarchive.com/wp-content/uploads/2022/02/Audi-RS2-1994-INT-.pdf#page=11"
+        },
+        {
+          "kind": "Lspeed",
+          "caption": "Courroie de 150 dents et pompe à eau de la RS 2",
+          "href": "https://www.lspeed-racing.de/Zahnriemen-Audi-RS2.html"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Un turbo modifié et un échangeur agrandi",
+      "description": "Cherchez « rotor » et isolez la pièce. Les gaz d’échappement entraînent la roue de la turbine. À l’autre bout de l’arbre, la roue du compresseur aspire l’air du filtre. Comme la compression échauffe cet air, l’échangeur fait baisser sa température avant l’admission.",
+      "caption": "La vue éclatée sépare le collecteur à cinq branches, le turbo et la descente qui alimente les deux catalyseurs.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Dossier de presse · moteur, couple et dépollution",
+          "href": "https://a1.myautoworld.com/wp-content/uploads/2025/07/40761-audi-avant-rs-2-avant-press-release.pdf#page=9"
+        },
+        {
+          "kind": "TAVEA",
+          "caption": "La famille des cinq-cylindres 20V turbo",
+          "href": "https://tavea.de/en/engine-encyclopedia/audi-5-zylinder-20v-turbo"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les cinq alésages de 81 mm et la course de 86,4 mm donnent environ 2 226 cm³. Le rapport volumétrique est de 9,3 pour 1.",
+    "Les levées suivent des profils simplifiés sur quatre temps égaux. Le tracé de la courroie et le pas des maillons sont adaptés aux dimensions de la maquette.",
+    "Le rotor tourne à vitesse réduite. Les catalyseurs et l’échangeur sont rapprochés du bloc. La maquette ne calcule pas la pression de suralimentation."
+  ],
+  "links": [
+    {
+      "kind": "Catalogue technique",
+      "caption": "Cotes du bloc et des bielles des 20V turbo · ADU et dérivés",
+      "href": "https://www.kfz-ersatzteile-schneider.de/app/download/11818088/EA20_LR.pdf#page=108"
+    }
+  ]
+}

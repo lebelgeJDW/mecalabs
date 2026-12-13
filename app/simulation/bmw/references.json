@@ -1,0 +1,206 @@
+{
+  "title": "Le M54B30 sous neuf angles",
+  "intro": "Vu depuis la boîte, le six cylindres présente le volant moteur au centre. Les deux conduits d’échappement longent le bloc à droite et laissent libre l’axe de transmission.",
+  "sections": [
+    {
+      "plate": 1005,
+      "title": "Six conduits sous les caches",
+      "description": "La grosse durite amène l’air vers le papillon électronique. Le volet DISA, logé sur le côté du collecteur, sépare ou relie deux groupes de trois cylindres selon le régime. Les injecteurs pulvérisent l’essence en amont des soupapes.",
+      "caption": "Face admission, jauge et durite d’air",
+      "links": [
+        {
+          "href": "https://assets.globalparts.co.uk/assets/jpg/7506890_5/330ci-m54-moteur-complet-306s3-m54b30-231cv-garantie-bmw-e46-330i-sku-7506890-1-photo-5.webp?q=75&v=1&w=1080",
+          "kind": "Photo",
+          "caption": "Moteur déposé, côté admission · Global Parts"
+        },
+        {
+          "href": "https://assets.globalparts.co.uk/assets/jpg/7506890_2/330ci-m54-motor-completo-306s3-m54b30-231hp-garantia-bmw-e46-330i-sku-7506890-1-photo-2.webp?q=75&v=1&w=1080",
+          "kind": "Photo",
+          "caption": "Rampe et culasse découvertes · Global Parts"
+        },
+        {
+          "href": "https://bmwtuning.co/wp-content/uploads/2023/08/BMW-M54-Training-Doc.pdf#page=42",
+          "kind": "Manuel",
+          "caption": "Le volet de résonance · BMW, p. 42 à 44"
+        }
+      ]
+    },
+    {
+      "plate": 1010,
+      "title": "Le relief des six cylindres",
+      "caption": "Bloc du M54, flanc nervuré et bride de boîte",
+      "description": "Suivez le bord supérieur du bloc. Il épouse les cylindres et s’élargit au passage des vis de culasse. Plus bas, les nervures se croisent en quadrillage. Des renforts triangulaires relient ce réseau à la bride de boîte.",
+      "links": [
+        {
+          "caption": "M54B30 nu · face latérale",
+          "href": "https://www.motorteiledirekt.de/media/catalog/product/2/0/2024-10-24-8b76788c-b083-4ebd-a2e0-a7bda498fc97.jpeg",
+          "kind": "Photo"
+        },
+        {
+          "caption": "M54B30 · plan de joint de culasse",
+          "href": "https://www.motorteiledirekt.de/media/catalog/product/2/0/2024-10-24-013426fa-70ca-43ed-86a3-f747fdbe0680.jpeg",
+          "kind": "Photo"
+        }
+      ]
+    },
+    {
+      "plate": 1003,
+      "title": "Deux courroies, deux circuits",
+      "description": "La grande courroie entraîne la pompe à eau, l’alternateur et la pompe de direction. La petite relie le vilebrequin au compresseur de climatisation. Le filtre à huile et le réservoir de direction se trouvent au-dessus de l’alternateur.",
+      "caption": "Poulies et galets, vus depuis le radiateur",
+      "links": [
+        {
+          "href": "https://www.bmwrepairguide.com/wp-content/uploads/2018/07/m54-engine-belts-pulleys.jpg",
+          "kind": "Photo",
+          "caption": "Face avant annotée · BMW Repair Guide"
+        },
+        {
+          "href": "https://workshop-manuals.com/bmw/3_Series_E46/330i_M54_SAL/page-287002.png",
+          "kind": "Schéma",
+          "caption": "Cheminement des courroies · BMW TIS"
+        },
+        {
+          "href": "https://properparts.co/cdn/shop/files/EA4DF97C-585B-4502-BB3E-A219210FE089_700x700.jpg?v=1712431706",
+          "kind": "Photo",
+          "caption": "Accessoires du M54 · Proper Parts"
+        }
+      ]
+    },
+    {
+      "plate": 1006,
+      "title": "Un allumage tous les 120°",
+      "description": "Le cylindre 1 est côté distribution. Sur deux tours de vilebrequin, les bougies s’allument dans l’ordre 1 → 5 → 3 → 6 → 2 → 4 . Les pistons 1 et 6 montent ensemble, mais quand l’un finit la compression, l’autre finit l’échappement. Les paires 2–5 et 3–4 suivent le même principe.",
+      "caption": "Coupe longitudinale, gaz matérialisés et arbres à cames",
+      "links": [
+        {
+          "href": "https://www.5021.tips/ujanja/sozi/BMW/BMW%203%20Series%20E46%20.pdf#page=313",
+          "kind": "Manuel",
+          "caption": "Numérotation et allumage · E46, section 120-2"
+        },
+        {
+          "href": "https://workshop-manuals.com/bmw/3_series_e46/330i_m54_tour/3_technical_data/11__engine_%28m54%29/0__engine_general/1_td__engine_in_general_m54_b_30/",
+          "kind": "Données",
+          "caption": "Alésage, course et compression · BMW TIS"
+        },
+        {
+          "href": "https://www.us.mahle.com/media/usa/motorsports/bmw-m54-b30-webpage.pdf",
+          "kind": "Données",
+          "caption": "Bielle de 135 mm · kit adaptable MAHLE"
+        },
+        {
+          "href": "https://www.realoem.com/bmw/enUS/showparts?diagId=11_9901&id=EN51-EUR---E46-BMW-330i",
+          "kind": "Éclaté",
+          "caption": "Vilebrequin et paliers · RealOEM"
+        }
+      ]
+    },
+    {
+      "plate": 1004,
+      "title": "Le volant laisse place à la boîte",
+      "description": "Le volant bimasse est fixé en bout de vilebrequin. Il amortit les irrégularités de rotation avant la transmission du couple à la boîte. Au démarrage, un pignon s’engage dans sa couronne. Le modèle le montre au repos, en retrait.",
+      "caption": "Volant et démarreur isolés, embrayage déposé",
+      "links": [
+        {
+          "href": "https://bmwfans.info/parts-catalog/E46-Touring/Europe/330i-M54/mar2002/browse/engine/flywheel_twin_mass_flywheel/",
+          "kind": "Éclaté",
+          "caption": "Volant bimasse de 330i Touring · BMWFans"
+        },
+        {
+          "href": "https://www.realoem.com/bmw/enUS/partgrp?id=EN51-EUR---E46-BMW-330i&mg=11",
+          "kind": "Catalogue",
+          "caption": "Moteur de 330i européenne · RealOEM"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux groupes de trois cylindres",
+      "description": "L’écran thermique protège les éléments placés au-dessus des conduits. À droite sur cette vue, le premier collecteur reçoit les gaz des cylindres 1 à 3. À gauche, le second dessert les cylindres 4 à 6. Les deux tubes repartent vers la boîte, le long du carter.",
+      "caption": "Face échappement, protections en place",
+      "links": [
+        {
+          "href": "https://bmwfans.info/parts-catalog/E46-Sedan/Europe/330i-M54/R-N/aug2002/browse/engine/exhaust_manifold_with_catalyst",
+          "kind": "Éclaté",
+          "caption": "Collecteurs catalysés de 330i · BMWFans"
+        },
+        {
+          "href": "https://i.ebayimg.com/images/g/VK0AAOSwOxlnjH5O/s-l1200.jpg",
+          "kind": "Photo",
+          "caption": "Deux collecteurs de M54 déposés · eBay"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Les six sorties de culasse",
+      "description": "Chaque groupe rejoint un catalyseur proche de la culasse. Cette proximité favorise la montée en température après le démarrage. Sur la maquette, les catalyseurs sont séparables pour étudier le circuit. En série, chaque collecteur et son catalyseur forment un ensemble.",
+      "caption": "Protections, sondes et faisceaux de sondes retirés",
+      "links": [
+        {
+          "href": "https://i.ebayimg.com/images/g/OX0AAOSwuydmcR2u/s-l1200.jpg",
+          "kind": "Photo",
+          "caption": "Convergence des trois tubes · pièce M54B30"
+        },
+        {
+          "href": "https://bmwtuning.co/wp-content/uploads/2023/08/BMW-M54-Training-Doc.pdf#page=24",
+          "kind": "Manuel",
+          "caption": "Dépollution et surveillance · BMW, p. 24 à 25"
+        }
+      ]
+    },
+    {
+      "plate": 1007,
+      "title": "Avant et après chaque catalyseur",
+      "description": "Les deux sondes amont servent au réglage du mélange. Les deux sondes aval aident à surveiller les catalyseurs. En coupe, les impulsions parcourent chaque ligne à 240° d’intervalle. Les panaches indiquent le sens du flux à la limite du modèle. La ligne réelle continue sous la voiture.",
+      "caption": "Ensembles catalysés isolés et quatre sondes",
+      "links": [
+        {
+          "href": "https://i.ebayimg.com/images/g/LxoAAOSwV1ZoL6c5/s-l1200.webp",
+          "kind": "Photo",
+          "caption": "Collecteurs et catalyseurs déposés · variante à transmission intégrale"
+        },
+        {
+          "href": "https://bmwtuning.co/wp-content/uploads/2023/08/BMW-M54-Training-Doc.pdf#page=25",
+          "kind": "Manuel",
+          "caption": "Signaux des sondes aval · BMW, p. 25"
+        }
+      ]
+    },
+    {
+      "plate": 1020,
+      "title": "La cinquième en prise directe",
+      "description": "Le volant bimasse entraîne le couvercle et le plateau. Débrayez pour libérer le disque et arrêter l’entraînement de l’arbre primaire. Au point mort, le train intermédiaire continue de tourner si le disque est serré. En cinquième, l’entrée et la sortie tournent à la même vitesse.",
+      "caption": "BMW 330i · ZF S5D 320Z · mécanismes en coupe",
+      "links": [
+        {
+          "caption": "BMW E46 · tableau des boîtes manuelles",
+          "href": "https://www.5021.tips/ujanja/sozi/BMW/BMW%203%20Series%20E46%20.pdf#page=414",
+          "kind": "PDF"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Ouvre la coupe et choisis « Distribution » sur grand écran. La chaîne principale relie le vilebrequin à l’arbre à cames d’échappement. La chaîne courte entraîne l’arbre d’admission. Le double VANOS adapte séparément le calage des deux arbres. Passe en vue complète et clique sur « Accessoires » pour le situer en haut de la face avant.",
+    "La référence est une berline 330i E46 à propulsion de 2002. Le moteur est présenté redressé, sur établi. L’alésage et la course suivent les données BMW. Les autres formes, les inclinaisons, les jeux, les raccords et le routage des câbles sont reconstitués d’après les vues disponibles. Certaines photos montrent des variantes du M54. Pour la bielle, seule la longueur entre axes du kit MAHLE a été reprise.",
+    "Les quatre phases occupent chacune 180° pour faciliter la lecture. Le calage variable, la levée exacte des soupapes, le déplacement du volet DISA, la circulation d’huile et les réactions chimiques ne sont pas simulés. Le débit et la fumée sont illustratifs. Le contrôle du passage du volant porte sur la maquette. Pour les cotes de montage, consulte la documentation correspondant au véhicule.",
+    "Les carters et les engrenages sont schématisés. Seuls le point mort et les rapports avant sont animés. La dépose des pièces conserve le mouvement pour l’étude."
+  ],
+  "links": [
+    {
+      "href": "https://qualityservicemanual.com/sites/default/files/Pages%20from%20Bmw_5_Series_E60-E61_2003-2010_Service_Repair_Manual.pdf#page=3",
+      "kind": "Manuel",
+      "caption": "Chaîne primaire du M54 · extrait du manuel Série 5, p. 3"
+    },
+    {
+      "href": "https://bmwtuning.co/wp-content/uploads/2023/08/BMW-M54-Training-Doc.pdf#page=32",
+      "kind": "Manuel",
+      "caption": "Commande hydraulique du VANOS · BMW, p. 32 à 33"
+    },
+    {
+      "href": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-867-1.bmw-330i-e46.content.html",
+      "kind": "Modèle",
+      "caption": "330i E46, berline européenne · BMW Group Classic"
+    }
+  ]
+}

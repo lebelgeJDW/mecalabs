@@ -1,0 +1,77 @@
+{
+  "title": "BNS · Le V8 atmosphérique de la RS 4 B7",
+  "intro": "Sur la berline RS 4 B7, les huit cylindres délivrent 430 Nm à 5 500 tr/min, puis 420 ch à 7 800 tr/min. Le V8 atteint 8 250 tr/min. À ce régime, chaque piston parcourt en moyenne 25,5 mètres par seconde.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Un papillon pour huit cylindres",
+      "description": "Suivez le manchon noir jusqu’au papillon de 90 mm à l’arrière du collecteur. L’air se répartit ensuite entre huit conduits de longueur fixe. À faible charge, des volets orientent le flux pour faciliter le mélange de l’air et de l’essence. Les injecteurs FSI pulvérisent le carburant directement dans les chambres.",
+      "caption": "Le collecteur en aluminium occupe le centre du V. Les couvre-culasses rouges encadrent les conduits.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "La deuxième génération de RS 4 et son régime maximal",
+          "href": "https://www.audi.com/en/on-a-different-level-the-audi-rs-4-avant-14951/legendary-the-history-14958"
+        },
+        {
+          "kind": "Audi",
+          "caption": "Programme 377 · admission de la RS 4, page 25",
+          "href": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_377_Audi_4.2-litre_V8_FSI_engine_EN.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Quatre manetons disposés en croix",
+      "description": "Passez du cylindre 1 au cylindre 5. Les deux bielles tournent sur le même maneton, côte à côte. Le décalage de 18,5 mm entre les bancs laisse la place aux deux têtes de bielle. Les quatre manetons appartiennent à deux plans perpendiculaires. Les huit combustions se succèdent à intervalles de 90° sur deux tours.",
+      "caption": "La coupe dégage les quatre arbres à cames et les cinq paliers du vilebrequin.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Programme 377 · alésage, course et ordre d’allumage du BNS",
+          "href": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_377_Audi_4.2-litre_V8_FSI_engine_EN.pdf#page=8"
+        },
+        {
+          "kind": "Audi",
+          "caption": "Programme 377 · pistons, bielles et vilebrequin",
+          "href": "https://www.volkspage.net/technik/ssp/ssp/SSP_377.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Quatre chaînes derrière le V8",
+      "description": "En coupe, choisissez Distribution. La chaîne A entraîne deux roues de 38 dents. Sur chacune, un pignon solidaire de 19 dents entraîne une chaîne de culasse. Les chaînes B et C transmettent le mouvement aux quatre déphaseurs de 25 dents. La chaîne D, plus bas, dessert les auxiliaires.",
+      "caption": "L’éclaté sépare les deux bancs, le carter de distribution et les collecteurs d’échappement quatre en un.",
+      "links": [
+        {
+          "kind": "Audi",
+          "caption": "Programme 377 · deux plans de chaînes et pignons du BNS, pages 14 à 16",
+          "href": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_377_Audi_4.2-litre_V8_FSI_engine_EN.pdf#page=14"
+        },
+        {
+          "kind": "Audi",
+          "caption": "Programme 377 · collecteurs et catalyseurs métalliques, pages 31 et 32",
+          "href": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_377_Audi_4.2-litre_V8_FSI_engine_EN.pdf#page=31"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les soupapes suivent des levées simplifiées sur 180°. La maquette maintient le calage et les volets fixes. Le moteur réel dispose de déphaseurs et de linguets à rouleau.",
+    "Les axes des renvois et le tracé des maillons sont schématiques. La chaîne D aboutit à un module simplifié. Les deux chaînes de culasse forment un seul ensemble démontable.",
+    "Les lignes d’échappement sont raccourcies et les deux catalyseurs de chaque banc partagent une enveloppe. Les silencieux, les clapets terminaux et la répartition quattro sont hors champ."
+  ],
+  "links": [
+    {
+      "kind": "Audi",
+      "caption": "RS 4 berline 2007 · caractéristiques et rapports de boîte",
+      "href": "https://www.audiworld.com/model/rs4/07/07AudiRS4_TechSpecs.pdf#page=1"
+    },
+    {
+      "kind": "Audi",
+      "caption": "Programme d’autoformation 377 · V8 FSI 4,2 litres",
+      "href": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_377_Audi_4.2-litre_V8_FSI_engine_EN.pdf"
+    }
+  ]
+}

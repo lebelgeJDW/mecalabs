@@ -1,0 +1,72 @@
+{
+  "title": "911/83 · Porsche 911 Carrera RS 2.7",
+  "intro": "Pour le millésime 1973, Porsche augmente l’alésage du six à plat à 90 mm et conserve une course de 70,4 mm. La cylindrée passe à 2 687 cm³. La Carrera RS développe 210 ch à 6 300 tr/min et atteint son couple maximal de 255 Nm à 5 100 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "L’air de refroidissement et l’air de combustion",
+      "description": "La turbine centrale souffle sur les ailettes des culasses et des cylindres. Au-dessus, la prise d’air du boîtier noir alimente le moteur en air filtré. Retirez le couvercle rond puis la cartouche pour examiner le filtre. Déposez ensuite le boîtier pour découvrir les deux rangées de trois cornets.",
+      "caption": "Sur le moteur assemblé, la coiffe rouge entoure la turbine de refroidissement.",
+      "links": [
+        {
+          "caption": "Porsche Museum · Carrera RS 2.7, millésime 1973",
+          "kind": "Porsche",
+          "href": "https://newsroom.porsche.com/en/press-kits/Porsche-Museum/Porsche-911-Carrera-RS-2.7.html"
+        },
+        {
+          "caption": "Canepa · vues du compartiment moteur d’une RS Lightweight",
+          "kind": "Photos",
+          "href": "https://www.canepa.com/photo-gallery/1973-porsche-911-carrera-rs7515/"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux pistons face à face",
+      "description": "Suivez les cylindres 1 et 4. Leurs pistons atteignent ensemble le point mort haut. Quand l’un termine la compression, l’autre termine l’échappement. Chaque cylindre possède une soupape d’admission et une soupape d’échappement. Avec l’ordre 1 → 6 → 2 → 4 → 3 → 5, une combustion commence tous les 120°.",
+      "caption": "Les manetons décalés de 180° commandent les pistons opposés du boxer.",
+      "links": [
+        {
+          "caption": "Porsche · cotes, allumage et injection des 911 de 1972 et 1973",
+          "kind": "PDF",
+          "href": "https://porschecarshistory.com/wp-content/old/Techspec/01/911-all-72-73.pdf"
+        },
+        {
+          "caption": "Manuel d’atelier Porsche · caractéristiques de la Carrera 2.7",
+          "kind": "PDF",
+          "href": "https://data.club911.net/divers/911tech/911_1972_1983%20Workshop.pdf#page=32"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "De la pompe Bosch aux injecteurs",
+      "description": "Les papillons règlent le débit d’air. Une tringlerie transmet leur position au dispositif de dosage de la pompe mécanique Bosch. Ses six pistons alimentent six conduites rigides. Chaque buse pulvérise l’essence en amont d’une soupape d’admission. Sous les deux bancs, les collecteurs rejoignent un silencieux transversal commun.",
+      "caption": "En vue éclatée, les conduites d’injection et les ensembles de papillons se séparent des culasses.",
+      "links": [
+        {
+          "caption": "Catalogue Porsche 911 · admission à injection, planche 106-05 et échappement",
+          "kind": "PDF",
+          "href": "https://www.restoration-design.com/pdf/PET%20catalogues/PORSCHE%20911%201970-1973.pdf"
+        },
+        {
+          "caption": "Collecteurs, échangeurs de chauffage et silencieux de la Carrera 2.7",
+          "kind": "Éclaté",
+          "href": "https://www.design911.com/diagrams/d/39329/0/"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage, la course, l’entraxe de bielle de 127,8 mm et le rapport volumétrique de 8,5 pour 1 reprennent les données techniques Porsche. La forme des carters, les espacements et le tracé des conduites sont reconstitués.",
+    "La distribution représente le rapport de vitesse entre vilebrequin et arbres à cames. Les mouvements de soupape sont simplifiés. Le modèle ne simule ni le calage réel avec croisement, ni le dosage de carburant, ni la circulation de l’huile.",
+    "Le silencieux montre un trajet indicatif des gaz vers sa sortie unique. Les enveloppes des échangeurs de chauffage disparaissent en coupe pour dégager les collecteurs."
+  ],
+  "links": [
+    {
+      "caption": "Porsche · les 50 ans de la 911 Carrera RS 2.7",
+      "kind": "Porsche",
+      "href": "https://newsroom.porsche.com/en/2022/history/porsche-50-years-911-carrera-rs-2-7-germanys-fastest-sports-car-28486.html"
+    }
+  ]
+}

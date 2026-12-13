@@ -1,0 +1,62 @@
+{
+  "title": "M 120.980 · Mercedes 600 SEL",
+  "intro": "En avril 1991, la Classe S de la série 140 entre en production avec un V12 de 5 987 cm³ au sommet de la gamme. Dans la 600 SEL à empattement long, le M120 délivre 408 ch à 5 200 tr/min et 580 N·m à 3 800 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux chemins pour l’air",
+      "description": "Sur chaque flanc, l’air traverse un débitmètre à fil chaud et un papillon. Retirez le cache étoilé pour suivre les conduits croisés. Dans chaque conduit, un injecteur pulvérise l’essence en amont des deux soupapes d’admission.",
+      "caption": "Les deux débitmètres à l’extérieur du V et les collecteurs sous le cache central.",
+      "links": [
+        {
+          "caption": "Architecture, injection et performances de la 600 SEL",
+          "href": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/600-SEL-from-061993-S-600-long-wheelbase.xhtml?oid=4934",
+          "kind": "Mercedes-Benz Classic"
+        },
+        {
+          "caption": "Les deux débitmètres et les distributeurs de la première génération",
+          "href": "https://australiancar.reviews/mercedes-benz-m120-engine-1991-98/",
+          "kind": "Australian Car.Reviews"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Une combustion tous les 60°",
+      "description": "En coupe, repérez les cylindres 1 et 7. Leurs bielles partagent un maneton. Après la combustion du 1, le 12 prend le relais au bout de 60°. Il faut attendre 420° après le 1 pour que le 7 s’allume à son tour. En deux tours de vilebrequin, chaque cylindre a brûlé sa charge une fois.",
+      "caption": "Les six manetons, les douze bielles et les deux rangées de la chaîne de distribution.",
+      "links": [
+        {
+          "caption": "Manuel de la 600 SEL, ordre d’allumage et cotes, p. 120",
+          "href": "https://mercedes-benz.manymanuals.de/cars/600-sel/operators-manual-25541/120",
+          "kind": "Mercedes-Benz"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Quatre arbres pour 48 soupapes",
+      "description": "En vue éclatée, repérez les deux arbres de chaque culasse. Celui du côté intérieur du V commande l’admission et celui du côté extérieur commande l’échappement. La chaîne double les entraîne ensemble à la moitié du régime du vilebrequin.",
+      "caption": "Les couvre-culasses se séparent des arbres à cames et les deux distributeurs quittent la façade.",
+      "links": [
+        {
+          "caption": "Commande des soupapes et entraînement par chaîne double",
+          "href": "https://mb-w140.de/Technische_Daten/Limousine/600_SEL_S_600_lang.htm",
+          "kind": "MB-W140"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage de 89 mm et la course de 80,2 mm donnent 499 cm³ par cylindre. Le rapport volumétrique est de 10 pour 1.",
+    "La maquette retient le moteur de 1991 avec sa boîte automatique à quatre rapports. La puissance passe à 394 ch en septembre 1992.",
+    "Le calage des deux arbres d’admission reste fixe dans l’animation. Le trajet de la chaîne double et de la courroie, les accessoires et les deux échappements sont simplifiés."
+  ],
+  "links": [
+    {
+      "caption": "Photographies des collecteurs et des faisceaux d’un M120 de coupé de 1995",
+      "href": "https://thembmarket.com/m120-6-0-liter-v12-engine-w-20k-miles",
+      "kind": "The MB Market"
+    }
+  ]
+}

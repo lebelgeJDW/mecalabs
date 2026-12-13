@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1440 1010" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#d7e2f1" stroke-width="2.4" fill="none" stroke-opacity=".85">
+<path d="M52 191H329L679 260"/>
+<path d="M52 448H240L316 597"/>
+<path d="M52 648H290L606 651"/>
+<path d="M52 834H314L496 778"/>
+<path d="M1386 194H1189L1097 317"/>
+<path d="M1386 437H1191L1091 499"/>
+<path d="M1386 623H1189L936 563"/>
+<path d="M1386 882H1061L756 948"/>
+</g><g fill="#ff8546" stroke="#262321" stroke-width="2">
+<circle cx="679" cy="260" r="8"/>
+<circle cx="316" cy="597" r="8"/>
+<circle cx="606" cy="651" r="8"/>
+<circle cx="496" cy="778" r="8"/>
+<circle cx="1097" cy="317" r="8"/>
+<circle cx="1091" cy="499" r="8"/>
+<circle cx="936" cy="563" r="8"/>
+<circle cx="756" cy="948" r="8"/>
+</g><g font-family="Arial,sans-serif" font-weight="600" font-size="30" fill="#fff">
+<text x="52" y="176" text-anchor="start">Cache M Power</text>
+<text x="52" y="433" text-anchor="start">Plateau</text>
+<text x="52" y="633" text-anchor="start">Turbo arrière</text>
+<text x="52" y="819" text-anchor="start">Catalyseur</text>
+<text x="1386" y="179" text-anchor="end">Suralimentation</text>
+<text x="1386" y="422" text-anchor="end">Entrée d’air</text>
+<text x="1386" y="608" text-anchor="end">Turbo avant</text>
+<text x="1386" y="867" text-anchor="end">Descente</text>
+</g></svg>

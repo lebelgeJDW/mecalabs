@@ -1,0 +1,281 @@
+import { commonParts, createCycle } from '../core/cycle.js'
+import { transmissionParts } from '../core/transmissions.js'
+
+// European coupé, engine code WR. See docs/audi-quattro for dimensional assumptions.
+export const mm = 1 / 33.6,
+  bore = 79.5 * mm,
+  stroke = 86.4 * mm,
+  compression = 7
+const spec = {
+  id: 'audi-quattro',
+  name: 'Audi quattro',
+  code: 'WR',
+  volume: '2,1 L Turbo',
+  series: '1980 · 200 ch · 10 soupapes',
+  firingOrder: [1, 2, 4, 5, 3],
+  pitch: 88 * mm,
+  rotation: -1,
+  radius: stroke / 2,
+  length: 136 * mm,
+  maxLift: [10 * mm, 9.5 * mm],
+  banks: [['exhaust', 'turbo', 'pipe']],
+  drivePart: 'belt',
+  intakeTags: ['lid', 'intake', 'distributor', 'cooler'],
+  outTags: ['metering', 'turbo', 'compressor', 'wastegate'],
+  driveTags: ['timingCover', 'belt', 'alternator', 'pulley'],
+  flyTags: ['fly', 'distributor', 'pipe', 'intake'],
+  note: 'La première Audi quattro associe un cinq-cylindres turbo à une transmission intégrale permanente. Son échangeur air-air refroidit l’air comprimé avant l’admission. Le WR développe 200 ch à 5 500 tr/min et 285 Nm à 3 500 tr/min. En coupe, le cylindre 1 se trouve côté courroie. Les combustions se succèdent tous les 144° dans l’ordre 1, 2, 4, 5, 3.',
+}
+export const cycle = createCycle(spec)
+export const { centerX } = cycle
+const transmission = transmissionParts(spec.id)
+transmission.clutch[1] =
+  'Une commande hydraulique libère le disque sec de 240 mm. Le disque serré transmet la rotation du volant à l’arbre primaire de la boîte 016.'
+const parts = {
+  intake: [
+    'Collecteur d’admission',
+    'Le plénum en aluminium distribue l’air refroidi aux cinq conduits qui descendent vers la culasse, au-dessus du collecteur d’échappement.',
+    [0, 6, 3],
+    [2.5, 10.96, 2.85],
+  ],
+  throttle: [
+    'Boîtier papillon',
+    'Le câble d’accélérateur agit sur les papillons pour régler le débit d’air qui entre dans le plénum.',
+    [4, 4, 2],
+    [5.75, 10, 3],
+  ],
+  cooler: [
+    'Échangeur air-air',
+    'À la sortie du K26, l’air comprimé est chaud. En traversant le faisceau placé à l’avant, il cède une partie de sa chaleur à l’air extérieur et devient plus dense.',
+    [6, -1, 4],
+    [9.36, 3.8, 5.35],
+  ],
+  charge: [
+    'Durites de suralimentation',
+    'Suivez la première durite depuis le compresseur jusqu’à l’échangeur, puis la seconde jusqu’au boîtier papillon.',
+    [3, 4, 4],
+    [8.6, 8.52, 3.6],
+  ],
+  airDuct: [
+    'Filtre et conduit d’air',
+    'L’air extérieur traverse le filtre et le débitmètre à plateau avant d’entrer dans le compresseur.',
+    [-3, 1, 6],
+    [-5.7, 7.3, 7.1],
+  ],
+  metering: [
+    'Doseur-distributeur K-Jetronic',
+    'L’air aspiré déplace un plateau. Un levier déplace alors le piston du doseur Bosch, qui répartit l’essence entre cinq sorties.',
+    [-3, 5, 6],
+    [-5.55, 9.28, 7.15],
+  ],
+  rail: [
+    'Cinq conduites d’essence',
+    'Chaque conduite part du doseur mécanique et alimente son propre injecteur. La pression maintient la pulvérisation pendant le fonctionnement du moteur.',
+    [0, 6, 5],
+    [-3.13, 10.13, 6.12],
+  ],
+  injector: [
+    'Injecteur mécanique',
+    'L’injecteur s’ouvre sous la pression de l’essence. Il pulvérise en continu dans le conduit, y compris lorsque la soupape d’admission est fermée.',
+    [0, 3.5, 4],
+    [0, 0.66, 0],
+  ],
+  distributor: [
+    'Distributeur d’allumage',
+    'Le rotor de l’allumeur dirige successivement la haute tension de la bobine vers chacun des cinq câbles de bougie.',
+    [-4, 3, -4],
+    [-5.7, 9.55, -3.12],
+  ],
+  harness: [
+    'Faisceau haute tension',
+    'Les cinq câbles relient la tête d’allumeur aux bougies selon l’ordre 1, 2, 4, 5, 3.',
+    [-2, 5, -4],
+    [0.2, 9.05, -2.62],
+  ],
+  coil: [
+    'Capuchon de bougie',
+    'Le capuchon isole le raccord entre le câble d’allumage et la borne de la bougie. La bobine est commune aux cinq cylindres.',
+    [0, 2, -4],
+    [0, 8.19, -2.84],
+  ],
+  plug: [
+    'Bougie latérale',
+    'La bougie pénètre dans la chambre par le côté opposé aux collecteurs. L’étincelle déclenche la combustion du mélange comprimé.',
+    [0, 2, -3],
+    [0, 0.58, -1.7],
+  ],
+  lid: [
+    'Couvre-arbre à cames',
+    'Ce couvercle en tôle protège l’arbre à cames et retient les projections d’huile de la distribution.',
+    [0, 7, -1],
+    [0.3, 11.02, -0.5],
+  ],
+  oilCap: [
+    'Bouchon de remplissage',
+    'L’huile versée ici rejoint la culasse, puis descend vers le carter inférieur.',
+    [0, 9, -1],
+    [4.62, 11.42, 0],
+  ],
+  camL: [
+    'Arbre à cames unique',
+    'Les dix cames actionnent les poussoirs des cinq paires de soupapes. Pour un cycle complet de 720° au vilebrequin, cet arbre tourne de 360°.',
+    [0, 4.4, 0],
+    [1.33, 0, 0.24],
+  ],
+  inlet: [
+    'Soupape d’admission',
+    'Cette soupape de 38 mm laisse entrer le mélange préparé en amont par l’injection indirecte.',
+    [-0.48, 2, -3],
+    [0, 0.4, 0],
+  ],
+  outlet: [
+    'Soupape d’échappement',
+    'La soupape de 33 mm laisse sortir les gaz brûlés vers la turbine du K26.',
+    [0.48, 2, 3],
+    [0, 0.4, 0],
+  ],
+  springL: ['Ressort d’admission', commonParts.springL[1], [-0.48, 3, -3], [0, 0.3, 0]],
+  springR: ['Ressort d’échappement', commonParts.springR[1], [0.48, 3, 3], [0, 0.3, 0]],
+  head: [
+    'Culasse en aluminium',
+    'Un seul arbre à cames surplombe les dix poussoirs alignés. L’admission et l’échappement débouchent sur le même flanc.',
+    [0, 2.4, -3.2],
+    [1, 6.2, -1.8],
+  ],
+  seal: [...commonParts.seal.slice(0, 3), [1.32, 5.26, -1.9]],
+  barrel: [
+    'Bloc en fonte',
+    'Les cinq alésages de 79,5 mm sont disposés en ligne. Le liquide de refroidissement circule autour des cylindres.',
+    [0, 0.4, -4],
+    [-1.2, 4.6, -1.97],
+  ],
+  liner: [
+    'Paroi de cylindre',
+    'Le piston coulisse dans l’alésage usiné dans la fonte. La maquette sépare cette surface pour laisser voir le déplacement des segments.',
+    [0, 2, 3],
+    [0, 4.25, 1.15],
+  ],
+  piston: [
+    'Piston',
+    'Entre ses deux points morts, chaque piston parcourt 86,4 mm. Les cinq pistons balaient ensemble près de 2 144 cm³.',
+    [0, 0.8, 4],
+    [0, 0.36, 1.16],
+  ],
+  rings: [
+    'Segments',
+    'Les deux segments supérieurs limitent la fuite des gaz vers le carter. Le segment inférieur récupère l’excès d’huile sur la paroi.',
+    [0, 1.8, 4],
+    [0, 0.64, 1.16],
+  ],
+  pin: [
+    'Axe de piston',
+    'L’axe autorise le pivotement du pied de bielle lorsque le maneton décrit son cercle.',
+    [1.5, 0, 3],
+    [1.12, 0, 0],
+  ],
+  rod: [
+    'Bielle',
+    'Son pied suit le piston. Sa tête tourne avec le maneton, à 43,2 mm de l’axe du vilebrequin.',
+    [0, -1, 3],
+    [0, 1.48, 0.21],
+  ],
+  crank: [
+    'Vilebrequin à cinq manetons',
+    'Les cinq manetons occupent cinq directions à 72° d’écart. Sur les deux tours du cycle, un nouveau cylindre entre en combustion tous les 144°.',
+    [0, -4, 2],
+    [0, 0, 0.57],
+  ],
+  casing: commonParts.casing,
+  sump: [
+    'Carter d’huile',
+    'Le carter en partie basse recueille l’huile qui redescend de la culasse, des paliers et du turbocompresseur.',
+    [0, -5, 0],
+    [1.5, -2.78, -2],
+  ],
+  oilFilter: [
+    'Filtre à huile',
+    'L’élément filtrant retient les particules avant que l’huile ne rejoigne les paliers et la distribution.',
+    [1, -1, -5],
+    [2.23, 1.95, -3.45],
+  ],
+  fly: [
+    'Volant moteur',
+    'Sa masse régularise la rotation entre deux combustions. Sa face usinée reçoit le disque d’embrayage.',
+    [-6, 0, 0],
+    [-0.24, 2.18, -0.78],
+  ],
+  timingCover: [
+    'Carter de distribution',
+    'Retirez ce capot pour voir la poulie dentée de l’arbre à cames.',
+    [6, 1, 1],
+    [7.82, 9.8, 0],
+  ],
+  chain: [
+    'Courroie crantée',
+    'Les dents de la courroie maintiennent la synchronisation entre le vilebrequin et l’arbre à cames. La grande poulie compte deux fois plus de dents.',
+    [3.8, 1, 0],
+    [7.54, 8.57, -1.73],
+  ],
+  water: [
+    'Pompe à eau',
+    'La courroie de distribution entraîne la pompe. Sa roue fait circuler le liquide dans le bloc et la culasse.',
+    [4, 0, -1],
+    [7.59, 4.81, -2.63],
+  ],
+  pulley: [
+    'Poulie de vilebrequin',
+    'La poulie extérieure entraîne l’alternateur. Derrière elle, le pignon cranté entraîne la distribution.',
+    [6, 0, 0],
+    [0.4, 0.84, 0.13],
+  ],
+  belt: [
+    'Courroie d’alternateur',
+    'La gorge de la poulie entraîne la courroie d’accessoires indépendamment de la courroie crantée.',
+    [5, 0, -1],
+    [8.36, 1.44, -2.46],
+  ],
+  alternator: [
+    'Alternateur',
+    'Entraîné par le vilebrequin, il produit le courant qui recharge la batterie et alimente notamment l’allumage.',
+    [2, 0, -4],
+    [6.55, 1.1, -4.48],
+  ],
+  exhaust: [
+    'Collecteur d’échappement',
+    'Les cinq conduits en fonte convergent sous l’admission et alimentent la turbine en gaz chauds.',
+    [0, 1, 5],
+    [2.68, 6.11, 3.65],
+  ],
+  turbo: [
+    'Turbine KKK K26',
+    'Les gaz de la culasse traversent la volute chaude et entraînent la roue de turbine. La puissance passe au compresseur par l’arbre commun.',
+    [0, -1, 6],
+    [-1.38, 4.42, 6.45],
+  ],
+  rotor: [
+    'Arbre et roues du K26',
+    'Les deux roues tournent ensemble. La rotation est ralentie à l’écran pour rendre les aubes observables.',
+    [1, 0, 6],
+    [0, 0, 0.22],
+  ],
+  compressor: [
+    'Compresseur du K26',
+    'La roue aspire l’air du filtre et augmente sa pression. La volute dirige l’air comprimé vers l’échangeur.',
+    [3, 0, 6],
+    [1.45, 4.13, 6.75],
+  ],
+  wastegate: [
+    'Wastegate externe',
+    'Cette soupape détourne une partie des gaz vers la descente d’échappement pour limiter la vitesse du turbo et la pression d’admission.',
+    [-2, 2, 5],
+    [-4.31, 6.74, 4.97],
+  ],
+  pipe: [
+    'Descente d’échappement',
+    'Après la turbine, les gaz rejoignent la ligne sous la voiture. La maquette s’arrête au début de la ligne.',
+    [-5, -2, 4],
+    [-8.75, -1.45, 5.26],
+  ],
+  ...transmission,
+}
+export const catalog = { ...spec, ...cycle, transmission, parts, order: Object.keys(parts) }

@@ -1,0 +1,62 @@
+{
+  "title": "DVYA · Le six à plat de la 911 GT3 RS",
+  "intro": "Présentée en août 2022, la 911 GT3 RS de génération 992 conserve un moteur atmosphérique. Ses 3 996 cm³ délivrent 525 ch à 8 500 tr/min. Le régime maximal atteint 9 000 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Un papillon par cylindre",
+      "caption": "Les deux chambres noires alimentent les six tubulures incurvées.",
+      "description": "L’air traverse un papillon individuel juste avant chaque culasse. Deux volets de résonance modifient la circulation de l’air entre les chambres du collecteur. Pour les découvrir, retirez la plaque 4.0, puis isolez la pièce « Volets de résonance ».",
+      "links": [
+        {
+          "caption": "Porsche · Caractéristiques du moteur européen, août 2022",
+          "href": "https://newsroom.porsche.com/dam/jcr%3A1d390f77-93c3-49c0-89c7-634f5f02b26a/S22_3515_en.pdf#page=1",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux pistons face à face",
+      "caption": "Chaque bielle s’articule sur son propre maneton.",
+      "description": "Comparez les cylindres 1 et 4. Les deux pistons atteignent ensemble leur point mort haut, mais l’un termine la compression quand l’autre termine l’échappement. Chaque cylindre possède quatre soupapes. Sur le moteur réel, le système VarioCam ajuste le calage des arbres à cames selon la charge et le régime.",
+      "links": [
+        {
+          "caption": "Porsche · Distribution, injection directe et échappement",
+          "href": "https://newsroom.porsche.com/dam/jcr%3A46a23375-e7ee-4507-a577-d9761b784d33/992%20911%20GT3%20RS%20Press%20Kit%201.pdf#page=13",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Deux circuits de fluides",
+      "caption": "La vue éclatée sépare les durites, le réservoir d’huile et les accessoires.",
+      "description": "La pompe à eau fait circuler le liquide vers le radiateur central logé à l’avant de la voiture. L’huile emprunte un autre circuit. Sept étages de récupération la renvoient du carter sec au réservoir séparé pour que le graissage reste régulier en virage.",
+      "links": [
+        {
+          "caption": "Porsche · Implantation du radiateur central et conception du moteur",
+          "href": "https://newsroom.porsche.com/en/2022/products/porsche-911-gt3-rs-world-premiere-29177.html",
+          "kind": "Porsche"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Alésage de 102 mm, course de 81,5 mm et rapport volumétrique de 13,3 pour 1. La longueur de bielle de 135 mm est estimée pour la simulation.",
+    "La géométrie des accessoires, la plaque 4.0 et le trajet des chaînes sont reconstitués. Le calage des arbres et l’ouverture des papillons restent fixes. La maquette ne reproduit ni la régulation VarioCam ni les circuits internes de lubrification.",
+    "Les enveloppes de dépollution regroupent catalyse et filtration par banc. Les conduits rejoignent directement les deux sorties pour laisser le trajet des gaz visible. Le silencieux et le radiateur avant sont hors champ."
+  ],
+  "links": [
+    {
+      "caption": "Porsche · Boîte PDK à sept rapports",
+      "href": "https://newsroom.porsche.com/dam/jcr%3A1d390f77-93c3-49c0-89c7-634f5f02b26a/S22_3515_en.pdf#page=2",
+      "kind": "PDF"
+    },
+    {
+      "caption": "Stuttgart6 · Variantes moteur de la 992 GT3 RS",
+      "href": "https://stuttgart6.com/parts/catalog/gt3-4/",
+      "kind": "Catalogue"
+    }
+  ]
+}

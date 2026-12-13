@@ -1,0 +1,67 @@
+{
+  "title": "616/2 · Le quatre à plat du Speedster 1600 Super",
+  "intro": "Sur la Porsche 356 A Speedster de 1958, deux filtres ronds encadrent la coiffe argentée. Sous ces filtres, quatre conduits alimentent les quatre cylindres. Le moteur de 1 582 cm³ développe 75 ch à 5 000 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux carburateurs pour quatre cylindres",
+      "caption": "Les deux filtres à air surmontent les carburateurs Zenith 32 NDIX.",
+      "description": "Retirez les filtres à air pour découvrir deux ouvertures par carburateur. Chaque corps prépare le mélange d’un cylindre. La tringlerie relie les papillons des deux bancs à la même commande d’accélérateur.",
+      "links": [
+        {
+          "kind": "Porsche",
+          "caption": "Porsche Classic · 356 A 1600 Super Speedster, 1956 à 1958",
+          "href": "https://www.porsche.com/usa/accessoriesandservice/classic/models/356/356-a/"
+        },
+        {
+          "kind": "PDF",
+          "caption": "Old Timer Service · type 616/2 et carburateurs du millésime 1958",
+          "href": "https://oldtimerservice.it/wp-content/uploads/2024/05/catalogo356.pdf#page=23"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Des pistons en vis-à-vis",
+      "caption": "Les deux rangées de cylindres s’étendent à l’horizontale de part et d’autre du vilebrequin.",
+      "description": "En coupe, choisissez le cylindre 1 et observez le 3 en face. Leurs pistons atteignent ensemble leur point mort haut. À cet instant, l’un termine la compression et l’autre l’échappement. L’ordre 1–4–3–2 donne une combustion tous les 180° de vilebrequin.",
+      "links": [
+        {
+          "kind": "Porsche",
+          "caption": "Porsche Newsroom · dimensions et puissance du 1600 Super",
+          "href": "https://newsroom.porsche.com/en/history/porsche-history-356-a-1600-super-andrew-gunn-portrait-13287.html"
+        },
+        {
+          "kind": "Technique",
+          "caption": "Stoddard · ordre d’allumage des 356 A et B 1600 S",
+          "href": "https://www.stoddard.com/technical-articles/356-tune-up-specifications"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "La dynamo et la turbine partagent un axe",
+      "caption": "La vue éclatée sépare la coiffe de la roue de ventilation.",
+      "description": "Suivez la courroie à partir de la grande poulie du vilebrequin. La poulie supérieure fait tourner la dynamo et la turbine centrifuge. Celle-ci aspire l’air en son centre. La coiffe le guide vers les ailettes des cylindres et des culasses.",
+      "links": [
+        {
+          "kind": "PDF",
+          "caption": "Porsche · catalogue de pièces 356 et 356 A, planche 105-00",
+          "href": "https://porschecarshistory.com/wp-content/old/manuals/E/E_356_59_KATALOG.pdf#page=67"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage mesure 82,5 mm et la course 74 mm. Le rapport volumétrique est de 8,5 à 1. Un arbre à cames central commande deux soupapes par cylindre par l’intermédiaire de tiges et de culbuteurs.",
+    "Les pignons entraînent l’arbre à cames à demi-vitesse. Les tiges et les culbuteurs sont représentés en position fixe. Les soupapes et les ressorts suivent le cycle simplifié.",
+    "Le refroidissement et la carburation sont illustrés sans calcul des débits. La vitesse de la turbine, la longueur de bielle, les trajets des tubes et les couleurs des accessoires sont indicatifs. Le silencieux transversal est séparé en deux moitiés pour la démonstration."
+  ],
+  "links": [
+    {
+      "kind": "PDF",
+      "caption": "Brochure Porsche 356 A · rapports de boîte proposés sur le Speedster",
+      "href": "https://autocatalogarchive.com/wp-content/uploads/2026/10/Porsche-356-A-1956-INT.pdf#page=23"
+    }
+  ]
+}

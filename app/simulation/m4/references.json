@@ -1,0 +1,227 @@
+{
+  "title": "S58 · Deux turbos pour six cylindres",
+  "intro": "Sur la M4 Competition Coupé G82 propulsion de 2021, les trois premiers cylindres alimentent le turbo avant. Les trois suivants alimentent le turbo arrière. Suivez les conduits cuivrés depuis la culasse, puis les deux descentes vers la boîte.",
+  "sections": [
+    {
+      "plate": 1005,
+      "title": "La M4 de lancement",
+      "caption": "Face admission et échangeur de suralimentation",
+      "description": "Le S58B30T0 de 2 993 cm³ développe 375 kW (510 ch) à 6 250 tr/min. De 2 750 à 5 500 tr/min, il fournit 650 Nm. Cette version entraîne les roues arrière par une boîte M Steptronic à huit rapports.",
+      "links": [
+        {
+          "caption": "M4 Competition Coupé · fiche technique",
+          "href": "https://newsroom.bmwgroup.com/emea/download/5461d164-ef40-47cd-8c53-04b2dd72cb7d/20260827083926646-0.pdf",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Présentation française des M3 et M4 Competition",
+          "href": "https://newsroom.bmwgroup.com/emea/download/45f8d3e6-1cfa-4f4e-81be-a9487f35ee83/20260827083926948-267.pdf",
+          "kind": "PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "De l’air aux soupapes, de l’essence dans la chambre",
+      "caption": "Haut du moteur sans cache ni couvre-culasse",
+      "description": "Deux pompes haute pression prennent leur mouvement sur l’arbre à cames d’échappement. Elles portent la pression d’essence jusqu’à 350 bar. Chaque injecteur débouche directement dans son cylindre, à proximité de la bougie.",
+      "links": [
+        {
+          "caption": "Implantation des pompes · p. 29",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=35",
+          "kind": "S58"
+        },
+        {
+          "caption": "Circuit haute pression · p. 78",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=84",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Six pistons, trois paires",
+      "caption": "Coupe suivant l’axe du vilebrequin",
+      "description": "Les pistons 1 et 6, 2 et 5, puis 3 et 4 montent et descendent par paires. Chaque piston parcourt 90 mm dans un alésage de 84 mm. L’ordre 1–5–3–6–2–4 donne une combustion tous les 120° sur les 720° du cycle.",
+      "links": [
+        {
+          "caption": "Vilebrequin et bielles · p. 24",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=30",
+          "kind": "S58"
+        },
+        {
+          "caption": "Piston forgé et segments · p. 26",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=32",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1003,
+      "title": "La distribution côté boîte",
+      "caption": "Chaînes, patins et déphaseurs vus de l’arrière",
+      "description": "Les deux pignons du haut entraînent les arbres à cames à demi-vitesse. Les déphaseurs VANOS font varier le calage. Le Valvetronic agit sur la levée à l’admission. La petite chaîne inférieure entraîne la pompe à huile. Le plateau est masqué dans cette vue.",
+      "links": [
+        {
+          "caption": "Chemin des deux chaînes · p. 28",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=34",
+          "kind": "S58"
+        },
+        {
+          "caption": "Diagramme des levées · p. 31",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=37",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1004,
+      "title": "Deux groupes de trois",
+      "caption": "Collecteurs, turbines et compresseurs isolés",
+      "description": "Les gaz de chaque groupe convergent vers une turbine à simple entrée. L’arbre transmet sa rotation à la roue du compresseur. Une wastegate électrique dérive une fraction des gaz pour limiter la puissance transmise à la turbine.",
+      "links": [
+        {
+          "caption": "Collecteurs et turbocompresseurs · p. 68",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=74",
+          "kind": "S58"
+        },
+        {
+          "caption": "Wastegates électriques · p. 69",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=75",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1006,
+      "title": "Une impulsion tous les 240° par turbo",
+      "caption": "Échappement rendu translucide en coupe",
+      "description": "L’allumage alterne entre les deux groupes de cylindres. Au niveau de chaque collecteur, les impulsions se succèdent dans l’ordre 1–3–2 ou 5–6–4. Le gaz gris parcourt la turbine puis le catalyseur. Les panaches signalent les raccords de la ligne qui continue sous la voiture.",
+      "links": [
+        {
+          "caption": "Circuit des gaz · p. 66",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=72",
+          "kind": "S58"
+        },
+        {
+          "caption": "Traitement des gaz · p. 69",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=75",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1007,
+      "title": "Le bloc à pont fermé",
+      "caption": "Vue éclatée des sous-ensembles",
+      "description": "Le haut des alésages reste solidaire des parois extérieures du bloc en aluminium. Une couche métallique projetée forme la surface de glissement des segments. La maquette épaissit cette couche pour pouvoir la sélectionner.",
+      "links": [
+        {
+          "caption": "Structure du bloc · p. 14",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=20",
+          "kind": "S58"
+        },
+        {
+          "caption": "Culasse et refroidissement interne · p. 17",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=23",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1010,
+      "title": "Les renforts du bas moteur",
+      "caption": "Flanc du S58, retours d’huile et renforts obliques",
+      "description": "Sous les passages de refroidissement, les nervures en diagonale rejoignent les fixations du carter. Comparez cette face avec le dessin BMW du S58 des X3 M et X4 M. La photo du moteur de M3 G80 montre le plan de joint de la même famille.",
+      "links": [
+        {
+          "caption": "BMW · carter et points de fixation, p. 15",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=21",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Lang Racing · S58 de M3 G80",
+          "href": "https://langracing.com/building-an-800-hp-s58-g80-m3-engine-build/",
+          "kind": "Photos"
+        }
+      ]
+    },
+    {
+      "plate": 1008,
+      "title": "Deux circuits de refroidissement",
+      "caption": "Côté accessoires, sous la conduite d’air",
+      "description": "La courroie entraîne la pompe à eau du moteur, l’alternateur et le compresseur de climatisation. L’air issu des turbos passe par un échangeur intégré à l’admission. Celui-ci utilise un circuit d’eau basse température distinct.",
+      "links": [
+        {
+          "caption": "Entraînement des accessoires · p. 35",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=41",
+          "kind": "S58"
+        },
+        {
+          "caption": "Refroidissement de l’air de suralimentation · p. 86",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=92",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1009,
+      "title": "La liaison avec la transmission",
+      "caption": "Plateau d’entraînement, couronne et deux descentes",
+      "description": "Le plateau transmet le couple du vilebrequin au convertisseur de la boîte automatique. Sa couronne permet au démarreur de lancer le moteur. En dessous, le carter comporte une réserve principale et un volume avant reliés par une pompe de récupération.",
+      "links": [
+        {
+          "caption": "Dossier technique de lancement",
+          "href": "https://newsroom.bmwgroup.com/emea/download/1c5e4da4-6712-43de-88f7-93e21fa20cf5/20260827083926462-964.pdf",
+          "kind": "PDF"
+        },
+        {
+          "caption": "Gestion de l’huile en accélération · p. 48",
+          "href": "https://www.bimmerpost.com/goodiesforyou/docs/ST1926-S58-Engine.pdf#page=54",
+          "kind": "S58"
+        }
+      ]
+    },
+    {
+      "plate": 1020,
+      "title": "Le pontage du convertisseur",
+      "description": "L’huile transmet le mouvement de la pompe à la turbine. L’embrayage de pontage peut les solidariser pour éviter le glissement. Comparez les deux états en coupe. Les huit rapports de sortie suivent la fiche BMW. Le glissement et le mouvement interne des quatre trains sont schématisés.",
+      "caption": "M4 Competition · M Steptronic · mécanismes en coupe",
+      "links": [
+        {
+          "caption": "BMW · M4 Competition propulsion, page 2",
+          "href": "https://newsroom.bmwgroup.com/emea/download/5461d164-ef40-47cd-8c53-04b2dd72cb7d/20260827083926646-0.pdf#page=2",
+          "kind": "PDF"
+        },
+        {
+          "caption": "ZF · convertisseur et pontage de la famille 8HP",
+          "href": "https://aftermarket.zf.com/us/aftermarket-portal/our-portfolio/training/trainings-and-webinars/",
+          "kind": "Web"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "La configuration et les performances viennent de la fiche BMW du coupé G82. La M4 Competition M xDrive de 530 ch présentée en 2024 est une autre variante.",
+    "Les renvois S58 indiquent les pages imprimées du manuel de formation BMW ST1926. Il décrit le S58 des X3 M et X4 M. Il sert de référence pour les organes communs, avec des différences possibles sur la G82.",
+    "Le moteur est redressé pour la lecture. Le calage et la levée maximale sont fixes. Les carters, les périphériques, le chemin des conduits et la vitesse des turbos sont schématisés. La fin de la ligne reste hors champ.",
+    "Les carters et les engrenages sont schématisés. Seuls le point mort et les rapports avant sont animés. La dépose des pièces conserve le mouvement pour l’étude."
+  ],
+  "links": [
+    {
+      "caption": "Présentation de la M4 Competition en France",
+      "href": "https://www.press.bmwgroup.com/france/article/detail/T0317563FR/nouvelle-bmw-m3-competition-berline-nouvelle-bmw-m4-competition-coup%C3%A9?language=fr",
+      "kind": "BMW"
+    },
+    {
+      "caption": "La famille des moteurs BMW M",
+      "href": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m-engines.html",
+      "kind": "BMW M"
+    },
+    {
+      "caption": "Évolution de la version M xDrive en 2024",
+      "href": "https://www.press.bmwgroup.com/france/article/detail/T0439430FR/les-nouvelles-bmw-m4-competition-m-xdrive-coup%C3%A9-et-bmw-m4-competition-m-xdrive-cabriolet?language=fr",
+      "kind": "BMW"
+    }
+  ]
+}

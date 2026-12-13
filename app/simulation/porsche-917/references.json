@@ -1,0 +1,67 @@
+{
+  "title": "Type 912/00 · Porsche 917 K",
+  "intro": "Le 14 juin 1970, Hans Herrmann et Richard Attwood remportent les 24 Heures du Mans sur la 917 K n° 23 du team Porsche Salzburg. Pour cette première victoire de Porsche au classement général, ils ont choisi le douze cylindres de 4,5 litres et la boîte à quatre rapports.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Douze cornets autour d’une turbine",
+      "description": "L’air qui entre dans les cornets rejoint les chambres de combustion. Celui qu’aspire la grande turbine centrale circule entre les ailettes des cylindres pour les refroidir. Les deux circuits sont indépendants.",
+      "caption": "La turbine horizontale entre les deux rangées de six cornets.",
+      "links": [
+        {
+          "caption": "Le douze cylindres de Hans Mezger et la victoire de 1970",
+          "href": "https://www.24h-lemans.com/en/news/917-exhibition-a-12-cylinder-powerhouse-54515",
+          "kind": "ACO"
+        },
+        {
+          "caption": "Moteur et refroidissement de la première 917 · p. 5",
+          "href": "https://www.stuttcars.com/wp-content/uploads/2025/02/Porsche-917-1969-INT-.pdf#page=5",
+          "kind": "Porsche · PDF"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Six manetons pour douze bielles",
+      "description": "Les axes des deux bancs forment un angle de 180°. Chaque paire de bielles opposées tourne sur le même maneton. Au point mort haut du cylindre 1, le piston 7 se trouve au point mort bas. Les engrenages placés au milieu du vilebrequin commandent les quatre arbres à cames.",
+      "caption": "Les deux rangées horizontales et la distribution entre les deux groupes de trois manetons.",
+      "links": [
+        {
+          "caption": "Hans Mezger détaille l’architecture du Type 912",
+          "href": "https://www.auto-motor-und-sport.de/oldtimer/porsche-917-motor-kraftwerk-ohne-gleichen/",
+          "kind": "Entretien"
+        },
+        {
+          "caption": "La 917 K n° 23 · 85 × 66 mm, 4 494 cm³ et double allumage",
+          "href": "https://24h-en-piste.com/fr/AfficherDetails.php?Annee=1970&Numero=23&Type=Course",
+          "kind": "Fiche de course"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Choisir l’endurance",
+      "description": "Après la défaillance de la boîte de 1969, Attwood demande le 4,5 litres pour ménager la transmission. La boîte à quatre rapports impose une longue deuxième, même dans les virages lents. La maquette permet d’examiner l’embrayage et la boîte séparément.",
+      "caption": "Les organes auxiliaires et les deux bancs écartés du carter central.",
+      "links": [
+        {
+          "caption": "Le choix de la version 4,5 litres raconté par Richard Attwood",
+          "href": "https://www.motorsportmagazine.com/archive/article/october-2008/74/lunch-richard-attwood/",
+          "kind": "Motor Sport"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Les bancs A et B regroupent ici les cylindres 1 à 6 et 7 à 12. L’ordre choisi pour l’animation respecte les manetons communs et un intervalle de 60° entre combustions. La séquence exacte de la n° 23 reste à confirmer.",
+    "Les deux bougies d’un même cylindre se retirent ensemble. La vue Distribution efface les six cylindres situés devant la cascade de pignons. Les dentures, le régime de la turbine, les conduites et les dimensions extérieures sont schématiques.",
+    "Le véritable moteur transmet le couple par un arbre intermédiaire entraîné au centre du vilebrequin. La maquette aligne le volant sur le vilebrequin et simplifie l’embrayage à trois disques en un seul disque. Les quatre rapports et le couple conique utilisent des valeurs illustratives."
+  ],
+  "links": [
+    {
+      "caption": "La 917 K n° 23 et la première victoire de Porsche au Mans",
+      "href": "https://newsroom.porsche.com/christophorus/en/2019/390/market-great-britain-natural-born-winner-917-k-17047.html",
+      "kind": "Porsche"
+    }
+  ]
+}

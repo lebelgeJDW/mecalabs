@@ -1,0 +1,67 @@
+{
+  "title": "Mercedes 300 SL · Le six-cylindres du coupé papillon",
+  "intro": "En 1954, la 300 SL de route reprend la silhouette basse de la voiture de course. Sous le long capot du coupé W 198, le moteur M 198 I associe une rangée de six cylindres inclinée vers la gauche, un carter sec et une injection directe d’essence.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Six tubulures sous un capot bas",
+      "description": "En vue complète, partez du papillon placé en bout du collecteur. L’air rejoint une chambre commune, puis se répartit dans les six longs conduits en aluminium. Les tubes d’échappement débouchent du même côté de la culasse. Une tôle protège l’admission de leur rayonnement thermique.",
+      "caption": "Le collecteur porte l’étoile de Mercedes. Au premier plan, le bouchon d’huile se distingue sur le couvre-culasse.",
+      "links": [
+        {
+          "caption": "Mercedes-Benz · Le coupé 300 SL",
+          "kind": "Constructeur",
+          "href": "https://media.mercedes-benz.com/en/article/35d4b3c7-87e9-4c0a-a536-7c4964268f72"
+        },
+        {
+          "caption": "Gull Wing Group · Bloc, culasse et collecteurs",
+          "kind": "Description technique",
+          "href": "https://gullwinggroup.org/content.aspx?club_id=143201&module_id=546532&page_id=22"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Six combustions en deux tours",
+      "description": "En coupe, observez les pistons 1 et 6. Ils montent ensemble, mais quand le premier arrive en fin de compression, l’autre achève l’échappement. Avancez le cycle de 360° et leurs rôles s’inversent. Les combustions se succèdent à intervalles de 120° dans l’ordre 1, 5, 3, 6, 2, 4.",
+      "caption": "La chaîne à deux rangées entraîne un seul arbre à cames. Chaque cylindre reçoit une soupape d’admission et une soupape d’échappement.",
+      "links": [
+        {
+          "caption": "Mercedes-Benz 300 SL-Club Deutschland · Coupé W 198",
+          "kind": "Fiche technique",
+          "href": "https://300sl-club.mercedes-benz-clubs.com/300-sl/informationen-zum-w-198-300-sl-coupe/"
+        },
+        {
+          "caption": "Mercedes-Benz · Ordre d’allumage du coupé, 1955",
+          "kind": "Brochure",
+          "href": "https://www.longstonetyres.co.uk/media/wysiwyg/longstone/english-website/mercedes/300/300-sl-gullwing/mercedes-300-sl-1955-international.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "La pompe Bosch et ses six sorties",
+      "description": "En vue éclatée, isolez la pompe d’injection Bosch. Les six raccords alignés en haut du corps de pompe correspondent à ses six éléments de dosage. Suivez les conduites rigides jusqu’aux injecteurs sur le côté du bloc. Pendant l’admission, chacun pulvérise sa dose d’essence directement dans le cylindre.",
+      "caption": "Les fils noirs acheminent la haute tension aux bougies, les tubes métalliques alimentent les injecteurs.",
+      "links": [
+        {
+          "caption": "Bosch · L’arrivée de l’injection d’essence sur la 300 SL",
+          "kind": "Équipementier",
+          "href": "https://www.bosch.com/stories/the-history-of-the-bosch-gasoline-injection/"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Coupé de route W 198 I, moteur 198.980 de 2 996 cm³. L’alésage mesure 85 mm et la course 88 mm. Le rapport volumétrique de 8,55 pour 1 correspond à la version de 215 ch à 5 800 tr/min.",
+    "La maquette suit les 45° indiqués par le 300 SL-Club Deutschland. Le Gull Wing Group mentionne 50°. Le profil des chambres, les dimensions des soupapes, les levées, la denture des pignons et le tracé des conduites sont simplifiés.",
+    "La boîte manuelle comporte quatre rapports, avec prise directe en quatrième. L’arbre de transmission et le pont arrière restent hors champ."
+  ],
+  "links": [
+    {
+      "caption": "Mercedes-Benz · Les origines de la lignée SL",
+      "kind": "Historique",
+      "href": "https://media.mercedes-benz.com/en/article/49808a8f-9510-4421-b5b8-904b9ef64fc8"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+export const sources = {
+  product: 'https://www.dellorto.fr/sha/264-carburateur-sha-15-15c-3760287730201.html',
+  plate: 'https://www.dellorto.it/wp-content/uploads/DELLORTO_CATALOGO-16.pdf#page=52',
+  setup: 'https://www.dellorto.it/wp-content/uploads/GAMMA_SHA4.pdf',
+  manual: 'https://www.dellorto.it/wp-content/uploads/DELLORTO_MANUALE-7.pdf#page=2',
+  spx: 'https://www.rrd-preparation.com/fr/kit-carburation-peugeot-103/37031-kit-carburation-15mm-eco-sha-peugeot-103-spx-rcx-mvx-clip-vogue-mvl-depuis-1995-polini-dellorto.html',
+}
+export const details = {
+  Boisseau: 'https://www.dellorto.fr/837-323-guillotine-sha4.html#/taille-12',
+  Gicleur: 'https://www.dellorto.fr/117-78-gicleur.html#/taille-68',
+  Flotteur: 'https://www.dellorto.fr/852-324-flotteur-3760206122025.html#/poids-35_gr',
+  Soufflet: 'https://www.dellorto.fr/109-capuchon-caoutchouc-3760201476000.html',
+  'Contre-écrou': 'https://www.dellorto.fr/255-ecrou-m6-3760201691007.html',
+  'Vis de pipette': 'https://www.dellorto.fr/636-vis-m5x12-3760204190002.html',
+  Pipette: 'https://www.dellorto.fr/1102-pipette-metal-3760206475008.html',
+  'Filtre à essence': 'https://www.dellorto.fr/845-filtre-a-essence-plat-3760206109002.html',
+  Couvercle: 'https://www.dellorto.fr/2115-couvercle-de-carburateur-3760209604009.html',
+  Bague: 'https://www.dellorto.fr/2305-anneau-de-reduction-1915x21x14-3760010146002.html',
+  Ralenti: 'https://www.dellorto.fr/4049-kit-vis-de-ralenti-3760053030009.html',
+  Fixation: 'https://www.dellorto.fr/4068-kit-vis-de-fixation-3760053049001.html',
+  Pointeau: 'https://www.dellorto.fr/472-pointeau-3760202838005.html',
+  Axe: 'https://www.dellorto.fr/1775-axe-de-flotteur-3760208773003.html',
+  'Pivot de starter': 'https://www.dellorto.fr/4064-kit-axe-et-valve-d-air-3760053045003.html',
+  Grille: 'https://www.dellorto.fr/850-grille-filtre-a-air-3760206117007.html',
+  'Vis de cuve': 'https://www.dellorto.fr/2710-vis-de-cuve-3760011837008.html',
+  Cuve: 'https://www.dellorto.fr/3230-cuve-plastique-sha-3760013412005.html',
+  Joints:
+    'https://www.dellorto.fr/3994-jeu-de-joints-sha-14-c-h-l-n-p-r-s-15-n-c-g-16-c-g-3760052579004.html',
+  'Capot et agrafe': 'https://www.jmpbparts.com/filterset-dellorto-15-16mm.html',
+}

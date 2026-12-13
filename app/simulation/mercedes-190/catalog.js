@@ -1,0 +1,245 @@
+import { commonParts, createCycle } from '../core/cycle.js'
+import { transmissionParts } from '../core/transmissions.js'
+
+export const mm = 2.375 / 97.3
+export const bore = 97.3 * mm,
+  stroke = 82.8 * mm,
+  compression = 10.5
+const spec = {
+  id: 'mercedes-190',
+  name: 'Mercedes 190 E Evo II',
+  code: 'M 102.992',
+  volume: '2,5 L',
+  series: 'W 201 · 2.5-16 Evolution II · 235 ch',
+  note: 'En 1990, Mercedes produit 502 exemplaires de la 190 E 2.5-16 Evolution II. Le quatre-cylindres de route délivre 235 ch à 7 200 tr/min. Isolez son vilebrequin pour compter ses quatre contrepoids, puis observez la chaîne simple qui entraîne les deux arbres à cames.',
+  firingOrder: [1, 3, 4, 2],
+  pitch: 106 * mm,
+  rotation: -1,
+  radius: stroke / 2,
+  length: 149 * mm,
+  maxLift: [10 * mm, 9.5 * mm],
+  banks: [['exhaust', 'cat', 'pipe']],
+  drivePart: 'pulley',
+  intakeTags: ['cover', 'intake', 'rail', 'airDuct'],
+  flyTags: ['fly', 'cat', 'starter', 'lid'],
+  outTags: ['exhaust', 'cat', 'pipe', 'lid'],
+  driveTags: ['water', 'power', 'alternator', 'pulley'],
+}
+export const cycle = createCycle(spec)
+export const { centerX } = cycle
+const transmission = transmissionParts(spec.id)
+const parts = {
+  cover: [
+    'Cache des bougies',
+    'Le bandeau noir au centre du couvre-culasse protège les câbles haute tension qui rejoignent les quatre bougies. Retirez-le pour suivre les fils.',
+    [0, 7, 0],
+    [1.3, 8.85, 0],
+  ],
+  intake: [
+    'Collecteur d’admission',
+    'Le papillon alimente un volume commun. Quatre conduits courbes répartissent ensuite l’air entre les cylindres. Leur longueur influe sur le remplissage à haut régime.',
+    [0, 1, -6],
+    [2.7, 5.1, -4.75],
+  ],
+  airDuct: [
+    'Boîte à air',
+    'L’air entre par le manchon avant et traverse le filtre. La boîte recouvre le dispositif de mesure de la KE-Jetronic. Retirez-la pour voir le plateau-sonde.',
+    [-1, 5, -5],
+    [-2.8, 7.23, -6.66],
+  ],
+  meter: [
+    'Plateau-sonde',
+    'En passant dans le cône du débitmètre, l’air déplace un plateau. Un levier transmet ce mouvement au piston du doseur. La position du plateau est fixe ici.',
+    [-1, 2, -6],
+    [-1.95, 6, -6.1],
+  ],
+  throttle: [
+    'Papillon des gaz',
+    'Le câble d’accélérateur fait pivoter le volet pour doser l’air admis par le moteur. Son ouverture reste fixe sur la maquette.',
+    [0, -2, -7],
+    [-1.93, 4.2, -6.05],
+  ],
+  rail: [
+    'Doseur-distributeur Bosch KE-Jetronic',
+    'Le débitmètre commande mécaniquement le dosage. Un correcteur électrohydraulique ajuste le débit d’essence, puis quatre conduites métalliques alimentent les injecteurs.',
+    [0, 4, -3],
+    [1.07, 6.53, -5.27],
+  ],
+  ...commonParts,
+  injector: [
+    'Injecteur mécanique',
+    'L’essence sous pression ouvre l’injecteur qui pulvérise en continu dans le conduit, en amont des deux soupapes d’admission.',
+    [0, 2, -3],
+    [0, 0.68, 0],
+  ],
+  coil: [
+    'Embout haute tension',
+    'Le capuchon isolant coiffe la bougie. Il relie sa borne au câble haute tension qui vient de l’allumeur.',
+    [0, 4, 1],
+    [0, 8.53, 0],
+  ],
+  distributor: [
+    'Allumeur',
+    'La tête de l’allumeur distribue la haute tension aux fils des bougies dans l’ordre 1, 3, 4, 2. Le rotor interne reste hors champ.',
+    [5, 3, -4],
+    [5.49, 5.9, -2.98],
+  ],
+  harness: [
+    'Faisceau d’allumage',
+    'Chacun de ces quatre câbles isolés relie une sortie de l’allumeur à une bougie dans le puits central de la culasse.',
+    [2, 5, -2],
+    [2.5, 8.5, -0.25],
+  ],
+  lid: [
+    'Couvre-culasse',
+    'Deux bossages abritent les arbres à cames, de part et d’autre des puits de bougies. Un joint périphérique retient l’huile.',
+    [0, 5, 2],
+    [-2.12, 8.42, 1.3],
+  ],
+  oilCap: [
+    'Bouchon d’huile',
+    'Le remplissage se fait au-dessus de la culasse. L’huile redescend vers le carter inférieur par des passages de retour.',
+    [2, 7, 2],
+    [4.15, 8.81, 1.3],
+  ],
+  head: [
+    'Culasse à seize soupapes',
+    'La culasse en alliage léger porte deux arbres à cames en tête. Les quatre soupapes de chaque chambre encadrent une bougie centrale.',
+    [0, 3, -2],
+    [1.8, 6.15, -1.9],
+  ],
+  camL: [
+    'Arbre à cames d’admission',
+    'Ses huit cames soulèvent les deux soupapes d’admission de chaque cylindre par l’intermédiaire de poussoirs.',
+    [0, 3, -4],
+    [1.82, 0, -0.21],
+  ],
+  camR: [
+    'Arbre à cames d’échappement',
+    'Cet arbre tourne à la moitié du régime du vilebrequin. Ses huit cames ouvrent les soupapes d’échappement par paires.',
+    [0, 3, 4],
+    [1.85, 0, 0.21],
+  ],
+  timingCover: [
+    'Carter de distribution',
+    'Ce couvercle ferme la face avant du bloc et protège la chaîne lubrifiée par l’huile moteur.',
+    [5, 0, 0],
+    [6.06, 5.1, 1.2],
+  ],
+  chain: [
+    'Chaîne simple de distribution',
+    'Sur l’Evolution II, une seule rangée de rouleaux entraîne les deux arbres à cames. Le pignon du vilebrequin possède moitié moins de dents que ceux des arbres à cames.',
+    [3, 1, 1],
+    [5.72, 7.3, -2.31],
+  ],
+  barrel: [
+    'Bloc en fonte',
+    'Les quatre alésages mesurent 97,3 mm de diamètre. Le liquide de refroidissement circule autour des cylindres dans le bloc.',
+    [0, 0, -3],
+    [1.28, 3.98, -1.88],
+  ],
+  liner: [
+    'Alésage du cylindre',
+    'Le piston coulisse dans la paroi usinée du bloc. La maquette sépare cette surface de la fonte pour permettre son examen.',
+    [0, 0.7, 0],
+    [1.18, 3.5, 0],
+  ],
+  piston: [
+    'Piston',
+    'Entre les deux points morts, chaque piston parcourt 82,8 mm et balaie environ 616 cm³. La course est plus courte que le diamètre du cylindre.',
+    [0, 1.55, 0],
+    [0, 0.16, 1.11],
+  ],
+  rings: [
+    'Segments',
+    'Les segments limitent le passage des gaz vers le carter et règlent le film d’huile sur la paroi du cylindre.',
+    [0, 2, 1.2],
+    [0, 0.42, 1.18],
+  ],
+  pin: [
+    'Axe de piston',
+    'Cet axe creux forme l’articulation entre le pied de la bielle et les bossages du piston.',
+    [1.4, 0, 0],
+    [1.12, 0, 0],
+  ],
+  rod: [
+    'Bielle allégée',
+    'La bielle relie l’axe du piston au maneton. Son allègement réduit les forces d’inertie à haut régime.',
+    [0, -0.55, 1],
+    [0, 1.85, 0.2],
+  ],
+  crank: [
+    'Vilebrequin à quatre contrepoids',
+    'Pour réduire la masse en rotation, Mercedes a ramené le nombre de contrepoids de huit à quatre. Les cinq paliers du bloc guident le vilebrequin.',
+    [0, -2.65, 0],
+    [1.27, 0, 0.43],
+  ],
+  sump: [
+    'Carter d’huile',
+    'Le réservoir inférieur recueille l’huile qui s’écoule depuis les paliers et la culasse. La crépine de la pompe y reste immergée.',
+    [0, -6, 0],
+    [3, -3, 1.8],
+  ],
+  fly: [
+    'Volant moteur',
+    'Sa masse régularise la rotation entre les combustions. La grande couronne extérieure reçoit le pignon du démarreur.',
+    [-4, 0, 0],
+    [0, 2.52, 0],
+  ],
+  starter: [
+    'Démarreur',
+    'Son pignon entraîne la couronne du volant pendant la mise en route. Il se retire quand le moteur démarre.',
+    [-3, -1, -5],
+    [-4.82, 0.88, -3.39],
+  ],
+  pulley: [
+    'Poulie de vilebrequin',
+    'La courroie extérieure entraîne les accessoires. Derrière la poulie, un pignon plus petit entraîne la chaîne de distribution.',
+    [4, -1, 0],
+    [0.44, 0.62, 0],
+  ],
+  belt: [
+    'Courroie d’accessoires',
+    'La courroie poly-V entraîne la pompe à eau, l’alternateur et la pompe de direction assistée. Le chemin représenté est simplifié.',
+    [5, 1, 0],
+    [6.7, 2.3, -4.63],
+  ],
+  water: [
+    'Pompe à eau et ventilateur',
+    'La pompe fait circuler le liquide entre le bloc, la culasse et le radiateur. Le ventilateur est montré en prise permanente.',
+    [5, 0, 3],
+    [7.56, 3.4, 0],
+  ],
+  alternator: [
+    'Alternateur',
+    'En tournant, le rotor crée un champ magnétique variable dans les bobines. L’énergie électrique produite alimente les consommateurs et recharge la batterie.',
+    [3, -1, 4],
+    [6.75, 1, 3.75],
+  ],
+  power: [
+    'Pompe de direction assistée',
+    'Cette pompe entraînée par courroie met sous pression l’huile du circuit de direction assistée.',
+    [3, -1, -4],
+    [6.73, 1.86, -3.73],
+  ],
+  exhaust: [
+    'Collecteur d’échappement',
+    'Les quatre tubes quittent la culasse du côté opposé à l’admission. Les cylindres 1 et 4 partagent une branche, les 2 et 3 l’autre.',
+    [0, 1, 6],
+    [1.38, 4.21, 4.14],
+  ],
+  cat: [
+    'Deux catalyseurs métalliques',
+    'Les deux éléments contiennent des canaux métalliques revêtus de métaux actifs. Ils favorisent la transformation des hydrocarbures imbrûlés, du monoxyde de carbone et des oxydes d’azote.',
+    [-3, -2, 5],
+    [-7.95, -0.26, 5.35],
+  ],
+  pipe: [
+    'Tube d’échappement',
+    'Les gaz traités sortent par ce raccord. La ligne est raccourcie pour que les impulsions restent visibles pendant le cycle.',
+    [-5, -2, 5],
+    [-10.56, -0.44, 4.6],
+  ],
+  ...transmission,
+}
+export const catalog = { ...spec, ...cycle, transmission, parts, order: Object.keys(parts) }

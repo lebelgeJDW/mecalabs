@@ -1,0 +1,77 @@
+{
+  "title": "M 113.990 · Le V8 à compresseur de la E 55 AMG",
+  "intro": "En 2002, Mercedes présente la E 55 AMG de la série 211. Son V8 de 5 439 cm³ développe 476 ch à 6 100 tr/min. Le couple atteint 700 Nm dès 2 650 tr/min et se maintient à cette valeur jusqu’à 4 500 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux courroies à l’avant du V8",
+      "description": "Sur la poulie du vilebrequin, repérez les deux pistes. La courroie intérieure passe par l’alternateur et la pompe à eau. L’autre monte vers le compresseur, entre les boîtes à air AMG. Son embrayage électromagnétique permet au calculateur d’engager le compresseur en fonction du régime et de la charge.",
+      "caption": "Le carter nervuré entre les boîtes à air abrite le compresseur. Sa poulie se trouve juste sous l’étoile.",
+      "links": [
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "La série 211 et l’arrivée de la E 55 AMG en 2002",
+          "href": "https://media.mercedes-benz.com/article/80c034f7-82c7-4232-8530-f6176b63405c"
+        },
+        {
+          "kind": "Mercedes-AMG",
+          "caption": "Le V8 à compresseur et son embrayage électromagnétique",
+          "href": "https://dgv4.xr793.org/wp-content/uploads/2019/01/2007-Mercedes-Benz-AMG.pdf#page=110"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Trois soupapes et deux bougies",
+      "description": "Dans chaque chambre, deux soupapes côté admission laissent entrer le mélange. Côté extérieur, deux bougies encadrent une seule grande soupape d’échappement. Chaque banc possède un arbre à cames qui commande douze soupapes par des linguets à rouleau. La chaîne à deux rangées entraîne les deux arbres à la moitié du régime du vilebrequin.",
+      "caption": "Sur le banc au premier plan, cherchez les deux isolants blancs de chaque côté de la soupape d’échappement.",
+      "links": [
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "E 55 AMG · notice 2004, dimensions et ordre d’allumage, page 393",
+          "href": "https://www.manualowl.com/am/Mercedes/2004-E-Class/Manual/1396?page=393"
+        },
+        {
+          "kind": "Australian Car Reviews",
+          "caption": "Les culasses du M113, les linguets et la chaîne duplex",
+          "href": "https://www.australiancar.reviews/mercedes-benz-m113-engine-1997-2012/"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Deux vis qui tournent en sens opposés",
+      "description": "Une fois le carter soulevé, on découvre une vis à trois lobes et une autre à cinq lobes. Les pignons synchronisent les deux profils. La vis à trois lobes accomplit cinq tours pendant que l’autre en fait trois. Sous les vis, un échangeur air-eau refroidit l’air comprimé avant sa répartition vers les huit conduits d’admission.",
+      "caption": "L’éclaté sépare les boîtes à air, le carter du compresseur, les deux vis et le faisceau de l’échangeur.",
+      "links": [
+        {
+          "kind": "Documentation technique",
+          "caption": "Les profils à trois et cinq lobes du compresseur de la famille M113 K, section 1.2",
+          "href": "https://www.julianehehl.de/r230/motorg55-7.htm"
+        },
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "Classe E 2004 · moteur suralimenté et boîte automatique AMG à cinq rapports",
+          "href": "https://benzbits.com/manuals/PG/2004/E_00a.pdf#page=68"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’animation garde le compresseur engagé. Les profils des vis et les diamètres des poulies sont schématiques. La maquette ne calcule ni la pression ni la température de l’air.",
+    "Les soupapes suivent des levées simplifiées sur 180°. La combustion est représentée à l’échelle de chaque cylindre, sans distinguer le décalage entre ses deux étincelles.",
+    "Les lignes d’échappement sont raccourcies. Chaque banc conserve son propre flux de gaz jusqu’à sa double sortie."
+  ],
+  "links": [
+    {
+      "kind": "Mercedes-Benz",
+      "caption": "Classe E 2004 · notice complète, moteur de la berline 211.076",
+      "href": "https://s3cf792cad773e861.jimcontent.com/download/version/1612462978/module/15676391822/name/Mercedes%20Benz%20E-class%20Owner%20Manual.pdf#page=393"
+    },
+    {
+      "kind": "Manuel d’atelier",
+      "caption": "M 113.990 · ordre d’allumage du V8 à compresseur de la E 55 AMG",
+      "href": "https://workshop-manuals.com/mercedesbenz/e_55_amg_sedan_%28211.076%29/v8-5.5l_sc_%28113.990%29/powertrain_management/ignition_system/firing_order/component_information/specifications/firing_order/"
+    }
+  ]
+}

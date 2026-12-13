@@ -1,0 +1,72 @@
+{
+  "title": "365 GTB/4 Daytona · V12 Tipo 251",
+  "intro": "Présentée au Salon de Paris de 1968, la Daytona loge son V12 de 4 390 cm³ à l’avant. Le chiffre 4 de GTB/4 évoque les quatre arbres à cames de ce moteur de 352 ch.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Six Weber sous un même filtre",
+      "description": "Retirez le grand boîtier noir puis les éléments filtrants. Regardez les ouvertures des carburateurs par-dessus le moteur. Chacun des six Weber 40 DCN possède deux corps. Les deux conduits qui en partent alimentent chacun un cylindre, de part et d’autre du V.",
+      "caption": "Le filtre à air surplombe les carburateurs. Les deux cartouches orange à l’avant filtrent l’huile.",
+      "links": [
+        {
+          "caption": "Ferrari · Présentation de la Daytona en 1968",
+          "kind": "Constructeur",
+          "href": "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/cos_ferrari_inizio_celebrazioni_70_anni_eng.pdf#page=3"
+        },
+        {
+          "caption": "Manuel Ferrari · Weber 40 DCN, figure 26",
+          "kind": "PDF",
+          "href": "https://www.iw1axr.eu/manuali_uso/1970%20FERRARI%20365%20GTB4.pdf#page=63"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Une chaîne et quatre arbres à cames",
+      "description": "En coupe, choisissez la vue Distribution. Le pignon du vilebrequin entraîne une roue de renvoi en sens inverse. La chaîne relie ce renvoi aux quatre roues du haut. Dans chaque culasse, l’arbre intérieur commande l’admission et l’arbre extérieur commande l’échappement. Chaque came appuie sur un poussoir à godet.",
+      "caption": "Deux tours du vilebrequin suffisent à faire tourner les quatre arbres à cames d’un tour.",
+      "links": [
+        {
+          "caption": "Manuel Ferrari · Distribution, figure 21",
+          "kind": "PDF",
+          "href": "https://www.iw1axr.eu/manuali_uso/1970%20FERRARI%20365%20GTB4.pdf#page=55"
+        },
+        {
+          "caption": "Fiche Ferrari déposée à la FIA · Soupapes et poussoirs",
+          "kind": "Homologation",
+          "href": "https://historicdb.fia.com/sites/default/files/car_attachment/1601036402/homologation_form_number_633_group_4.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Douze bougies entre les arbres",
+      "description": "Dans chaque rangée, six fils rouges relient l’allumeur aux bougies centrales. Repérez les cylindres 1 et 7. Leurs bielles prennent place côte à côte sur le même maneton. L’ouverture du V à 60° décale leurs passages au point mort haut de 60° de rotation du vilebrequin.",
+      "caption": "La vue éclatée sépare les faisceaux, les couvercles nervurés et les deux rangées de six cylindres.",
+      "links": [
+        {
+          "caption": "Manuel Ferrari · Ordre d’allumage, figure 23",
+          "kind": "PDF",
+          "href": "https://www.iw1axr.eu/manuali_uso/1970%20FERRARI%20365%20GTB4.pdf#page=58"
+        },
+        {
+          "caption": "Ferrari 365 GTB/4 · Compartiment moteur d’une voiture de 1970",
+          "kind": "Photos",
+          "href": "https://jeremycottingham.com/stock/ferrari-365-gtb4-daytona-only-plexiglass-model-delivered-new-in-pino-verde/13618"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "L’alésage de 81 mm, la course de 71 mm et le rapport volumétrique de 8,8 pour 1 proviennent du manuel de la 365 GTB/4. Les dimensions des soupapes et les levées sont celles de la fiche FIA de 1972.",
+    "L’entraxe des cylindres, le décalage des bancs, la longueur de bielle et le dessin des accessoires sont estimés. Les phases d’ouverture sont simplifiées. Le modèle regroupe les sorties d’échappement par banc.",
+    "La boîte manuelle à cinq rapports est fixée au pont arrière sur la voiture. La maquette raccourcit la liaison avec le moteur pour réunir les organes à l’écran."
+  ],
+  "links": [
+    {
+      "caption": "SCCA · Ferrari 365 GTB/4, boîte de série et couple de pont",
+      "kind": "PDF",
+      "href": "https://rmvr.com/rules/1972-pcs.pdf#page=60"
+    }
+  ]
+}

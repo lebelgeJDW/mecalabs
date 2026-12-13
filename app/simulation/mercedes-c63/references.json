@@ -1,0 +1,72 @@
+{
+  "title": "M 156.985 · La première C 63 AMG",
+  "intro": "Sous le capot de la berline W 204 de 2008, le V8 atmosphérique de 6 208 cm³ développe 457 ch à 6 800 tr/min. Le couple culmine à 600 Nm à 5 000 tr/min. La boîte AMG SPEEDSHIFT PLUS 7G-TRONIC à convertisseur transmet l’effort aux roues arrière.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux prises d’air, un seul collecteur",
+      "description": "Suivez les deux manchons noirs depuis les filtres à air jusqu’à l’arrière du collecteur en magnésium. Deux papillons dosent l’air admis. À l’intérieur du collecteur, des volets modifient la longueur du trajet pour favoriser le remplissage selon le régime. Retirez le collecteur pour comparer les volets et les papillons.",
+      "caption": "Le collecteur nervuré porte ici la désignation commerciale « 6.3 V8 ». La cylindrée mesurée est de 6,2 litres.",
+      "links": [
+        {
+          "kind": "Mercedes-AMG",
+          "caption": "Catalogue 2008 · admission à longueur variable et fiche de la C 63 AMG, p. 106–107",
+          "href": "https://ragtop.org/mbbrochures/2009/amg/cars.pdf#page=111"
+        },
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "Le M156, les deux papillons et les poussoirs à godet, p. 12",
+          "href": "https://www.australiancar.reviews/_pdfs/Mercedes-Benz_C63AMG_C204_PressKit_201110.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Un temps moteur tous les 90°",
+      "description": "Les bielles des cylindres 1 et 5 partagent un maneton. Sélectionnez successivement ces deux cylindres en conservant le même angle global. Le premier peut déjà détendre ses gaz brûlés pendant que le second termine sa compression. Les huit combustions se répartissent sur deux tours de vilebrequin.",
+      "caption": "Les bancs forment un angle de 90°. Une bougie occupe le centre des quatre soupapes de chaque chambre.",
+      "links": [
+        {
+          "kind": "Manuel d’atelier",
+          "caption": "Berline 204.077 · figure 22, ordre d’allumage et numérotation",
+          "href": "https://qualityservicemanual.com/sites/default/files/Mercedes-Benz%20204%20C63%202007-2015.pdf#page=2"
+        },
+        {
+          "kind": "Australian Car Reviews",
+          "caption": "Alésage, course, traitement des parois et diamètres des soupapes",
+          "href": "https://www.australiancar.reviews/mercedes-benz-m156-and-m159-engines-2006-14/"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "De la chaîne aux quatre arbres à cames",
+      "description": "Repérez la chaîne à deux rangées devant le bloc. La maquette montre un renvoi par banc. La chaîne fait tourner sa roue dentée, puis les engrenages mettent en mouvement les deux arbres à cames de la culasse. Chaque arbre tourne à la moitié du régime du vilebrequin.",
+      "caption": "Déposez le carter de distribution puis isolez les pignons intermédiaires. Les huit cames de chaque arbre commandent les soupapes par paires.",
+      "links": [
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "Pignon intermédiaire de distribution · référence A 156 050 11 05",
+          "href": "https://mbparts.mbusa.com/oem-parts/mercedes-benz-intermediate-gear-1560501105"
+        },
+        {
+          "kind": "Mercedes-Benz",
+          "caption": "Ensemble de déphasage de l’arbre à cames · série 156",
+          "href": "https://classicparts.mbusa.com/oem-parts/mercedes-benz-engine-timing-camshaft-gear-156050364764"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "La maquette suit la berline de 2008 avec un rapport volumétrique de 11,3 pour 1. L’alésage atteint 102,2 mm et la course 94,6 mm.",
+    "Les déphaseurs, les papillons et les volets de commutation restent en position fixe. L’animation simplifie les lois de levée et les engrenages de la distribution.",
+    "Les lignes d’échappement raccourcies conservent les deux sorties par banc. Les accessoires et les circuits de refroidissement sont partiels."
+  ],
+  "links": [
+    {
+      "kind": "Mercedes-Benz",
+      "caption": "Série 204 · correspondance entre le type 204.077, le moteur 156.985 et la boîte 722.9",
+      "href": "https://dam.oneweb.mercedes-benz.com/api/public/content/18ceb756-310e-4a47-ad2c-6156e6d6676a-modeldesignationhistoricaldocument__83ba4b97-7201-4346-91e5-561ba73a3ba0.pdf?v=bcb2b63e#page=4"
+    }
+  ]
+}

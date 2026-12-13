@@ -1,0 +1,62 @@
+{
+  "title": "930/60 · Le six à plat de la 911 Turbo 3,3 L",
+  "intro": "Pour le millésime 1978, Porsche agrandit la cylindrée de la 911 Turbo et installe un échangeur sous son aileron arrière. La version européenne atteint 221 kW (300 ch) à 5 500 tr/min et 412 Nm à 4 000 tr/min.",
+  "sections": [
+    {
+      "plate": 1000,
+      "title": "Deux chemins pour l’air",
+      "caption": "En haut, le faisceau à ailettes de l’échangeur air-air.",
+      "description": "L’air de combustion passe du filtre au débitmètre, puis au compresseur. Le tube qui remonte vers l’échangeur conduit l’air comprimé et réchauffé. Après refroidissement, le papillon règle le débit vers les six conduits. À côté, la grande turbine entraînée par courroie souffle de l’air extérieur sur les cylindres et les culasses.",
+      "links": [
+        {
+          "kind": "Porsche",
+          "caption": "911 Turbo 3.3 · évolution du modèle en 1978",
+          "href": "https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/The-911-Turbo-generations.html"
+        },
+        {
+          "kind": "PDF",
+          "caption": "Porsche Classic · suralimentation et échangeur, planches 107-40 et 107-45",
+          "href": "https://files.porsche.com/f/332100/1cc06a989b/kat502-usa-911-83-katalog.pdf#page=137"
+        }
+      ]
+    },
+    {
+      "plate": 1001,
+      "title": "Deux pistons au point mort haut",
+      "caption": "Les deux rangées de trois cylindres encadrent le vilebrequin.",
+      "description": "Observez les pistons 1 et 4. Ils s’éloignent ensemble du vilebrequin, chacun sur son propre maneton. Au point mort haut, l’un termine la compression et l’autre achève l’échappement. Ils échangent leurs rôles au tour suivant. L’ordre 1–6–2–4–3–5 donne une combustion tous les 120°.",
+      "links": [
+        {
+          "kind": "PDF",
+          "caption": "Porsche · cotes, distribution et allumage, pages imprimées 19 à 24",
+          "href": "https://porschecarshistory.com/wp-content/old/Techspec/03/911-all-78-81.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "plate": 1002,
+      "title": "Un arbre pour deux roues",
+      "caption": "Le rotor se sépare des deux volutes dans la vue éclatée.",
+      "description": "Suivez les collecteurs sous les culasses. Les gaz des six cylindres convergent vers une seule turbine KKK. Son arbre entraîne le compresseur. La soupape de décharge peut dériver une partie des gaz vers le silencieux afin de limiter la suralimentation. Isolez le rotor pour comparer les roues côté chaud et côté froid.",
+      "links": [
+        {
+          "kind": "Porsche",
+          "caption": "Christophorus · la suralimentation de la 911",
+          "href": "https://newsroom.porsche.com/christophorus/en/2020/394/turbo-engines.html"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Le type 930/60 de 3 299 cm³ utilise un alésage de 97 mm, une course de 74,4 mm et un rapport volumétrique de 7 à 1. Chaque banc possède un arbre à cames en tête et chaque cylindre reçoit deux soupapes.",
+    "Le doseur Bosch K-Jetronic alimente six injecteurs en continu. Le modèle présente les conduites individuelles. Les pompes à essence, le réservoir d’huile déporté et les circuits de chauffage restent hors champ.",
+    "Le dessin des conduits, des supports et du silencieux est reconstitué. Le rotor tourne à une vitesse de démonstration. La simulation ne calcule ni la pression de suralimentation, ni le délai de réponse, ni les échanges thermiques."
+  ],
+  "links": [
+    {
+      "kind": "PDF",
+      "caption": "Porsche · identification du 930/60 et de la boîte 930/34 à quatre rapports",
+      "href": "https://files.porsche.com/filestore/download/germany/none/clubs-clubsport-downloadrules-antrieb-65-87/default/30794c16-e765-4e4a-bdc6-27dfa62f1308/Klasse-1-Porsche-911-912-Modelljahre-1965-1987.pdf"
+    }
+  ]
+}

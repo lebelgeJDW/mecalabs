@@ -1,0 +1,335 @@
+import { transmissionParts } from '../core/transmissions.js'
+import { createCycle, commonParts } from '../core/cycle.js'
+
+// Mégane III R.S. 250, F4R 874. See docs/renault for sources and assumptions.
+export const mm = 1 / 35
+export const bore = 82.7 * mm
+export const stroke = 93 * mm
+export const compression = 8.5
+const spec = {
+  id: 'renault',
+  name: 'Renault Mégane III R.S. 250',
+  code: 'F4R 874',
+  volume: '2,0 L Turbo',
+  series: 'R.S. 250 · 2009 · 16 soupapes',
+  firingOrder: [1, 3, 4, 2],
+  fromFlywheel: true,
+  pitch: 90 * mm,
+  rotation: -1,
+  radius: stroke / 2,
+  length: 144 * mm,
+  banks: [['exhaust', 'turbo', 'cat', 'pipe']],
+  drivePart: 'belt',
+  flyTags: ['filterHose', 'fly', 'throttle', 'coolant'],
+  outTags: ['compressor', 'turbo', 'cat', 'wastegate'],
+  driveTags: ['timingCover', 'tension', 'ac', 'alternator'],
+  note: 'F4R 874 de la R.S. 250 de lancement. Le cylindre 1 est côté volant moteur. Le bloc est incliné de 8° vers l’arrière. Retirez le cache argenté pour découvrir les quatre bobines. En coupe, le bouton Distribution montre la courroie crantée et le déphaseur. La rotation du turbo et les mouvements de soupapes sont ralentis et schématiques. Le dossier illustré compare les versions 250, 265 et 275 ch.',
+}
+export const cycle = createCycle(spec)
+export const { centerX } = cycle
+const transmission = transmissionParts(spec.id)
+export const parts = {
+  intake: [
+    'Collecteur d’admission',
+    'Le plénum en façade répartit l’air refroidi entre quatre conduits. Les injecteurs ajoutent l’essence juste avant les soupapes.',
+    [0, 1, -5],
+    [1, 6.12, -4.75],
+  ],
+  cover: [
+    'Cache Renault Sport',
+    'Quatre reliefs surmontent le cache argenté. Les deux ouvertures donnent accès au bouchon de remplissage et à la jauge. Retirez-le pour voir le dessus de la culasse.',
+    [0, 7, 0],
+    [2.5, 11, -2.8],
+  ],
+  turbo: [
+    'Turbine twin-scroll',
+    'Les cylindres 1 et 4 alimentent une entrée, les 2 et 3 l’autre. Les impulsions restent séparées jusqu’à la roue de turbine, qui entraîne le compresseur.',
+    [3, 2, 6],
+    [1.55, 7, 6.25],
+  ],
+  compressor: [
+    'Compresseur du turbo',
+    'Côté froid, la roue aspire l’air filtré au centre et le refoule sous pression dans la volute. L’air se dirige ensuite vers l’échangeur frontal.',
+    [-3, 1, 6],
+    [-1.42, 7, 6.37],
+  ],
+  rotor: [
+    'Rotor du turbo',
+    'Les deux roues sont solidaires du même arbre. Isolez-le pour voir leurs aubages. La vitesse représentée est illustrative, sans calcul de pression ni de charge.',
+    [0, 2, 9],
+    [0, 0, 0.13],
+  ],
+  wastegate: [
+    'Wastegate',
+    'La capsule pneumatique commande par une tige un clapet qui dérive une partie des gaz autour de la turbine pour limiter la pression de suralimentation.',
+    [-1, 4, 7],
+    [-0.8, 8.64, 6.48],
+  ],
+  bypass: [
+    'Soupape de recirculation',
+    'Quand le papillon se ferme, cette soupape renvoie une partie de l’air comprimé vers l’entrée du compresseur pour limiter le pompage. Elle est fixée par trois vis côté admission du turbo.',
+    [-4.6, 4.7, 3.8],
+    [-2.354, 8.48, 4.989],
+  ],
+  turboOil: [
+    'Conduites du turbo',
+    'L’huile alimente les paliers de l’arbre. Elle redescend ensuite vers le bloc. La tuyauterie de refroidissement est regroupée avec ces conduites.',
+    [1, -1, 6],
+    [0, 5.72, 5.92],
+  ],
+  filterHose: [
+    'Manchon du filtre à air',
+    'Ce soufflet conduit l’air filtré vers l’entrée du compresseur du turbo. La boîte à air, déportée dans la caisse, est hors du cadre.',
+    [-5, 1, 5],
+    [-5.37, 7.17, 5.19],
+  ],
+  charge: [
+    'Sortie de suralimentation',
+    'Ce tube transporte l’air chaud du compresseur vers l’échangeur air-air. La coupe au bout du tube indique la limite du groupe moteur représenté.',
+    [1, 5.1, -3],
+    [-1.4, 10.96, 2.1],
+  ],
+  airDuct: [
+    'Retour d’échangeur',
+    'Après refroidissement dans l’échangeur frontal, l’air comprimé rejoint le papillon par cette durite. L’échangeur est hors du cadre.',
+    [-5, 1, -4.9],
+    [-8.23, 5.34, -5.24],
+  ],
+  throttle: [
+    'Boîtier papillon',
+    'Le volet motorisé, à l’extrémité du collecteur côté boîte, règle le débit d’air admis après l’échangeur.',
+    [-3.4, 1, -4],
+    [-6.23, 6.17, -4.34],
+  ],
+  exhaust: [
+    'Collecteur d’échappement',
+    'Deux paires de conduits réunissent les cylindres dont les échappements sont espacés de 360° de vilebrequin. Les deux voies arrivent séparément au turbo.',
+    [0, 1, 4],
+    [2.9, 6.32, 3.8],
+  ],
+  shield: [
+    'Écran thermique',
+    'Cette tôle protège les organes proches du collecteur et du départ du catalyseur contre le rayonnement des gaz chauds.',
+    [3.5, 3, 9],
+    [3.75, 7.6, 4.76],
+  ],
+  cat: [
+    'Catalyseur primaire',
+    'Placée après la turbine, la matrice du catalyseur favorise les réactions qui réduisent les oxydes d’azote, les hydrocarbures et le monoxyde de carbone.',
+    [3.1, -1, 5],
+    [3.88, 3.01, 6.38],
+  ],
+  pipe: [
+    'Tube d’échappement',
+    'En sortie de catalyseur, le coude rejoint le début de la ligne sous caisse. Le panache matérialise les gaz qui poursuivent leur trajet dans cette ligne.',
+    [2, -3, 6],
+    [2.14, -2.35, 9.78],
+  ],
+  sensor: [
+    'Sonde lambda amont',
+    'Cette sonde mesure l’oxygène résiduel à l’entrée du catalyseur. Le calculateur utilise ce signal pour corriger l’injection.',
+    [5, 1, 6],
+    [4.33, 5.63, 6.68],
+  ],
+  post: [
+    'Sonde lambda aval',
+    'Située en aval de la matrice, cette seconde sonde permet au calculateur de surveiller l’efficacité du catalyseur.',
+    [4, -1, 6],
+    [3.55, 0.11, 7.62],
+  ],
+  piston: [
+    'Piston',
+    'Dans un alésage de 82,7 mm, ce piston parcourt 93 mm entre ses deux points morts. La pression des gaz est transmise par son axe à la bielle.',
+    [0, 1.3, 1.3],
+    [0, 0, 1.15],
+  ],
+  rod: [
+    'Bielle',
+    'Ses deux axes sont distants de 144 mm. Le pied pivote autour de l’axe du piston, tandis que la tête tourne sur le maneton du vilebrequin.',
+    [0, -0.8, 1.3],
+    [0, 2, 0.22],
+  ],
+  crank: [
+    'Vilebrequin',
+    'Cinq paliers portent le vilebrequin. Ses manetons sont décalés de 46,5 mm. Les pistons 1 et 4 se déplacent ensemble, en opposition avec les pistons 2 et 3.',
+    [0, -2.4, 1.3],
+    [0, 0, 0.48],
+  ],
+  pin: [
+    'Axe de piston',
+    'Cet axe creux de 21 mm de diamètre traverse les bossages du piston et permet au pied de bielle de pivoter.',
+    [1.4, 0.6, 3],
+    [1.1, 0, 0],
+  ],
+  rings: [
+    'Segments',
+    'Les segments supérieurs limitent les fuites des gaz de combustion. Le racleur dose le film d’huile sur la paroi du cylindre.',
+    [0, 2.1, 1.3],
+    [0, 0.54, 1.17],
+  ],
+  liner: [
+    'Paroi du cylindre',
+    'Le piston glisse dans un alésage du bloc en fonte. La paroi est isolable ici pour montrer sa surface de travail. Cette séparation est pédagogique.',
+    [0, 0.55, -1.7],
+    [1.21, 4, 0],
+  ],
+  barrel: [
+    'Bloc en fonte',
+    'Les quatre alésages du bloc en fonte totalisent 1 998 cm³. Le bloc s’incline de 8° vers le tablier. Sur le flanc, les pastilles rondes ferment les ouvertures de fonderie.',
+    [0, 0.1, -3.3],
+    [0, 4.3, 0],
+  ],
+  ...commonParts,
+  casing: [
+    commonParts.casing[0],
+    'Le bas du bloc en fonte entoure les cinq paliers du vilebrequin. Sous le décrochement du flanc, les renforts rejoignent la portée du carter d’huile.',
+    commonParts.casing[2],
+    commonParts.casing[3],
+  ],
+  coil: [
+    'Bobine crayon',
+    'Une bobine coiffe chaque bougie au centre des quatre soupapes. Elle fournit la haute tension qui produit l’étincelle.',
+    [0, 4.8, 1.4],
+    [0, 10.44, 0],
+  ],
+  rail: [
+    'Rampe d’injection',
+    'La rampe alimente les quatre injecteurs du système multipoint séquentiel. La pulvérisation a lieu dans les conduits d’admission.',
+    [0, 3, -6],
+    [0, 8.1, -2.67],
+  ],
+  camL: [
+    'Arbre à cames d’admission',
+    'Huit cames commandent les soupapes d’admission par des linguets. Le déphaseur peut avancer ou retarder l’ensemble des ouvertures.',
+    [0, 4.65, -4.25],
+    [0, 0.15, 0.23],
+  ],
+  camR: [
+    'Arbre à cames d’échappement',
+    'Ses huit cames commandent les soupapes d’échappement. Sa poulie fixe est entraînée à demi-vitesse par la courroie crantée.',
+    [0, 4.65, 4.25],
+    [0, 0, 0.22],
+  ],
+  chain: [
+    'Courroie de distribution',
+    'Ses 126 dents transmettent le mouvement du vilebrequin aux deux arbres à cames. La courroie entraîne aussi la pompe à eau.',
+    [5, 0, 0],
+    [6.38, 7.7, 3.23],
+  ],
+  phaser: [
+    'Déphaseur d’admission',
+    'Cette poulie de 38 dents ajuste le calage de l’arbre à cames d’admission grâce à la pression d’huile. Sa position relative reste fixe dans la maquette.',
+    [3, 3, -4],
+    [0.44, 0, 0],
+  ],
+  guides: [
+    'Galets de distribution',
+    'Le tendeur et les galets de renvoi guident la courroie et maintiennent son engrènement avec les poulies crantées.',
+    [3.5, 0, 2],
+    [6.4, 3.42, 1.88],
+  ],
+  timingCover: [
+    'Carter de distribution',
+    'Le carter protège la courroie crantée. Sa partie supérieure nervurée intègre le support côté distribution.',
+    [6, 1, 0],
+    [6.85, 9.7, 1.5],
+  ],
+  fly: [
+    'Volant bimasse',
+    'Fixé côté cylindre 1, ce double volant amortit les irrégularités de rotation avant la boîte manuelle.',
+    [-4, -2.4, 1.3],
+    [-0.32, 1.83, 0.8],
+  ],
+  pulley: [
+    'Poulie de vilebrequin',
+    'La poulie extérieure entraîne la courroie d’accessoires. Le pignon intérieur, sur le même axe, commande la distribution.',
+    [5, -1, 0],
+    [0, 0, 0.95],
+  ],
+  belt: [
+    'Courroie d’accessoires',
+    'La poulie de vilebrequin entraîne l’alternateur et le compresseur de climatisation par cette courroie extérieure à nervures.',
+    [7, 0, 0],
+    [7.35, 2.1, -5.3],
+  ],
+  alternator: [
+    'Alternateur',
+    'Sa poulie entraîne un rotor dans les bobinages du stator. L’alternateur recharge la batterie et alimente les équipements électriques.',
+    [4, 2, -5],
+    [5.49, 3.47, -5.88],
+  ],
+  ac: [
+    'Compresseur de climatisation',
+    'Sous l’alternateur, sa poulie reçoit le mouvement de la courroie d’accessoires. Le compresseur met en pression le fluide frigorigène.',
+    [4, -2.4, -5],
+    [5.73, -0.56, -5.2],
+  ],
+  tension: [
+    'Galet tendeur d’accessoires',
+    'Ce galet appuie sur le dos de la courroie d’accessoires pour en maintenir la tension entre le vilebrequin et l’alternateur.',
+    [6, 1, -2],
+    [7.52, 1.46, -3.26],
+  ],
+  water: [
+    'Pompe à eau',
+    'Cette pompe entraînée par la distribution assure la circulation du liquide de refroidissement à travers le moteur.',
+    [3, -1, -3],
+    [6.38, 3, -1.73],
+  ],
+  lid: [
+    'Couvre-culasse',
+    'Ce couvercle en alliage ferme le haut de la culasse. Les quatre puits de bougies sont disposés entre les arbres à cames.',
+    [0, 6, -1],
+    [2, 9.79, -2.14],
+  ],
+  oilCap: [
+    'Bouchon de remplissage',
+    'Le bouchon jaune est accessible dans le puits central du cache. L’huile versée ici redescend jusqu’au carter inférieur.',
+    [0, 8, -2],
+    [0, 11.38, -1.62],
+  ],
+  dipstick: [
+    'Jauge d’huile',
+    'La poignée jaune ressort par la seconde ouverture du cache côté boîte. La tige plonge dans le carter pour mesurer le niveau d’huile.',
+    [-2, 2, -6],
+    [-4.52, 11.29, -2.42],
+  ],
+  oilFilter: [
+    'Filtre et échangeur eau-huile',
+    'En façade du bloc, la cartouche retient les particules. Son support échange la chaleur entre l’huile et le liquide de refroidissement.',
+    [0, -2, -5],
+    [-0.4, 2.84, -4.25],
+  ],
+  harness: [
+    'Faisceau électrique',
+    'Ces gaines relient les quatre bobines et les injecteurs au système de gestion électronique du moteur.',
+    [0, 5, -6],
+    [3.4, 9, -3.2],
+  ],
+  vent: [
+    'Reniflard',
+    'Les vapeurs d’huile issues du carter sont ramenées vers l’admission par le circuit de ventilation du moteur.',
+    [-1, 5, 4],
+    [-4.37, 10.14, 2.58],
+  ],
+  coolant: [
+    'Circuit de refroidissement',
+    'Le boîtier de sortie d’eau est placé en bout de culasse. Les durites vers le radiateur et le chauffage sont représentées partiellement.',
+    [-3, 1, -2],
+    [-6.77, 6.01, 0.31],
+  ],
+  starter: [
+    'Démarreur',
+    'Le pignon du moteur électrique entraîne brièvement la couronne du volant au démarrage puis se désengage.',
+    [-4, -1, -3],
+    [-5, 1.21, -4.23],
+  ],
+  sump: [
+    'Carter d’huile',
+    'Cette réserve recueille par gravité l’huile provenant du moteur et du turbo. La pompe la réaspire pour alimenter le circuit sous pression.',
+    [0, -6, 0],
+    [1, -2.41, 2],
+  ],
+  ...transmission,
+}
+export const catalog = { transmission, ...spec, ...cycle, parts, order: Object.keys(parts) }
