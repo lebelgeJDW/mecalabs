@@ -60,13 +60,13 @@ watch(
   ],
   syncEngine,
 )
-useHead({
-  title: () =>
-    (car.value
-      ? carName + ' · 1993'
-      : carb.value
-        ? modelName + ' · Peugeot 103 SPX'
-        : engine.value.name + ' · ' + engine.value.code) + ' | MécaLab',
+useHead(() => {
+  if (car.value) return { title: carName + ' · 1993 | MécaLab' }
+  if (carb.value) return { title: modelName + ' · Peugeot 103 SPX | MécaLab' }
+  if (isEngineId(route.query.moteur)) {
+    return { title: engine.value.name + ' · ' + engine.value.code + ' | MécaLab' }
+  }
+  return {}
 })
 function shortcut(event: KeyboardEvent) {
   if (panel.value || event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented) return

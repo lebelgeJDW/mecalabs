@@ -49,6 +49,38 @@ async function choose(page, name) {
   await page.locator('.engine-item', { hasText: name }).click()
   await ready(page, name)
 }
+test('Le partage de l’accueil présente MécaLab même sans JavaScript', async (t) => {
+  const page = await browser.newPage({ javaScriptEnabled: false })
+  t.after(() => page.close())
+  await page.goto('http://127.0.0.1:' + server.httpServer.address().port + '/')
+  const meta = (key) => page.locator(`meta[property="${key}"], meta[name="${key}"]`).getAttribute('content')
+  const title = 'MécaLab · Moteurs en 3D'
+  assert.equal(await page.title(), title)
+  assert.equal(await meta('og:title'), title)
+  assert.equal(await meta('twitter:title'), title)
+  assert.equal(await meta('og:url'), 'https://mecalabs.vercel.app/')
+  const image = await meta('og:image')
+  assert.equal(image, 'https://mecalabs.vercel.app/mecalab-partage.png')
+  assert.equal(await meta('twitter:image'), image)
+  const response = await page.request.get(new URL(new URL(image).pathname, page.url()).href)
+  assert.equal(response.status(), 200)
+  assert.equal(response.headers()['content-type'], 'image/png')
+  const png = await response.body()
+  assert.equal(png.readUInt32BE(16), Number(await meta('og:image:width')))
+  assert.equal(png.readUInt32BE(20), Number(await meta('og:image:height')))
+})
+
+test('Le titre du moteur ne remplace le titre du site que sur un lien de modèle', async (t) => {
+  const p = await open(t)
+  await ready(p, 'BMW 330i')
+  assert.equal(await p.title(), 'MécaLab · Moteurs en 3D')
+  await choose(p, 'Toyota')
+  assert.match(await p.title(), /Toyota/)
+  await p.goBack()
+  await ready(p, 'BMW 330i')
+  assert.equal(await p.title(), 'MécaLab · Moteurs en 3D')
+})
+
 test('Le changement conserve le montage, la coupe, le cylindre et la position du cycle', async (t) => {
   const p = await open(t)
   await ready(p, 'BMW 330i')
